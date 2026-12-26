@@ -48,3 +48,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-030 | Functional | Separate inbox, saved, rejected and active recruitment views. | TBD | ACCEPTED | PO Q-030 | Detailed criteria TBD. |
 | R-031 | Functional | Prefer employer source while displaying conflicting information and its sources. | TBD | ACCEPTED | PO Q-031 | Detailed criteria TBD. |
 | R-032 | Functional | Show previously encountered opportunities again; recurrence cadence remains open. | TBD | ACCEPTED | PO Q-032 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-033 | Functional | Opportunity details include full listing information, sources, requirements and fit analysis. | TBD | ACCEPTED | PO Q-034 | Detailed criteria TBD. |
+| R-034 | Functional | Provide a percentage fit score, rationale, strengths and competency gaps; not a hiring probability. | TBD | ACCEPTED | PO Q-035 | Detailed criteria TBD. |
+| R-035 | Functional | Prepare tailored CVs, cover letters, recruiter messages and application form answers. | TBD | ACCEPTED | PO Q-036 | Detailed criteria TBD. |
+| R-036 | Functional | Support detailed recruitment statuses: preparation, approval, submitted, screening, interviews, task, offer, rejection, withdrawal and hired. | TBD | ACCEPTED | PO Q-037 | Detailed criteria TBD. |
+| R-037 | Functional | Repeat recommendations after a defined interval or material listing change; interval TBD. | TBD | ACCEPTED | PO Q-038 | Detailed criteria TBD. |

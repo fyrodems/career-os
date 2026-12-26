@@ -37,3 +37,8 @@
 | D-034 | 2026-12-26 | ACCEPTED | Prefer employer source while displaying conflicting information and its sources. | PO Q-031. |
 | D-035 | 2026-12-26 | ACCEPTED | Show previously encountered opportunities again; recurrence cadence remains open. | PO Q-032. |
 | D-036 | 2026-12-26 | ACCEPTED | Approve user journeys and close session 02. | PO Q-033. |
+| D-037 | 2026-12-26 | ACCEPTED | Opportunity details include full listing information, sources, requirements and fit analysis. | PO Q-034. |
+| D-038 | 2026-12-26 | ACCEPTED | Provide a percentage fit score, rationale, strengths and competency gaps; not a hiring probability. | PO Q-035. |
+| D-039 | 2026-12-26 | ACCEPTED | Prepare tailored CVs, cover letters, recruiter messages and application form answers. | PO Q-036. |
+| D-040 | 2026-12-26 | ACCEPTED | Support detailed recruitment statuses: preparation, approval, submitted, screening, interviews, task, offer, rejection, withdrawal and hired. | PO Q-037. |
+| D-041 | 2026-12-26 | ACCEPTED | Repeat recommendations after a defined interval or material listing change; interval TBD. | PO Q-038. |

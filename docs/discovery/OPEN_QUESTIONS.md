@@ -37,8 +37,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-031 | ACCEPTED | Prefer employer source while displaying conflicting information and its sources. | Resolved direction |
 | Q-032 | ACCEPTED | Show previously encountered opportunities again; recurrence cadence remains open. | Resolved direction |
 | Q-033 | ACCEPTED | Approve user journeys and close session 02. | Resolved direction |
-| Q-034 | OPEN | What information should opportunity details contain? | Capabilities |
-| Q-035 | OPEN | How should opportunity fit be explained? | Capabilities |
-| Q-036 | OPEN | What application documents should be supported? | Capabilities |
-| Q-037 | OPEN | How should application status be represented? | Capabilities |
-| Q-038 | OPEN | How should repeated recommendations be managed? | Capabilities |
+| Q-034 | ACCEPTED | Opportunity details include full listing information, sources, requirements and fit analysis. | Resolved direction |
+| Q-035 | ACCEPTED | Provide a percentage fit score, rationale, strengths and competency gaps; not a hiring probability. | Resolved direction |
+| Q-036 | ACCEPTED | Prepare tailored CVs, cover letters, recruiter messages and application form answers. | Resolved direction |
+| Q-037 | ACCEPTED | Support detailed recruitment statuses: preparation, approval, submitted, screening, interviews, task, offer, rejection, withdrawal and hired. | Resolved direction |
+| Q-038 | ACCEPTED | Repeat recommendations after a defined interval or material listing change; interval TBD. | Resolved direction |
+| Q-039 | OPEN | What criteria should a Career Mission support? | Capabilities |
+| Q-040 | OPEN | Which sources should Job Radar discover opportunities from? | Capabilities |
+| Q-041 | OPEN | Should users be able to import opportunities manually? | Capabilities |
+| Q-042 | OPEN | How should CV Lab handle document variants and editing? | Capabilities |
+| Q-043 | OPEN | How should the system handle application deadlines and follow-ups? | Capabilities |
