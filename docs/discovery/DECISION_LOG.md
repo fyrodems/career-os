@@ -6,4 +6,8 @@
 | D-003 | 2026-12-26 | ACCEPTED | Public repository must not contain personal data or secrets. | Explicit PO instruction. |
 | D-004 | 2026-12-26 | PROPOSED | Use root STATE.md as the sole resumption record, avoiding a duplicate discovery state file. | Existing README convention; minimize drift. |
 | D-005 | 2026-12-26 | PROPOSED | Organize discovery into ten thematic sessions. | Establish needs before architecture and MVP. |
-| D-006 | 2026-12-26 | OPEN | Long-term career management versus job-search-first product framing. | README and new brief differ; Q-001. |
+| D-006 | 2026-12-26 | ACCEPTED | Lifelong career management foundation, job-search-first delivery, proactive career agent as long-term ambition. | PO answer Q-001. |
+| D-007 | 2026-12-26 | ACCEPTED | MVP primarily retains knowledge outside active job searches; proactive capabilities can grow later. | PO answer Q-003. |
+| D-008 | 2026-12-26 | ACCEPTED | Single-user MVP with future commercial intent. | PO answer Q-004. |
+| D-009 | 2026-12-26 | ACCEPTED | Target employment in less than six months while reducing manual job-board browsing. | PO answer Q-005; not a guaranteed outcome. |
+| D-010 | 2026-12-26 | PROPOSED | Avoid hardcoding product behavior to a particular person; defer commercial infrastructure. | Preserve future commercialization options without MVP scope creep. |

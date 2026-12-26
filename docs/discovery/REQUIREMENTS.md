@@ -11,4 +11,7 @@ Statuses: PROPOSED, ACCEPTED, REJECTED, DEFERRED, OPEN. Priority proposal: Must,
 | R-007 | Functional | Verify opportunity availability before recommending. | TBD | PROPOSED | Existing README; reduce stale results | TBD |
 | R-008 | NFR | Support AI portability, persistent state, modularity, auditability and reproducibility. | TBD | PROPOSED | Initial design principles; needs decomposition | TBD |
 | R-009 | Automation | Minimize repetitive manual work while preserving human control. | TBD | PROPOSED | Initial design principle | TBD |
+| R-010 | Functional | MVP supports retention of career knowledge between active job searches. | TBD | ACCEPTED | PO answer Q-003 | Knowledge remains retrievable across search periods; detailed lifecycle TBD. |
+| R-011 | Scope | MVP serves one user. | Must | ACCEPTED | PO answer Q-004 | Core workflows work for a single user; multi-user functionality not required. |
+| R-012 | NFR | Product behavior should be configurable rather than hardcoded to a particular person. | TBD | PROPOSED | Future commercial intent | TBD |
 Further requirements, dependencies, risks, edge cases and measurable criteria to be elicited.
