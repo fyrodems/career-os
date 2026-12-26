@@ -25,3 +25,10 @@ Overall journey remains proposed. Next: setup reuse, unknown constraints, reject
 - Separate document approval from explicit submission authorization.
 - Support campaign start, pause, resume and completion.
 Overall journey approval and remaining exceptions pending Q-024–Q-028.
+
+## Further accepted exception rules
+- Merge duplicate listings into one opportunity, retain links to all source listings in opportunity details, and prefer the employer website.
+- Mark expired saved opportunities inactive, retain history and notify the user.
+- Ask a short question about missing evidence and retain confirmed information for reuse; never fabricate claims.
+- Stop new opportunity discovery when search is paused or completed while continuing to track ongoing recruitment processes.
+User-facing campaign terminology rejected; replacement pending. Overall journey remains proposed.

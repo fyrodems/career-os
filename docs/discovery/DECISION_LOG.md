@@ -27,3 +27,8 @@
 | D-024 | 2026-12-26 | ACCEPTED | Archive rejected opportunities and allow optional rejection reasons to improve recommendations. | PO Q-021. |
 | D-025 | 2026-12-26 | ACCEPTED | Separate document approval from explicit submission authorization. | PO Q-022. |
 | D-026 | 2026-12-26 | ACCEPTED | Support campaign start, pause, resume and completion. | PO Q-023. |
+| D-027 | 2026-12-26 | ACCEPTED | Merge duplicate listings into one opportunity, retain links to all source listings in opportunity details, and prefer the employer website. | PO Q-024. |
+| D-028 | 2026-12-26 | ACCEPTED | Mark expired saved opportunities inactive, retain history and notify the user. | PO Q-025. |
+| D-029 | 2026-12-26 | ACCEPTED | Ask a short question about missing evidence and retain confirmed information for reuse; never fabricate claims. | PO Q-026. |
+| D-030 | 2026-12-26 | ACCEPTED | Stop new opportunity discovery when search is paused or completed while continuing to track ongoing recruitment processes. | PO Q-027. |
+| D-031 | 2026-12-26 | REJECTED | Campaign as user-facing terminology. | PO feedback; replacement pending Q-029. |

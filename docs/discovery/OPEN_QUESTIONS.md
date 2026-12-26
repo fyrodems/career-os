@@ -27,8 +27,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-021 | ACCEPTED | Archive rejected opportunities and allow optional rejection reasons to improve recommendations. | Resolved direction |
 | Q-022 | ACCEPTED | Separate document approval from explicit submission authorization. | Resolved direction |
 | Q-023 | ACCEPTED | Support campaign start, pause, resume and completion. | Resolved direction |
-| Q-024 | OPEN | How should duplicate listings be presented? | Workflow |
-| Q-025 | OPEN | What should happen when a saved opportunity expires? | Workflow |
-| Q-026 | OPEN | How should missing evidence during document preparation be handled? | Workflow |
-| Q-027 | OPEN | What should happen to ongoing applications when a campaign is paused or completed? | Workflow |
-| Q-028 | OPEN | Does the PO approve the overall user journey subject to these decisions? | Workflow |
+| Q-024 | ACCEPTED | Merge duplicate listings into one opportunity, retain links to all source listings in opportunity details, and prefer the employer website. | Resolved direction |
+| Q-025 | ACCEPTED | Mark expired saved opportunities inactive, retain history and notify the user. | Resolved direction |
+| Q-026 | ACCEPTED | Ask a short question about missing evidence and retain confirmed information for reuse; never fabricate claims. | Resolved direction |
+| Q-027 | ACCEPTED | Stop new opportunity discovery when search is paused or completed while continuing to track ongoing recruitment processes. | Resolved direction |
+| Q-028 | OPEN | PO requested another round; overall journey approval pending Q-033. | Blocking |
+| Q-029 | OPEN | Choose a replacement for the rejected campaign terminology. | Workflow |
+| Q-030 | OPEN | Should the inbox distinguish new, saved, rejected and in-progress opportunities? | Workflow |
+| Q-031 | OPEN | How should conflicting information across sources be presented? | Workflow |
+| Q-032 | OPEN | How should daily digests and urgent alerts avoid repeating already reviewed opportunities? | Workflow |
+| Q-033 | OPEN | Approve the overall user journey or identify further changes. | Workflow |

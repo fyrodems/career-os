@@ -34,3 +34,10 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-022 | Functional | Archive rejected opportunities and allow optional rejection reasons to improve recommendations. | TBD | ACCEPTED | PO Q-021 | Detailed criteria TBD. |
 | R-023 | Functional | Separate document approval from explicit submission authorization. | TBD | ACCEPTED | PO Q-022 | Detailed criteria TBD. |
 | R-024 | Functional | Support campaign start, pause, resume and completion. | TBD | ACCEPTED | PO Q-023 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-025 | Functional | Merge duplicate listings into one opportunity, retain links to all source listings in opportunity details, and prefer the employer website. | TBD | ACCEPTED | PO Q-024 | Detailed criteria TBD. |
+| R-026 | Functional | Mark expired saved opportunities inactive, retain history and notify the user. | TBD | ACCEPTED | PO Q-025 | Detailed criteria TBD. |
+| R-027 | Functional | Ask a short question about missing evidence and retain confirmed information for reuse; never fabricate claims. | TBD | ACCEPTED | PO Q-026 | Detailed criteria TBD. |
+| R-028 | Functional | Stop new opportunity discovery when search is paused or completed while continuing to track ongoing recruitment processes. | TBD | ACCEPTED | PO Q-027 | Detailed criteria TBD. |
