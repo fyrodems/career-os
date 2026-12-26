@@ -31,9 +31,14 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-025 | ACCEPTED | Mark expired saved opportunities inactive, retain history and notify the user. | Resolved direction |
 | Q-026 | ACCEPTED | Ask a short question about missing evidence and retain confirmed information for reuse; never fabricate claims. | Resolved direction |
 | Q-027 | ACCEPTED | Stop new opportunity discovery when search is paused or completed while continuing to track ongoing recruitment processes. | Resolved direction |
-| Q-028 | OPEN | PO requested another round; overall journey approval pending Q-033. | Blocking |
-| Q-029 | OPEN | Choose a replacement for the rejected campaign terminology. | Workflow |
-| Q-030 | OPEN | Should the inbox distinguish new, saved, rejected and in-progress opportunities? | Workflow |
-| Q-031 | OPEN | How should conflicting information across sources be presented? | Workflow |
-| Q-032 | OPEN | How should daily digests and urgent alerts avoid repeating already reviewed opportunities? | Workflow |
-| Q-033 | OPEN | Approve the overall user journey or identify further changes. | Workflow |
+| Q-028 | ACCEPTED | Additional round completed; journey approved in Q-033. | Resolved |
+| Q-029 | ACCEPTED | Use Career Mission as the official term replacing Campaign. | Resolved direction |
+| Q-030 | ACCEPTED | Separate inbox, saved, rejected and active recruitment views. | Resolved direction |
+| Q-031 | ACCEPTED | Prefer employer source while displaying conflicting information and its sources. | Resolved direction |
+| Q-032 | ACCEPTED | Show previously encountered opportunities again; recurrence cadence remains open. | Resolved direction |
+| Q-033 | ACCEPTED | Approve user journeys and close session 02. | Resolved direction |
+| Q-034 | OPEN | What information should opportunity details contain? | Capabilities |
+| Q-035 | OPEN | How should opportunity fit be explained? | Capabilities |
+| Q-036 | OPEN | What application documents should be supported? | Capabilities |
+| Q-037 | OPEN | How should application status be represented? | Capabilities |
+| Q-038 | OPEN | How should repeated recommendations be managed? | Capabilities |

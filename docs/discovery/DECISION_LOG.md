@@ -32,3 +32,8 @@
 | D-029 | 2026-12-26 | ACCEPTED | Ask a short question about missing evidence and retain confirmed information for reuse; never fabricate claims. | PO Q-026. |
 | D-030 | 2026-12-26 | ACCEPTED | Stop new opportunity discovery when search is paused or completed while continuing to track ongoing recruitment processes. | PO Q-027. |
 | D-031 | 2026-12-26 | REJECTED | Campaign as user-facing terminology. | PO feedback; replacement pending Q-029. |
+| D-032 | 2026-12-26 | ACCEPTED | Use Career Mission as the official term replacing Campaign. | PO Q-029. |
+| D-033 | 2026-12-26 | ACCEPTED | Separate inbox, saved, rejected and active recruitment views. | PO Q-030. |
+| D-034 | 2026-12-26 | ACCEPTED | Prefer employer source while displaying conflicting information and its sources. | PO Q-031. |
+| D-035 | 2026-12-26 | ACCEPTED | Show previously encountered opportunities again; recurrence cadence remains open. | PO Q-032. |
+| D-036 | 2026-12-26 | ACCEPTED | Approve user journeys and close session 02. | PO Q-033. |
