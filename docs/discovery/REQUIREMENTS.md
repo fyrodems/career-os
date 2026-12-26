@@ -64,3 +64,12 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-040 | Functional | Support manual opportunity import from URL, text, file or screenshot. | TBD | ACCEPTED | PO Q-041 | Detailed criteria TBD. |
 | R-041 | Functional | Maintain one tailored CV per opportunity; preserve master CV independently. Editing and revision semantics remain open. | TBD | ACCEPTED | PO Q-042 | Detailed criteria TBD. |
 | R-042 | Functional | Provide deadline reminders; automated follow-up drafting is not selected by Q-043. | TBD | ACCEPTED | PO Q-043 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-043 | Functional | Interview Coach: listing-based questions and learning materials deferred beyond first MVP; placeholder only in first MVP. | Won't (functional capability, first MVP) | DEFERRED | PO Q-044 | Detailed criteria TBD. |
+| R-044 | Functional | Recruitment Tasks: storage of task content and deadline deferred beyond first MVP. | Won't (functional capability, first MVP) | DEFERRED | PO Q-045 | Detailed criteria TBD. |
+| R-045 | Functional | Company Intelligence: basic company information capability deferred beyond first MVP. | Won't (functional capability, first MVP) | DEFERRED | PO Q-046 | Detailed criteria TBD. |
+| R-046 | Functional | Career Analytics: funnel, response rates, response times, source and document effectiveness, trends and improvement recommendations. | TBD | ACCEPTED | PO Q-047 | Detailed criteria TBD. |
+| R-047 | Functional | Orchestrator: dashboard, state-aware conversational assistant and proactive suggestions for approval. | TBD | ACCEPTED | PO Q-048 | Detailed criteria TBD. |
+| R-048 | Functional | First MVP includes an Interview Coach placeholder without functional interview preparation. | TBD | ACCEPTED | PO Q-044 clarification | Placeholder does not imply working interview preparation. |

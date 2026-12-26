@@ -47,3 +47,8 @@
 | D-044 | 2026-12-26 | ACCEPTED | Support manual opportunity import from URL, text, file or screenshot. | PO Q-041. |
 | D-045 | 2026-12-26 | ACCEPTED | Maintain one tailored CV per opportunity; preserve master CV independently. Editing and revision semantics remain open. | PO Q-042. |
 | D-046 | 2026-12-26 | ACCEPTED | Provide deadline reminders; automated follow-up drafting is not selected by Q-043. | PO Q-043. |
+| D-047 | 2026-12-26 | ACCEPTED | Interview Coach: listing-based questions and learning materials deferred beyond first MVP; placeholder only in first MVP. | PO Q-044; explicit deferral where stated. |
+| D-048 | 2026-12-26 | ACCEPTED | Recruitment Tasks: storage of task content and deadline deferred beyond first MVP. | PO Q-045; explicit deferral where stated. |
+| D-049 | 2026-12-26 | ACCEPTED | Company Intelligence: basic company information capability deferred beyond first MVP. | PO Q-046; explicit deferral where stated. |
+| D-050 | 2026-12-26 | ACCEPTED | Career Analytics: funnel, response rates, response times, source and document effectiveness, trends and improvement recommendations. | PO Q-047; explicit deferral where stated. |
+| D-051 | 2026-12-26 | ACCEPTED | Orchestrator: dashboard, state-aware conversational assistant and proactive suggestions for approval. | PO Q-048; explicit deferral where stated. |

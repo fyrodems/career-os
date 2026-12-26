@@ -17,3 +17,11 @@ Next: Q-039–Q-043. Scoring algorithm, recurrence interval, integration feasibi
 - Maintain one tailored CV per opportunity; preserve master CV independently. Editing and revision semantics remain open.
 - Provide deadline reminders; automated follow-up drafting is not selected by Q-043.
 Next: Q-044–Q-048. Source access, reminder delivery, document editing and revision semantics remain open.
+
+## Interview, tasks, company intelligence, analytics and orchestration
+- Interview Coach: listing-based questions and learning materials deferred beyond first MVP; placeholder only in first MVP.
+- Recruitment Tasks: storage of task content and deadline deferred beyond first MVP.
+- Company Intelligence: basic company information capability deferred beyond first MVP.
+- Career Analytics: funnel, response rates, response times, source and document effectiveness, trends and improvement recommendations.
+- Orchestrator: dashboard, state-aware conversational assistant and proactive suggestions for approval.
+Next: Q-049–Q-053. Analytics and orchestration MVP depth remains open.

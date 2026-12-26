@@ -13,3 +13,8 @@ Multi-user accounts, billing, commercial onboarding and proactive ongoing career
 ## Accepted problem priorities
 P-002 (manual opportunity discovery), P-004 (CV tailoring), P-006 (expired listings). No internal ranking or final feature scope approved. Optimize both search speed and job quality. Measure time from active search start to signed contract.
 Accepted efficiency targets and preference model: see product vision and R-013–R-014. These do not imply approval of specific features or technical implementation.
+
+## Explicit PO exclusions from first MVP
+- Functional Interview Coach deferred; placeholder only.
+- Recruitment Tasks capability deferred.
+- Company Intelligence capability deferred. Basic employer identification within a job listing is not excluded by this decision.

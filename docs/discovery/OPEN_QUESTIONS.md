@@ -47,8 +47,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-041 | ACCEPTED | Support manual opportunity import from URL, text, file or screenshot. | Resolved direction |
 | Q-042 | ACCEPTED | Maintain one tailored CV per opportunity; preserve master CV independently. Editing and revision semantics remain open. | Resolved direction |
 | Q-043 | ACCEPTED | Provide deadline reminders; automated follow-up drafting is not selected by Q-043. | Resolved direction |
-| Q-044 | OPEN | What interview preparation capabilities should be supported? | Capabilities |
-| Q-045 | OPEN | What recruitment task assistance should be supported? | Capabilities |
-| Q-046 | OPEN | What company intelligence should be supported? | Capabilities |
-| Q-047 | OPEN | What career analytics should be supported? | Capabilities |
-| Q-048 | OPEN | How should the Orchestrator present actions and coordinate workflows? | Capabilities |
+| Q-044 | ACCEPTED | Interview Coach: listing-based questions and learning materials deferred beyond first MVP; placeholder only in first MVP. | Resolved |
+| Q-045 | ACCEPTED | Recruitment Tasks: storage of task content and deadline deferred beyond first MVP. | Resolved |
+| Q-046 | ACCEPTED | Company Intelligence: basic company information capability deferred beyond first MVP. | Resolved |
+| Q-047 | ACCEPTED | Career Analytics: funnel, response rates, response times, source and document effectiveness, trends and improvement recommendations. | Resolved |
+| Q-048 | ACCEPTED | Orchestrator: dashboard, state-aware conversational assistant and proactive suggestions for approval. | Resolved |
+| Q-049 | OPEN | What scope should Career Strategy support? | Capabilities |
+| Q-050 | OPEN | What scope should Salary Research and Negotiation Coach support? | Capabilities |
+| Q-051 | OPEN | What scope should Skill Gap Analysis and Portfolio Management support? | Capabilities |
+| Q-052 | OPEN | Should the single tailored CV remain editable before submission? | Capabilities |
+| Q-053 | OPEN | Approve capability discovery or request another round. | Capabilities |
