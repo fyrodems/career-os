@@ -26,3 +26,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-017 | Functional | Central inbox, daily digest and optional high-fit alerts. | TBD | ACCEPTED | PO Q-016 | Detailed criteria TBD; verify feasibility where applicable. |
 | R-018 | Functional | Prepare application documents only after user expresses interest in MVP. | TBD | ACCEPTED | PO Q-017 | Detailed criteria TBD; verify feasibility where applicable. |
 | R-019 | Functional | Hybrid assisted and manual recruitment tracking, subject to integration feasibility. | TBD | ACCEPTED | PO Q-018 | Detailed criteria TBD; verify feasibility where applicable. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-020 | Functional | Reuse previous campaign settings with a brief freshness review. | TBD | ACCEPTED | PO Q-019 | Detailed criteria TBD. |
+| R-021 | Functional | Show opportunities with unknown mandatory criteria with a warning; unknown is not a confirmed mismatch. | TBD | ACCEPTED | PO Q-020 | Detailed criteria TBD. |
+| R-022 | Functional | Archive rejected opportunities and allow optional rejection reasons to improve recommendations. | TBD | ACCEPTED | PO Q-021 | Detailed criteria TBD. |
+| R-023 | Functional | Separate document approval from explicit submission authorization. | TBD | ACCEPTED | PO Q-022 | Detailed criteria TBD. |
+| R-024 | Functional | Support campaign start, pause, resume and completion. | TBD | ACCEPTED | PO Q-023 | Detailed criteria TBD. |

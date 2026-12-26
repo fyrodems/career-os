@@ -17,3 +17,11 @@ Q-014 search setup; Q-015 discovery cadence; Q-016 recommendation review; Q-017 
 - Prepare application documents only after user expresses interest in MVP.
 - Hybrid assisted and manual recruitment tracking, subject to integration feasibility.
 Overall journey remains proposed. Next: setup reuse, unknown constraints, rejection feedback, approval boundaries, pause/resume/closure.
+
+## Accepted exception and lifecycle decisions
+- Reuse previous campaign settings with a brief freshness review.
+- Show opportunities with unknown mandatory criteria with a warning; unknown is not a confirmed mismatch.
+- Archive rejected opportunities and allow optional rejection reasons to improve recommendations.
+- Separate document approval from explicit submission authorization.
+- Support campaign start, pause, resume and completion.
+Overall journey approval and remaining exceptions pending Q-024–Q-028.

@@ -22,8 +22,13 @@ Blocking flags are preliminary.
 | Q-018 | ACCEPTED | Hybrid assisted and manual recruitment tracking, subject to integration feasibility. | Resolved direction |
 Future questions: private operational data boundary, meaning of single source of truth for personal records, integration capabilities, autonomy and approval rules.
 
-| Q-019 | OPEN | Should setup reuse previous campaign settings with a guided review? | Workflow |
-| Q-020 | OPEN | Should unknown hard constraints trigger clarification rather than automatic rejection? | Workflow |
-| Q-021 | OPEN | Should rejected opportunities remain archived and provide optional feedback? | Workflow |
-| Q-022 | OPEN | Should application approval be separate from document approval? | Workflow |
-| Q-023 | OPEN | Should search closure allow pause, resume and explicit completion? | Workflow |
+| Q-019 | ACCEPTED | Reuse previous campaign settings with a brief freshness review. | Resolved direction |
+| Q-020 | ACCEPTED | Show opportunities with unknown mandatory criteria with a warning; unknown is not a confirmed mismatch. | Resolved direction |
+| Q-021 | ACCEPTED | Archive rejected opportunities and allow optional rejection reasons to improve recommendations. | Resolved direction |
+| Q-022 | ACCEPTED | Separate document approval from explicit submission authorization. | Resolved direction |
+| Q-023 | ACCEPTED | Support campaign start, pause, resume and completion. | Resolved direction |
+| Q-024 | OPEN | How should duplicate listings be presented? | Workflow |
+| Q-025 | OPEN | What should happen when a saved opportunity expires? | Workflow |
+| Q-026 | OPEN | How should missing evidence during document preparation be handled? | Workflow |
+| Q-027 | OPEN | What should happen to ongoing applications when a campaign is paused or completed? | Workflow |
+| Q-028 | OPEN | Does the PO approve the overall user journey subject to these decisions? | Workflow |

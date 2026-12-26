@@ -22,3 +22,8 @@
 | D-019 | 2026-12-26 | ACCEPTED | Central inbox, daily digest and optional high-fit alerts. | PO Q-016. |
 | D-020 | 2026-12-26 | ACCEPTED | Prepare application documents only after user expresses interest in MVP. | PO Q-017. |
 | D-021 | 2026-12-26 | ACCEPTED | Hybrid assisted and manual recruitment tracking, subject to integration feasibility. | PO Q-018. |
+| D-022 | 2026-12-26 | ACCEPTED | Reuse previous campaign settings with a brief freshness review. | PO Q-019. |
+| D-023 | 2026-12-26 | ACCEPTED | Show opportunities with unknown mandatory criteria with a warning; unknown is not a confirmed mismatch. | PO Q-020. |
+| D-024 | 2026-12-26 | ACCEPTED | Archive rejected opportunities and allow optional rejection reasons to improve recommendations. | PO Q-021. |
+| D-025 | 2026-12-26 | ACCEPTED | Separate document approval from explicit submission authorization. | PO Q-022. |
+| D-026 | 2026-12-26 | ACCEPTED | Support campaign start, pause, resume and completion. | PO Q-023. |
