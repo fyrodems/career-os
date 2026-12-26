@@ -1,0 +1,14 @@
+# Requirements register
+Statuses: PROPOSED, ACCEPTED, REJECTED, DEFERRED, OPEN. Priority proposal: Must, Should, Could, Won't (for the release under discussion); TBD until assessed. IDs remain stable. Acceptance criteria below are preliminary.
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-001 | Governance | Repository is the authoritative project documentation; sessions are replaceable. | Must | ACCEPTED | Explicit PO constraint | New session can resume from committed state. |
+| R-002 | Privacy | No personal data, actual CV, employment details or secrets in public repository. | Must | ACCEPTED | Explicit PO constraint | Committed content contains only project information and synthetic examples. |
+| R-003 | Business | No application submission without explicit user approval. | Must | ACCEPTED | Explicit PO constraint | Unapproved submission is prevented. |
+| R-004 | AI | Never fabricate experience or skills. | Must | ACCEPTED | Explicit PO constraint | Unsupported claims are excluded or flagged. |
+| R-005 | Data | Claims should reference verified evidence. | TBD | PROPOSED | Existing README; support accuracy | TBD |
+| R-006 | Data | Preserve master CV during tailoring; version application documents separately. | TBD | PROPOSED | Existing README; avoid destructive edits | TBD |
+| R-007 | Functional | Verify opportunity availability before recommending. | TBD | PROPOSED | Existing README; reduce stale results | TBD |
+| R-008 | NFR | Support AI portability, persistent state, modularity, auditability and reproducibility. | TBD | PROPOSED | Initial design principles; needs decomposition | TBD |
+| R-009 | Automation | Minimize repetitive manual work while preserving human control. | TBD | PROPOSED | Initial design principle | TBD |
+Further requirements, dependencies, risks, edge cases and measurable criteria to be elicited.
