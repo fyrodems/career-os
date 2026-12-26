@@ -9,3 +9,11 @@ Retain reusable career knowledge; pause active search workflow; support future r
 Candidate branches: unavailable or unverifiable listing; unknown hard constraint; missing evidence for a claim; duplicate opportunity; application rejection or withdrawal; paused search. Detailed behavior TBD.
 ## Open workflow choices
 Q-014 search setup; Q-015 discovery cadence; Q-016 recommendation review; Q-017 preparation trigger; Q-018 application tracking. No interface, integration or automation implementation selected. All flows remain hypotheses pending PO approval.
+
+## Accepted workflow decisions
+- Support multiple search campaigns with at most one active in MVP.
+- Hybrid scheduled and on-demand opportunity discovery, subject to feasibility.
+- Central inbox, daily digest and optional high-fit alerts.
+- Prepare application documents only after user expresses interest in MVP.
+- Hybrid assisted and manual recruitment tracking, subject to integration feasibility.
+Overall journey remains proposed. Next: setup reuse, unknown constraints, rejection feedback, approval boundaries, pause/resume/closure.

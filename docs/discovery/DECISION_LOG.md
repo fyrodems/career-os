@@ -17,3 +17,8 @@
 | D-014 | 2026-12-26 | ACCEPTED | Target 5–10 minutes/day reviewing recommendations, at most 30 minutes/week managing recruitment processes, and no manual job-board browsing in the desired end state; interviews and tasks counted separately. | PO Q-011; detailed measurement in session 09. |
 | D-015 | 2026-12-26 | ACCEPTED | Hard constraints exclude noncompliant offers; soft preferences reduce fit; flexible preferences permit justified exceptions. | PO Q-012; unknown values and scoring rules TBD. |
 | D-016 | 2026-12-26 | ACCEPTED | Approve product vision, JTBD-001–004 and long-term development direction; close discovery session 01. | Explicit PO Q-013 approval. |
+| D-017 | 2026-12-26 | ACCEPTED | Support multiple search campaigns with at most one active in MVP. | PO Q-014. |
+| D-018 | 2026-12-26 | ACCEPTED | Hybrid scheduled and on-demand opportunity discovery, subject to feasibility. | PO Q-015. |
+| D-019 | 2026-12-26 | ACCEPTED | Central inbox, daily digest and optional high-fit alerts. | PO Q-016. |
+| D-020 | 2026-12-26 | ACCEPTED | Prepare application documents only after user expresses interest in MVP. | PO Q-017. |
+| D-021 | 2026-12-26 | ACCEPTED | Hybrid assisted and manual recruitment tracking, subject to integration feasibility. | PO Q-018. |

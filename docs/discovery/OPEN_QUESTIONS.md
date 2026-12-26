@@ -15,9 +15,15 @@ Blocking flags are preliminary.
 | Q-011 | ACCEPTED | 5–10 min/day recommendation review, at most 30 min/week recruitment management; no manual browsing as desired end state. | Resolved |
 | Q-012 | ACCEPTED | Hard, soft and flexible preference model. | Resolved direction |
 | Q-013 | ACCEPTED | Vision, JTBD and direction explicitly approved. | Resolved |
-| Q-014 | OPEN | How should a new job-search cycle start: guided setup, reuse previous settings, or both? | Workflow |
-| Q-015 | OPEN | Should opportunity discovery be scheduled, on demand, or hybrid? | Workflow |
-| Q-016 | OPEN | How should recommendations be reviewed: ranked digest, inbox, immediate alerts, or combination? | Workflow |
-| Q-017 | OPEN | What should happen when the user approves an opportunity: draft immediately, ask missing questions, or review first? | Workflow |
-| Q-018 | OPEN | How should application progress be captured: manually, assisted from communications, or hybrid? | Workflow |
+| Q-014 | ACCEPTED | Support multiple search campaigns with at most one active in MVP. | Resolved direction |
+| Q-015 | ACCEPTED | Hybrid scheduled and on-demand opportunity discovery, subject to feasibility. | Resolved direction |
+| Q-016 | ACCEPTED | Central inbox, daily digest and optional high-fit alerts. | Resolved direction |
+| Q-017 | ACCEPTED | Prepare application documents only after user expresses interest in MVP. | Resolved direction |
+| Q-018 | ACCEPTED | Hybrid assisted and manual recruitment tracking, subject to integration feasibility. | Resolved direction |
 Future questions: private operational data boundary, meaning of single source of truth for personal records, integration capabilities, autonomy and approval rules.
+
+| Q-019 | OPEN | Should setup reuse previous campaign settings with a guided review? | Workflow |
+| Q-020 | OPEN | Should unknown hard constraints trigger clarification rather than automatic rejection? | Workflow |
+| Q-021 | OPEN | Should rejected opportunities remain archived and provide optional feedback? | Workflow |
+| Q-022 | OPEN | Should application approval be separate from document approval? | Workflow |
+| Q-023 | OPEN | Should search closure allow pause, resume and explicit completion? | Workflow |

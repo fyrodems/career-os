@@ -17,3 +17,12 @@ Statuses: PROPOSED, ACCEPTED, REJECTED, DEFERRED, OPEN. Priority proposal: Must,
 | R-013 | Business | Support hard constraints, soft preferences and flexible preferences in opportunity evaluation. | TBD | ACCEPTED | PO Q-012; balance speed and quality | Noncompliant known hard constraints exclude offers; soft mismatches lower fit; flexible exceptions have rationale. Unknown values TBD. |
 | R-014 | Usability | Target daily recommendation review of 5–10 minutes and weekly recruitment management of at most 30 minutes. | TBD | ACCEPTED | PO Q-011; reduce effort | Measure representative workflows separately from interviews and tasks; protocol TBD. |
 Further requirements, dependencies, risks, edge cases and measurable criteria to be elicited.
+
+## Accepted workflow requirements (priority pending)
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-015 | Functional | Support multiple search campaigns with at most one active in MVP. | TBD | ACCEPTED | PO Q-014 | Detailed criteria TBD; verify feasibility where applicable. |
+| R-016 | Functional | Hybrid scheduled and on-demand opportunity discovery, subject to feasibility. | TBD | ACCEPTED | PO Q-015 | Detailed criteria TBD; verify feasibility where applicable. |
+| R-017 | Functional | Central inbox, daily digest and optional high-fit alerts. | TBD | ACCEPTED | PO Q-016 | Detailed criteria TBD; verify feasibility where applicable. |
+| R-018 | Functional | Prepare application documents only after user expresses interest in MVP. | TBD | ACCEPTED | PO Q-017 | Detailed criteria TBD; verify feasibility where applicable. |
+| R-019 | Functional | Hybrid assisted and manual recruitment tracking, subject to integration feasibility. | TBD | ACCEPTED | PO Q-018 | Detailed criteria TBD; verify feasibility where applicable. |
