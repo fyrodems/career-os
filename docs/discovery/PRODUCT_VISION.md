@@ -11,16 +11,16 @@ P-005: Lack of recruiter responses and limited feedback.
 P-006: Stale or expired job listings.
 P-007: Uncertainty about market value.
 P-008: Lack of clear career development direction.
-Relative severity remains open.
+Accepted MVP problem priorities: P-002, P-004 and P-006, without an internal ranking. Other problems remain relevant; this is not a closed feature scope.
 ## Goals
 G-001 (ACCEPTED): Reduce manual work, especially job-board browsing.
 G-002 (ACCEPTED): Retain reusable career knowledge across searches.
-G-003 (PROPOSED): Improve relevance and decision quality.
+G-003 (ACCEPTED): Optimize both time to employment and quality of the resulting job; quality thresholds and trade-off policy remain open.
 G-004 (ACCEPTED): Support continuity beyond individual recruitment cycles.
-G-005 (ACCEPTED): Target successful employment within less than six months; not a guarantee or sole system acceptance criterion. Define start/end events in Q-007.
+G-005 (ACCEPTED): Target successful employment within less than six months; not a guarantee or sole system acceptance criterion. Measure from active search start to signed contract (Q-007).
 ## Candidate success metrics
-SM-001: Employment in less than six months (accepted target; measurement definition open).
-SM-002: Reduced manual job-board browsing (accepted direction; baseline and threshold open; 80% reduction proposed).
+SM-001: Signed employment agreement less than six months after active search starts (accepted target). Job quality must also be assessed; thresholds TBD.
+SM-002: Reduced manual job-board browsing (accepted direction; baseline and threshold open; 80% reduction proposed; distinguish browsing from total recruitment effort).
 SM-003: Application preparation time reduction of 70% (PROPOSED).
 SM-004: At least 80% relevant recommendations (PROPOSED).
 SM-005: Availability verification attempted for all recommended listings (PROPOSED; rules for unverifiable listings open).
@@ -31,4 +31,11 @@ Orchestrator, Job Radar, CV Lab, Application Manager, Interview Coach, Career An
 Additional candidates: Evidence Ledger, Achievement Tracker, Opportunity Intelligence, Professional Network, Career Memory, Feedback Loop.
 ## User and release direction
 Single-user MVP; future commercial product. Proposed principle: single-user, not hardcoded to one person. Multi-user accounts, billing and commercial onboarding are proposed MVP non-goals. Proposed evolution: job search and knowledge retention, continuous career management, then proactive assistance; commercialization timing is open.
+## Candidate Jobs to Be Done (PROPOSED)
+- JTBD-001: When actively searching, help me identify relevant, available opportunities without repeatedly browsing multiple sources.
+- JTBD-002: When an opportunity is worth pursuing, help me prepare truthful, tailored application materials with minimal repeated work.
+- JTBD-003: When evaluating opportunities or offers, help me balance time to employment with job quality.
+- JTBD-004: When a search ends or resumes, retain reusable career knowledge so I do not start from scratch.
+## Measurement design (PROPOSED)
+Track time separately for opportunity discovery, application preparation, interview/task preparation, and participation in interviews/tasks. Measure browsing reduction against a comparable browsing-only baseline; do not equate total recruitment effort with browsing effort. Baseline units and acceptable target remain open. Do not store personal search history in the public repository.
 JTBD and journeys remain to be validated.

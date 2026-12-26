@@ -10,3 +10,5 @@ Deferred from current phase: implementation, final stack, database design, autom
 - Target employment within less than six months with reduced manual browsing.
 ## Proposed non-goals
 Multi-user accounts, billing, commercial onboarding and proactive ongoing career monitoring. These are not final scope decisions.
+## Accepted problem priorities
+P-002 (manual opportunity discovery), P-004 (CV tailoring), P-006 (expired listings). No internal ranking or final feature scope approved. Optimize both search speed and job quality. Measure time from active search start to signed contract.

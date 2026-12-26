@@ -11,3 +11,6 @@
 | D-008 | 2026-12-26 | ACCEPTED | Single-user MVP with future commercial intent. | PO answer Q-004. |
 | D-009 | 2026-12-26 | ACCEPTED | Target employment in less than six months while reducing manual job-board browsing. | PO answer Q-005; not a guaranteed outcome. |
 | D-010 | 2026-12-26 | PROPOSED | Avoid hardcoding product behavior to a particular person; defer commercial infrastructure. | Preserve future commercialization options without MVP scope creep. |
+| D-011 | 2026-12-26 | ACCEPTED | Optimize both time to employment and job quality. | PO answer Q-006; thresholds and conflict policy remain open. |
+| D-012 | 2026-12-26 | ACCEPTED | Measure time to employment from active search start to signed contract. | PO approval Q-007. |
+| D-013 | 2026-12-26 | ACCEPTED | Prioritize P-002, P-004 and P-006 in MVP discovery. | PO approval Q-009; not final feature scope. |
