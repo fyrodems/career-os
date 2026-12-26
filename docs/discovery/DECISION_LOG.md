@@ -42,3 +42,8 @@
 | D-039 | 2026-12-26 | ACCEPTED | Prepare tailored CVs, cover letters, recruiter messages and application form answers. | PO Q-036. |
 | D-040 | 2026-12-26 | ACCEPTED | Support detailed recruitment statuses: preparation, approval, submitted, screening, interviews, task, offer, rejection, withdrawal and hired. | PO Q-037. |
 | D-041 | 2026-12-26 | ACCEPTED | Repeat recommendations after a defined interval or material listing change; interval TBD. | PO Q-038. |
+| D-042 | 2026-12-26 | ACCEPTED | Support standard and user-defined Career Mission criteria. | PO Q-039. |
+| D-043 | 2026-12-26 | ACCEPTED | Discover opportunities across job boards, LinkedIn, employer websites, specialist portals, public institutions and user-defined sources, subject to feasibility. | PO Q-040. |
+| D-044 | 2026-12-26 | ACCEPTED | Support manual opportunity import from URL, text, file or screenshot. | PO Q-041. |
+| D-045 | 2026-12-26 | ACCEPTED | Maintain one tailored CV per opportunity; preserve master CV independently. Editing and revision semantics remain open. | PO Q-042. |
+| D-046 | 2026-12-26 | ACCEPTED | Provide deadline reminders; automated follow-up drafting is not selected by Q-043. | PO Q-043. |

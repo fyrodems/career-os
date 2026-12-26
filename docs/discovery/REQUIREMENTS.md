@@ -56,3 +56,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-035 | Functional | Prepare tailored CVs, cover letters, recruiter messages and application form answers. | TBD | ACCEPTED | PO Q-036 | Detailed criteria TBD. |
 | R-036 | Functional | Support detailed recruitment statuses: preparation, approval, submitted, screening, interviews, task, offer, rejection, withdrawal and hired. | TBD | ACCEPTED | PO Q-037 | Detailed criteria TBD. |
 | R-037 | Functional | Repeat recommendations after a defined interval or material listing change; interval TBD. | TBD | ACCEPTED | PO Q-038 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-038 | Functional | Support standard and user-defined Career Mission criteria. | TBD | ACCEPTED | PO Q-039 | Detailed criteria TBD. |
+| R-039 | Functional | Discover opportunities across job boards, LinkedIn, employer websites, specialist portals, public institutions and user-defined sources, subject to feasibility. | TBD | ACCEPTED | PO Q-040 | Detailed criteria TBD. |
+| R-040 | Functional | Support manual opportunity import from URL, text, file or screenshot. | TBD | ACCEPTED | PO Q-041 | Detailed criteria TBD. |
+| R-041 | Functional | Maintain one tailored CV per opportunity; preserve master CV independently. Editing and revision semantics remain open. | TBD | ACCEPTED | PO Q-042 | Detailed criteria TBD. |
+| R-042 | Functional | Provide deadline reminders; automated follow-up drafting is not selected by Q-043. | TBD | ACCEPTED | PO Q-043 | Detailed criteria TBD. |

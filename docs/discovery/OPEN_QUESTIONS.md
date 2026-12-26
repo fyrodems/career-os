@@ -42,8 +42,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-036 | ACCEPTED | Prepare tailored CVs, cover letters, recruiter messages and application form answers. | Resolved direction |
 | Q-037 | ACCEPTED | Support detailed recruitment statuses: preparation, approval, submitted, screening, interviews, task, offer, rejection, withdrawal and hired. | Resolved direction |
 | Q-038 | ACCEPTED | Repeat recommendations after a defined interval or material listing change; interval TBD. | Resolved direction |
-| Q-039 | OPEN | What criteria should a Career Mission support? | Capabilities |
-| Q-040 | OPEN | Which sources should Job Radar discover opportunities from? | Capabilities |
-| Q-041 | OPEN | Should users be able to import opportunities manually? | Capabilities |
-| Q-042 | OPEN | How should CV Lab handle document variants and editing? | Capabilities |
-| Q-043 | OPEN | How should the system handle application deadlines and follow-ups? | Capabilities |
+| Q-039 | ACCEPTED | Support standard and user-defined Career Mission criteria. | Resolved direction |
+| Q-040 | ACCEPTED | Discover opportunities across job boards, LinkedIn, employer websites, specialist portals, public institutions and user-defined sources, subject to feasibility. | Resolved direction |
+| Q-041 | ACCEPTED | Support manual opportunity import from URL, text, file or screenshot. | Resolved direction |
+| Q-042 | ACCEPTED | Maintain one tailored CV per opportunity; preserve master CV independently. Editing and revision semantics remain open. | Resolved direction |
+| Q-043 | ACCEPTED | Provide deadline reminders; automated follow-up drafting is not selected by Q-043. | Resolved direction |
+| Q-044 | OPEN | What interview preparation capabilities should be supported? | Capabilities |
+| Q-045 | OPEN | What recruitment task assistance should be supported? | Capabilities |
+| Q-046 | OPEN | What company intelligence should be supported? | Capabilities |
+| Q-047 | OPEN | What career analytics should be supported? | Capabilities |
+| Q-048 | OPEN | How should the Orchestrator present actions and coordinate workflows? | Capabilities |
