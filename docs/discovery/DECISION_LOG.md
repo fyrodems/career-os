@@ -52,3 +52,8 @@
 | D-049 | 2026-12-26 | ACCEPTED | Company Intelligence: basic company information capability deferred beyond first MVP. | PO Q-046; explicit deferral where stated. |
 | D-050 | 2026-12-26 | ACCEPTED | Career Analytics: funnel, response rates, response times, source and document effectiveness, trends and improvement recommendations. | PO Q-047; explicit deferral where stated. |
 | D-051 | 2026-12-26 | ACCEPTED | Orchestrator: dashboard, state-aware conversational assistant and proactive suggestions for approval. | PO Q-048; explicit deferral where stated. |
+| D-052 | 2026-12-26 | ACCEPTED | Career Strategy deferred beyond first MVP. | PO Q-049. |
+| D-053 | 2026-12-26 | ACCEPTED | Salary Research and Negotiation Coach deferred beyond first MVP. | PO Q-050. |
+| D-054 | 2026-12-26 | ACCEPTED | Standalone Skill Gap Analysis and Portfolio Management deferred beyond first MVP; opportunity-specific competency gap analysis remains accepted. | PO Q-051. |
+| D-055 | 2026-12-26 | ACCEPTED | Allow manual and AI-directed edits to one current tailored CV per opportunity. | PO Q-052. |
+| D-056 | 2026-12-26 | ACCEPTED | Approve capability discovery and close session 03. | PO Q-053. |

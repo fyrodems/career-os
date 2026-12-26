@@ -18,3 +18,5 @@ Accepted efficiency targets and preference model: see product vision and R-013â€
 - Functional Interview Coach deferred; placeholder only.
 - Recruitment Tasks capability deferred.
 - Company Intelligence capability deferred. Basic employer identification within a job listing is not excluded by this decision.
+
+Additional explicit first MVP exclusions: Career Strategy, Salary Research, Negotiation Coach, standalone Skill Gap Analysis and Portfolio Management. Opportunity-specific fit analysis remains accepted.

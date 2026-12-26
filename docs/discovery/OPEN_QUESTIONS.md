@@ -52,8 +52,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-046 | ACCEPTED | Company Intelligence: basic company information capability deferred beyond first MVP. | Resolved |
 | Q-047 | ACCEPTED | Career Analytics: funnel, response rates, response times, source and document effectiveness, trends and improvement recommendations. | Resolved |
 | Q-048 | ACCEPTED | Orchestrator: dashboard, state-aware conversational assistant and proactive suggestions for approval. | Resolved |
-| Q-049 | OPEN | What scope should Career Strategy support? | Capabilities |
-| Q-050 | OPEN | What scope should Salary Research and Negotiation Coach support? | Capabilities |
-| Q-051 | OPEN | What scope should Skill Gap Analysis and Portfolio Management support? | Capabilities |
-| Q-052 | OPEN | Should the single tailored CV remain editable before submission? | Capabilities |
-| Q-053 | OPEN | Approve capability discovery or request another round. | Capabilities |
+| Q-049 | ACCEPTED | Career Strategy deferred beyond first MVP. | Resolved |
+| Q-050 | ACCEPTED | Salary Research and Negotiation Coach deferred beyond first MVP. | Resolved |
+| Q-051 | ACCEPTED | Standalone Skill Gap Analysis and Portfolio Management deferred beyond first MVP; opportunity-specific competency gap analysis remains accepted. | Resolved |
+| Q-052 | ACCEPTED | Allow manual and AI-directed edits to one current tailored CV per opportunity. | Resolved |
+| Q-053 | ACCEPTED | Approve capability discovery and close session 03. | Resolved |
+| Q-054 | OPEN | What categories of career knowledge should be retained? | Knowledge |
+| Q-055 | OPEN | How should existing career knowledge be imported? | Knowledge |
+| Q-056 | OPEN | How should factual claims be verified and classified? | Knowledge |
+| Q-057 | OPEN | How should AI-proposed updates to career knowledge be approved? | Knowledge |
+| Q-058 | OPEN | What should the relationship between master CV and career knowledge be? | Knowledge |

@@ -73,3 +73,10 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-046 | Functional | Career Analytics: funnel, response rates, response times, source and document effectiveness, trends and improvement recommendations. | TBD | ACCEPTED | PO Q-047 | Detailed criteria TBD. |
 | R-047 | Functional | Orchestrator: dashboard, state-aware conversational assistant and proactive suggestions for approval. | TBD | ACCEPTED | PO Q-048 | Detailed criteria TBD. |
 | R-048 | Functional | First MVP includes an Interview Coach placeholder without functional interview preparation. | TBD | ACCEPTED | PO Q-044 clarification | Placeholder does not imply working interview preparation. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-049 | Functional | Career Strategy deferred beyond first MVP. | Won't (first MVP) | DEFERRED | PO Q-049 | Detailed criteria TBD. |
+| R-050 | Functional | Salary Research and Negotiation Coach deferred beyond first MVP. | Won't (first MVP) | DEFERRED | PO Q-050 | Detailed criteria TBD. |
+| R-051 | Functional | Standalone Skill Gap Analysis and Portfolio Management deferred beyond first MVP; opportunity-specific competency gap analysis remains accepted. | Won't (first MVP) | DEFERRED | PO Q-051 | Detailed criteria TBD. |
+| R-052 | Functional | Allow manual and AI-directed edits to one current tailored CV per opportunity. | TBD | ACCEPTED | PO Q-052 | Detailed criteria TBD. |

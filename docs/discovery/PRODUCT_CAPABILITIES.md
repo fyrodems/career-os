@@ -1,5 +1,5 @@
 # Product capabilities
-Status: PROPOSED
+Status: ACCEPTED — capability discovery approved; final MVP scope pending
 Session 03. Elicit opportunity details, fit explanations, application documents, recruitment statuses and repeated recommendation behavior (Q-034–Q-038). Candidate capabilities are not final module boundaries or approved MVP scope. Preserve all accepted workflow and approval rules.
 
 ## Accepted opportunity and application capabilities
@@ -25,3 +25,10 @@ Next: Q-044–Q-048. Source access, reminder delivery, document editing and revi
 - Career Analytics: funnel, response rates, response times, source and document effectiveness, trends and improvement recommendations.
 - Orchestrator: dashboard, state-aware conversational assistant and proactive suggestions for approval.
 Next: Q-049–Q-053. Analytics and orchestration MVP depth remains open.
+
+## Final decisions
+- Career Strategy deferred beyond first MVP.
+- Salary Research and Negotiation Coach deferred beyond first MVP.
+- Standalone Skill Gap Analysis and Portfolio Management deferred beyond first MVP; opportunity-specific competency gap analysis remains accepted.
+- Allow manual and AI-directed edits to one current tailored CV per opportunity.
+- Approve capability discovery and close session 03.
