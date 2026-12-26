@@ -9,10 +9,15 @@ Blocking flags are preliminary.
 | Q-005 | ACCEPTED | Employment in less than six months with less manual browsing. | Resolved |
 | Q-006 | ACCEPTED | Both search speed and job quality matter; thresholds and trade-off policy deferred to Q-012. | Resolved direction |
 | Q-007 | ACCEPTED | Active search start to signed contract. | Resolved |
-| Q-008 | OPEN | Initial estimate mixes browsing and other recruitment activities; time unit and target are not yet clear. Clarify via Q-010 and Q-011. | Yes — efficiency baseline |
+| Q-008 | ACCEPTED | Historical estimate represents total recruitment effort, not browsing alone; target accepted in Q-011. | Resolved for vision; detailed baseline deferred to session 09 |
 | Q-009 | ACCEPTED | P-002, P-004 and P-006 accepted as top three; no internal ranking specified. | Resolved |
-| Q-010 | OPEN | Clarify time estimate unit (daily or weekly) and whether it covers browsing only or total recruitment effort. | Yes — measurement |
-| Q-011 | OPEN | What target for manual browsing/review time is acceptable? | Yes — efficiency target |
-| Q-012 | OPEN | When speed and quality conflict, should mandatory job criteria remain hard constraints or may the system recommend exceptions for approval? | Yes — goal policy |
-| Q-013 | OPEN | Validate candidate JTBD-001–004 and proposed vision; identify missing needs or approve session 01 explicitly. | Yes — vision approval |
+| Q-010 | ACCEPTED | Estimate is daily and includes all recruitment activities; personal historical values intentionally omitted. | Resolved |
+| Q-011 | ACCEPTED | 5–10 min/day recommendation review, at most 30 min/week recruitment management; no manual browsing as desired end state. | Resolved |
+| Q-012 | ACCEPTED | Hard, soft and flexible preference model. | Resolved direction |
+| Q-013 | ACCEPTED | Vision, JTBD and direction explicitly approved. | Resolved |
+| Q-014 | OPEN | How should a new job-search cycle start: guided setup, reuse previous settings, or both? | Workflow |
+| Q-015 | OPEN | Should opportunity discovery be scheduled, on demand, or hybrid? | Workflow |
+| Q-016 | OPEN | How should recommendations be reviewed: ranked digest, inbox, immediate alerts, or combination? | Workflow |
+| Q-017 | OPEN | What should happen when the user approves an opportunity: draft immediately, ask missing questions, or review first? | Workflow |
+| Q-018 | OPEN | How should application progress be captured: manually, assisted from communications, or hybrid? | Workflow |
 Future questions: private operational data boundary, meaning of single source of truth for personal records, integration capabilities, autonomy and approval rules.

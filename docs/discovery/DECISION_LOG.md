@@ -14,3 +14,6 @@
 | D-011 | 2026-12-26 | ACCEPTED | Optimize both time to employment and job quality. | PO answer Q-006; thresholds and conflict policy remain open. |
 | D-012 | 2026-12-26 | ACCEPTED | Measure time to employment from active search start to signed contract. | PO approval Q-007. |
 | D-013 | 2026-12-26 | ACCEPTED | Prioritize P-002, P-004 and P-006 in MVP discovery. | PO approval Q-009; not final feature scope. |
+| D-014 | 2026-12-26 | ACCEPTED | Target 5–10 minutes/day reviewing recommendations, at most 30 minutes/week managing recruitment processes, and no manual job-board browsing in the desired end state; interviews and tasks counted separately. | PO Q-011; detailed measurement in session 09. |
+| D-015 | 2026-12-26 | ACCEPTED | Hard constraints exclude noncompliant offers; soft preferences reduce fit; flexible preferences permit justified exceptions. | PO Q-012; unknown values and scoring rules TBD. |
+| D-016 | 2026-12-26 | ACCEPTED | Approve product vision, JTBD-001–004 and long-term development direction; close discovery session 01. | Explicit PO Q-013 approval. |

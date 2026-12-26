@@ -14,4 +14,6 @@ Statuses: PROPOSED, ACCEPTED, REJECTED, DEFERRED, OPEN. Priority proposal: Must,
 | R-010 | Functional | MVP supports retention of career knowledge between active job searches. | TBD | ACCEPTED | PO answer Q-003 | Knowledge remains retrievable across search periods; detailed lifecycle TBD. |
 | R-011 | Scope | MVP serves one user. | Must | ACCEPTED | PO answer Q-004 | Core workflows work for a single user; multi-user functionality not required. |
 | R-012 | NFR | Product behavior should be configurable rather than hardcoded to a particular person. | TBD | PROPOSED | Future commercial intent | TBD |
+| R-013 | Business | Support hard constraints, soft preferences and flexible preferences in opportunity evaluation. | TBD | ACCEPTED | PO Q-012; balance speed and quality | Noncompliant known hard constraints exclude offers; soft mismatches lower fit; flexible exceptions have rationale. Unknown values TBD. |
+| R-014 | Usability | Target daily recommendation review of 5–10 minutes and weekly recruitment management of at most 30 minutes. | TBD | ACCEPTED | PO Q-011; reduce effort | Measure representative workflows separately from interviews and tasks; protocol TBD. |
 Further requirements, dependencies, risks, edge cases and measurable criteria to be elicited.

@@ -12,3 +12,4 @@ Deferred from current phase: implementation, final stack, database design, autom
 Multi-user accounts, billing, commercial onboarding and proactive ongoing career monitoring. These are not final scope decisions.
 ## Accepted problem priorities
 P-002 (manual opportunity discovery), P-004 (CV tailoring), P-006 (expired listings). No internal ranking or final feature scope approved. Optimize both search speed and job quality. Measure time from active search start to signed contract.
+Accepted efficiency targets and preference model: see product vision and R-013–R-014. These do not imply approval of specific features or technical implementation.

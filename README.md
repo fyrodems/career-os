@@ -1,6 +1,8 @@
 # Career OS
 
-A version-controlled, semi-automated job search management system.
+A personal, AI-assisted career management system with a job-search-first MVP and long-term proactive career management ambitions.
+
+See [approved product vision](docs/discovery/PRODUCT_VISION.md).
 
 ## Principles
 - Repository is the source of truth; chat sessions are replaceable.
@@ -10,7 +12,7 @@ A version-controlled, semi-automated job search management system.
 - Verify offer availability before recommending it.
 - Do not store personal data while the repository is public.
 
-## Planned modules
+## Candidate modules (not approved scope)
 Orchestrator, Job Radar, CV Lab, Application Manager, Interview Coach, Career Analytics, Career Strategy.
 
 ## Session protocol
