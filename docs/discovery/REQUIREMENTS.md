@@ -80,3 +80,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-050 | Functional | Salary Research and Negotiation Coach deferred beyond first MVP. | Won't (first MVP) | DEFERRED | PO Q-050 | Detailed criteria TBD. |
 | R-051 | Functional | Standalone Skill Gap Analysis and Portfolio Management deferred beyond first MVP; opportunity-specific competency gap analysis remains accepted. | Won't (first MVP) | DEFERRED | PO Q-051 | Detailed criteria TBD. |
 | R-052 | Functional | Allow manual and AI-directed edits to one current tailored CV per opportunity. | TBD | ACCEPTED | PO Q-052 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-053 | Functional | Career Memory retains experience, education, skills, projects, responsibilities, achievements, certificates, evidence, goals, preferences, recruitment history, feedback and career decisions. | TBD | ACCEPTED | PO Q-054 | Detailed criteria TBD. |
+| R-054 | Functional | Support import of CVs, documents, professional profiles and other materials plus AI-assisted elicitation. | TBD | ACCEPTED | PO Q-055 | Detailed criteria TBD. |
+| R-055 | Functional | Distinguish user-confirmed, documented, inferred and outdated information; retain provenance. These attributes may overlap; detailed semantics remain open. | TBD | ACCEPTED | PO Q-056 | Detailed criteria TBD. |
+| R-056 | Functional | Automatically retain newly discovered information as unconfirmed; require approval before use in CVs. | TBD | ACCEPTED | PO Q-057 | Detailed criteria TBD. |
+| R-057 | Functional | Career Memory is the authoritative career knowledge source; master CV is a separate derived document. | TBD | ACCEPTED | PO Q-058 | Detailed criteria TBD. |

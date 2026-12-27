@@ -57,8 +57,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-051 | ACCEPTED | Standalone Skill Gap Analysis and Portfolio Management deferred beyond first MVP; opportunity-specific competency gap analysis remains accepted. | Resolved |
 | Q-052 | ACCEPTED | Allow manual and AI-directed edits to one current tailored CV per opportunity. | Resolved |
 | Q-053 | ACCEPTED | Approve capability discovery and close session 03. | Resolved |
-| Q-054 | OPEN | What categories of career knowledge should be retained? | Knowledge |
-| Q-055 | OPEN | How should existing career knowledge be imported? | Knowledge |
-| Q-056 | OPEN | How should factual claims be verified and classified? | Knowledge |
-| Q-057 | OPEN | How should AI-proposed updates to career knowledge be approved? | Knowledge |
-| Q-058 | OPEN | What should the relationship between master CV and career knowledge be? | Knowledge |
+| Q-054 | ACCEPTED | Career Memory retains experience, education, skills, projects, responsibilities, achievements, certificates, evidence, goals, preferences, recruitment history, feedback and career decisions. | Resolved |
+| Q-055 | ACCEPTED | Support import of CVs, documents, professional profiles and other materials plus AI-assisted elicitation. | Resolved |
+| Q-056 | ACCEPTED | Distinguish user-confirmed, documented, inferred and outdated information; retain provenance. These attributes may overlap; detailed semantics remain open. | Resolved |
+| Q-057 | ACCEPTED | Automatically retain newly discovered information as unconfirmed; require approval before use in CVs. | Resolved |
+| Q-058 | ACCEPTED | Career Memory is the authoritative career knowledge source; master CV is a separate derived document. | Resolved |
+| Q-059 | OPEN | How should conflicting career facts be resolved? | Knowledge |
+| Q-060 | OPEN | How should outdated career knowledge be managed? | Knowledge |
+| Q-061 | OPEN | How should users review and approve pending knowledge? | Knowledge |
+| Q-062 | OPEN | How should knowledge be exported and transferred? | Knowledge |
+| Q-063 | OPEN | How should sent application documents be retained? | Knowledge |

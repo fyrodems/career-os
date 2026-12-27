@@ -57,3 +57,9 @@
 | D-054 | 2026-12-26 | ACCEPTED | Standalone Skill Gap Analysis and Portfolio Management deferred beyond first MVP; opportunity-specific competency gap analysis remains accepted. | PO Q-051. |
 | D-055 | 2026-12-26 | ACCEPTED | Allow manual and AI-directed edits to one current tailored CV per opportunity. | PO Q-052. |
 | D-056 | 2026-12-26 | ACCEPTED | Approve capability discovery and close session 03. | PO Q-053. |
+
+| D-057 | 2026-12-27 | ACCEPTED | Career Memory retains experience, education, skills, projects, responsibilities, achievements, certificates, evidence, goals, preferences, recruitment history, feedback and career decisions. | PO Q-054. |
+| D-058 | 2026-12-27 | ACCEPTED | Support import of CVs, documents, professional profiles and other materials plus AI-assisted elicitation. | PO Q-055. |
+| D-059 | 2026-12-27 | ACCEPTED | Distinguish user-confirmed, documented, inferred and outdated information; retain provenance. These attributes may overlap; detailed semantics remain open. | PO Q-056. |
+| D-060 | 2026-12-27 | ACCEPTED | Automatically retain newly discovered information as unconfirmed; require approval before use in CVs. | PO Q-057. |
+| D-061 | 2026-12-27 | ACCEPTED | Career Memory is the authoritative career knowledge source; master CV is a separate derived document. | PO Q-058. |
