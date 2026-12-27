@@ -93,3 +93,9 @@
 | D-084 | 2026-12-27 | ACCEPTED | Compare commercial APIs, local models, self-hosting, BYOK and hybrid execution during feasibility. | PO Q-081. |
 | D-085 | 2026-12-27 | ACCEPTED | Provide global and individual automation controls and configurable notifications. | PO Q-082. |
 | D-086 | 2026-12-27 | ACCEPTED | Continue AI and automation discovery for another round. | PO Q-083. |
+
+| D-087 | 2026-12-27 | ACCEPTED | Validate agent outputs with automated rules and additional AI review for high-risk tasks; existing human approvals remain mandatory. | PO Q-084. |
+| D-088 | 2026-12-27 | ACCEPTED | Propose persistent behavioral rules from user corrections; require user approval before applying them. | PO Q-085. |
+| D-089 | 2026-12-27 | ACCEPTED | Allow configurable agent instructions with change history and protection of higher-level safety rules. | PO Q-086. |
+| D-090 | 2026-12-27 | ACCEPTED | Verify ambiguous external action outcomes before retrying; stop and request user decision if uncertainty persists. | PO Q-087. |
+| D-091 | 2026-12-27 | ACCEPTED | Provide AI Task Center with task list, progress, queue, dependencies, errors, pause, cancellation and resume controls. | PO Q-088. |

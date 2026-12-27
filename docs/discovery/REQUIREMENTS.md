@@ -124,3 +124,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 |---|---|---|---|---|---|---|
 | R-077 | Non-functional | Minimize unnecessary AI calls; use deterministic mechanisms where appropriate. | TBD | ACCEPTED | PO Q-080 | Detailed criteria TBD. |
 | R-078 | Functional | Provide global and individual automation controls and configurable notifications. | TBD | ACCEPTED | PO Q-082 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-079 | Functional | Validate agent outputs with automated rules and additional AI review for high-risk tasks; existing human approvals remain mandatory. | TBD | ACCEPTED | PO Q-084 | Detailed criteria TBD. |
+| R-080 | Functional | Propose persistent behavioral rules from user corrections; require user approval before applying them. | TBD | ACCEPTED | PO Q-085 | Detailed criteria TBD. |
+| R-081 | Functional | Allow configurable agent instructions with change history and protection of higher-level safety rules. | TBD | ACCEPTED | PO Q-086 | Detailed criteria TBD. |
+| R-082 | Functional | Verify ambiguous external action outcomes before retrying; stop and request user decision if uncertainty persists. | TBD | ACCEPTED | PO Q-087 | Detailed criteria TBD. |
+| R-083 | Functional | Provide AI Task Center with task list, progress, queue, dependencies, errors, pause, cancellation and resume controls. | TBD | ACCEPTED | PO Q-088 | Detailed criteria TBD. |

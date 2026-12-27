@@ -87,8 +87,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-081 | ACCEPTED | Compare commercial APIs, local models, self-hosting, BYOK and hybrid execution during feasibility. | Resolved |
 | Q-082 | ACCEPTED | Provide global and individual automation controls and configurable notifications. | Resolved |
 | Q-083 | ACCEPTED | Continue AI and automation discovery for another round. | Resolved |
-| Q-084 | OPEN | How should agent outputs be validated? | AI & Automation |
-| Q-085 | OPEN | How should user corrections influence future behavior? | AI & Automation |
-| Q-086 | OPEN | How should agent instructions be governed? | AI & Automation |
-| Q-087 | OPEN | How should approval expiry and ambiguous external action outcomes be handled? | AI & Automation |
-| Q-088 | OPEN | How should users inspect and intervene in agent task execution? | AI & Automation |
+| Q-084 | ACCEPTED | Validate agent outputs with automated rules and additional AI review for high-risk tasks; existing human approvals remain mandatory. | Resolved direction |
+| Q-085 | ACCEPTED | Propose persistent behavioral rules from user corrections; require user approval before applying them. | Resolved direction |
+| Q-086 | ACCEPTED | Allow configurable agent instructions with change history and protection of higher-level safety rules. | Resolved direction |
+| Q-087 | ACCEPTED | Verify ambiguous external action outcomes before retrying; stop and request user decision if uncertainty persists. | Resolved direction |
+| Q-088 | ACCEPTED | Provide AI Task Center with task list, progress, queue, dependencies, errors, pause, cancellation and resume controls. | Resolved direction |
+| Q-089 | OPEN | When should explicit action authorization expire? | AI & Automation |
+| Q-090 | OPEN | How should the system prioritize tasks and dependencies? | AI & Automation |
+| Q-091 | OPEN | How should AI-generated results expose evidence and uncertainty? | AI & Automation |
+| Q-092 | OPEN | How should agent instruction changes be tested before activation? | AI & Automation |
+| Q-093 | OPEN | Approve AI discovery with economic feasibility outstanding or request another round. | AI & Automation |

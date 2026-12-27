@@ -27,3 +27,11 @@ Next: Q-079–Q-083.
 - Provide global and individual automation controls and configurable notifications.
 - Continue AI and automation discovery for another round.
 Q-077 remains open. Q-079 billing selection deferred. Q-081 is a feasibility analysis commitment, not an implementation requirement for all five options. Next: Q-084–Q-088. No automation configured.
+
+## Accepted validation, adaptation and task controls
+- Validate agent outputs with automated rules and additional AI review for high-risk tasks; existing human approvals remain mandatory.
+- Propose persistent behavioral rules from user corrections; require user approval before applying them.
+- Allow configurable agent instructions with change history and protection of higher-level safety rules.
+- Verify ambiguous external action outcomes before retrying; stop and request user decision if uncertainty persists.
+- Provide AI Task Center with task list, progress, queue, dependencies, errors, pause, cancellation and resume controls.
+AI Task Center, Activity Log and agent configuration are distinct conceptual responsibilities, not mandated separate screens or services. AI review does not replace human authorization. High-risk classification, retry limits, cancellation semantics and MVP depth remain open. Next: Q-089–Q-093.
