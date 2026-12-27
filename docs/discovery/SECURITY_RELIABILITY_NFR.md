@@ -1,5 +1,5 @@
 # Security, Reliability & Non-functional Requirements — Session 07
-Status: OPEN — Discovery. Started 2026-12-27 after explicit Q-132 approval of session 06. First-round Q-133/134/135/137 directions accepted; Q-136 unresolved pending clarification. No implementation, chosen architecture, database design, host configuration, real account access or personal data.
+Status: OPEN — Discovery. Started 2026-12-27 after explicit Q-132 approval of session 06. First-round Q-133–Q-137 directions accepted. Q-136 clarified and approved (hybrid AI transfer). No implementation, chosen architecture, database design, host configuration, real account access or personal data.
 
 ## Accepted constraints carried forward
 - Single-user MVP; future commercialization is deferred. Public GitHub repository contains only project documentation/synthetic examples (R-002). Local/private-cloud portability allowed; actual architecture TBD (R-063).
@@ -30,3 +30,17 @@ After first round, ask remaining authorization, data durability, failure and rel
 - Q-135: recruitment metadata, status, necessary excerpts and source links; no full-message/attachment retention by default (R-128).
 - Q-137: technical diagnostic retention maximum one year (R-129); separate durable business/authorization history and deletion controls TBD.
 - Q-136: provisional local/manual sensitive-data processing option, with explicit uncertainty and clarification request. Do NOT mark accepted. An external inference system processes input outside the user's local device (including ChatGPT plan usage via SIWC and the standard OpenAI API; a locally running Career OS client does not make provider inference local). Distinguish user-controlled private remote deployment from provider-managed processing. Clarify that professional experience/skills and direct identifiers/confidential content can be treated differently if explicitly approved; removing direct identifiers is not a guarantee of anonymization. Explain impact: always-local/manual restricted content can still coexist with permitted cloud tasks using minimized context under approved policy; if all professional details are restricted then cloud CV tailoring is substantially limited. No sensitive-data transmission authorized by this clarification.
+
+## Final Q-136 answer and data classification direction
+The PO explicitly chose the hybrid model and clarified that given name, surname, phone and email may be passed to external AI. This supersedes the earlier provisional local/manual-only preference; the earlier checkpoint is historical. It is not a blanket grant to every model, provider or purpose. Minimize context: omit identifiers if not needed, allow relevant career information and necessary contact details only in permitted provider/purpose/category context after provider terms and security checks. Restricted particularly sensitive content remains local/manual; credentials, passwords, access keys and tokens never sent to models. Mail data transfer remains subject to applicable provider policy and security gate; process only relevant permitted excerpts. The policy does not grant actual account access or current real-data processing. Exact category/retention rules, provider approval and test criteria to be finalized; pseudonymized content is not necessarily anonymous.
+
+## Round 2 — Q-138–Q-142 (OPEN)
+| ID | Topic | Proposed default | Trade-off |
+|---|---|---|---|
+| Q-138 | Owner account and authentication strength | No public registration, one owner account; strong second factor for remote access, optional locally; application sign-in always. | MFA everywhere increases protection and friction. Exact method TBD. |
+| Q-139 | Storage/transport protection | Encrypt stored private data and use secure transport; protected key access, no secrets in logs; additional encryption for higher-risk data considered. | User-held/client-side encryption may restrict unattended operations, indexing, recovery. |
+| Q-140 | High-risk authorization expiry | Single specific action, one use, 24-hour default expiry, immediate revocation and payload-change invalidation. | 1 hour reduces window; per-action expiry gives control with more decisions. |
+| Q-141 | Disconnect vs retention | Stop future operations and revoke access; retain approved imported data/provenance unless user separately explicitly deletes after impact disclosure. | A keep/delete choice on disconnect can reduce steps but should not surprise user; deletion semantics and backups still TBD. |
+| Q-142 | Untrusted content | Treat source text as data only, never authority; flag suspicious content, block affected action and require review, allow independently safe unaffected tasks. | Quarantine entire item reduces risk but can hide useful data; deterministic unaffected processing can continue with warning. |
+
+No implementation or new round-2 decisions yet. Next rounds: data durability and failure recovery; reliability and other NFRs.

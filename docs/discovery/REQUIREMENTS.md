@@ -217,4 +217,8 @@ Historical note: R-075 is the previous provisional budget direction; R-101 and R
 | R-128 | Privacy | Retain recruitment mailbox metadata, status, necessary excerpts and links to original messages by default; exclude full-message/attachment archival and irrelevant content by default. | TBD | ACCEPTED | PO Q-135/R-125 | Synthetic mailbox retention and exclusion tests; deletion and excerpt policy TBD. |
 | R-129 | Non-functional | Limit technical diagnostic log retention to a maximum of one year; separate recruitment and authorization history lifecycle, redact content and secrets. | TBD | ACCEPTED | PO Q-137/R-071 | No technical log retained past one year under approved policy; shorter default, deletion/backup details TBD. |
 
-Q-136 remains OPEN because the PO asked for clarification of the external-model definition before confirming. No new transfer permission inferred.
+Q-136 clarified and approved; provisional local-only option superseded.
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-130 | Privacy | Classify data and minimize AI context in a hybrid processing policy. Permit necessary career context and contact details (given name, surname, phone, email) to approved external models under permitted purposes/provider and security gates; restrict particularly sensitive content to approved local/manual processing and prohibit secrets in prompts. | TBD | ACCEPTED | Final PO Q-136 | Test category-based allow/deny decisions, minimized payload and mailbox policy; no unnecessary identifiers, secret disclosure or unrestricted transfer. Exact category definitions and retention/provider eligibility TBD. |
