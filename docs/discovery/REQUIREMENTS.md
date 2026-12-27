@@ -147,3 +147,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-090 | Functional | Read recruitment messages, propose status updates, prepare replies and send only with explicit authorization. | TBD | ACCEPTED | PO Q-096 | Detailed criteria TBD. |
 | R-091 | Functional | Support PDF, DOCX, Markdown, plain text, image import and structured data exchange formats; detailed import/export matrix remains open. | TBD | ACCEPTED | PO Q-097 | Detailed criteria TBD. |
 | R-092 | Functional | Provide central integration management with permission scope, connection status, testing and disconnection. | TBD | ACCEPTED | PO Q-098 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-093 | Functional | Do not use AI for job-source extraction, including fallback; report parser failure. | Must | ACCEPTED | PO Q-099 | Detailed criteria TBD. |
+| R-094 | Functional | Reuse analysis results and reanalyze only after material changes to listing, career knowledge or matching criteria. | TBD | ACCEPTED | PO Q-100 | Detailed criteria TBD. |
+| R-095 | Functional | Use bounded permitted recovery attempts, expose integration status and propose alternatives. | TBD | ACCEPTED | PO Q-101 | Detailed criteria TBD. |
+| R-096 | Functional | Provide internal calendar and optional external calendar integrations; external event creation requires approval. | TBD | ACCEPTED | PO Q-102 | Detailed criteria TBD. |
+| R-097 | Constraint | Before MVP inclusion, verify integration access, terms, costs, data quality, stability, limits and alternatives. | TBD | ACCEPTED | PO Q-103 | Detailed criteria TBD. |

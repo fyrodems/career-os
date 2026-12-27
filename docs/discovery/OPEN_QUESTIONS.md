@@ -102,8 +102,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-096 | ACCEPTED | Read recruitment messages, propose status updates, prepare replies and send only with explicit authorization. | Resolved direction |
 | Q-097 | ACCEPTED | Support PDF, DOCX, Markdown, plain text, image import and structured data exchange formats; detailed import/export matrix remains open. | Resolved direction |
 | Q-098 | ACCEPTED | Provide central integration management with permission scope, connection status, testing and disconnection. | Resolved direction |
-| Q-099 | OPEN | What source extraction fallback should be allowed when deterministic parsing fails? | Integrations & Feasibility |
-| Q-100 | OPEN | How should repeated source scans and unchanged listings be handled? | Integrations & Feasibility |
-| Q-101 | OPEN | How should source access restrictions and failures be handled? | Integrations & Feasibility |
-| Q-102 | OPEN | Which calendar integrations should be evaluated? | Integrations & Feasibility |
-| Q-103 | OPEN | What source feasibility evidence should be required before MVP inclusion? | Integrations & Feasibility |
+| Q-099 | ACCEPTED | Do not use AI for job-source extraction, including fallback; report parser failure. | Resolved direction |
+| Q-100 | ACCEPTED | Reuse analysis results and reanalyze only after material changes to listing, career knowledge or matching criteria. | Resolved direction |
+| Q-101 | ACCEPTED | Use bounded permitted recovery attempts, expose integration status and propose alternatives. | Resolved direction |
+| Q-102 | ACCEPTED | Provide internal calendar and optional external calendar integrations; external event creation requires approval. | Resolved direction |
+| Q-103 | ACCEPTED | Before MVP inclusion, verify integration access, terms, costs, data quality, stability, limits and alternatives. | Resolved direction |
+| Q-104 | OPEN | What usage scenarios should economic feasibility model? | Integrations & Feasibility |
+| Q-105 | OPEN | What cost measurement and comparison criteria should be required? | Integrations & Feasibility |
+| Q-106 | OPEN | What quality tradeoffs are acceptable for lower-cost models? | Integrations & Feasibility |
+| Q-107 | OPEN | What should happen when AI execution is unavailable or too costly? | Integrations & Feasibility |
+| Q-108 | OPEN | Should customer-facing credit purchases be excluded as a product constraint or remain a commercial question? | Integrations & Feasibility |

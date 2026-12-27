@@ -111,3 +111,9 @@
 | D-099 | 2026-12-27 | ACCEPTED | Read recruitment messages, propose status updates, prepare replies and send only with explicit authorization. | PO Q-096 | 
 | D-100 | 2026-12-27 | ACCEPTED | Support PDF, DOCX, Markdown, plain text, image import and structured data exchange formats; detailed import/export matrix remains open. | PO Q-097 | 
 | D-101 | 2026-12-27 | ACCEPTED | Provide central integration management with permission scope, connection status, testing and disconnection. | PO Q-098 | 
+
+| D-102 | 2026-12-27 | ACCEPTED | Do not use AI for job-source extraction, including fallback; report parser failure. | PO Q-099. |
+| D-103 | 2026-12-27 | ACCEPTED | Reuse analysis results and reanalyze only after material changes to listing, career knowledge or matching criteria. | PO Q-100. |
+| D-104 | 2026-12-27 | ACCEPTED | Use bounded permitted recovery attempts, expose integration status and propose alternatives. | PO Q-101. |
+| D-105 | 2026-12-27 | ACCEPTED | Provide internal calendar and optional external calendar integrations; external event creation requires approval. | PO Q-102. |
+| D-106 | 2026-12-27 | ACCEPTED | Before MVP inclusion, verify integration access, terms, costs, data quality, stability, limits and alternatives. | PO Q-103. |
