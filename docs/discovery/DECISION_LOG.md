@@ -105,3 +105,9 @@
 | D-094 | 2026-12-27 | ACCEPTED | Expose results, concise rationales, sources, assumptions and uncertainty. | PO Q-091. |
 | D-095 | 2026-12-27 | ACCEPTED | Provide side-effect-free agent configuration testing, result comparison and rollback. | PO Q-092. |
 | D-096 | 2026-12-27 | ACCEPTED | Approve AI and automation discovery; carry unresolved economic feasibility into session 06. | PO Q-093. |
+
+| D-097 | 2026-12-27 | ACCEPTED | Support Polish and international job sources with configurable target markets. | PO Q-094 | 
+| D-098 | 2026-12-27 | ACCEPTED | Use permitted automated access methods and manual import fallback; minimize unnecessary token consumption, including for sources without APIs. | PO Q-095 | 
+| D-099 | 2026-12-27 | ACCEPTED | Read recruitment messages, propose status updates, prepare replies and send only with explicit authorization. | PO Q-096 | 
+| D-100 | 2026-12-27 | ACCEPTED | Support PDF, DOCX, Markdown, plain text, image import and structured data exchange formats; detailed import/export matrix remains open. | PO Q-097 | 
+| D-101 | 2026-12-27 | ACCEPTED | Provide central integration management with permission scope, connection status, testing and disconnection. | PO Q-098 | 

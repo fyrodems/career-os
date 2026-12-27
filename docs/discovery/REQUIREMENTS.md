@@ -139,3 +139,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-085 | Functional | Orchestrator prioritizes tasks and accounts for dependencies; user can manually reorder tasks. | TBD | ACCEPTED | PO Q-090 | Detailed criteria TBD. |
 | R-086 | Functional | Expose results, concise rationales, sources, assumptions and uncertainty. | TBD | ACCEPTED | PO Q-091 | Detailed criteria TBD. |
 | R-087 | Functional | Provide side-effect-free agent configuration testing, result comparison and rollback. | TBD | ACCEPTED | PO Q-092 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-088 | Functional | Support Polish and international job sources with configurable target markets. | TBD | ACCEPTED | PO Q-094 | Detailed criteria TBD. |
+| R-089 | Functional | Use permitted automated access methods and manual import fallback; minimize unnecessary token consumption, including for sources without APIs. | TBD | ACCEPTED | PO Q-095 | Detailed criteria TBD. |
+| R-090 | Functional | Read recruitment messages, propose status updates, prepare replies and send only with explicit authorization. | TBD | ACCEPTED | PO Q-096 | Detailed criteria TBD. |
+| R-091 | Functional | Support PDF, DOCX, Markdown, plain text, image import and structured data exchange formats; detailed import/export matrix remains open. | TBD | ACCEPTED | PO Q-097 | Detailed criteria TBD. |
+| R-092 | Functional | Provide central integration management with permission scope, connection status, testing and disconnection. | TBD | ACCEPTED | PO Q-098 | Detailed criteria TBD. |

@@ -97,8 +97,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-091 | ACCEPTED | Expose results, concise rationales, sources, assumptions and uncertainty. | Resolved direction |
 | Q-092 | ACCEPTED | Provide side-effect-free agent configuration testing, result comparison and rollback. | Resolved direction |
 | Q-093 | ACCEPTED | Approve AI and automation discovery; carry unresolved economic feasibility into session 06. | Resolved direction |
-| Q-094 | OPEN | Which job sources should feasibility prioritize? | Integrations & Feasibility |
-| Q-095 | OPEN | How should unsupported or restricted sources be handled? | Integrations & Feasibility |
-| Q-096 | OPEN | Which recruitment communication integrations should be evaluated? | Integrations & Feasibility |
-| Q-097 | OPEN | Which document import and export formats should be supported? | Integrations & Feasibility |
-| Q-098 | OPEN | Which integration access model should be preferred? | Integrations & Feasibility |
+| Q-094 | ACCEPTED | Support Polish and international job sources with configurable target markets. | Resolved direction |
+| Q-095 | ACCEPTED | Use permitted automated access methods and manual import fallback; minimize unnecessary token consumption, including for sources without APIs. | Resolved direction |
+| Q-096 | ACCEPTED | Read recruitment messages, propose status updates, prepare replies and send only with explicit authorization. | Resolved direction |
+| Q-097 | ACCEPTED | Support PDF, DOCX, Markdown, plain text, image import and structured data exchange formats; detailed import/export matrix remains open. | Resolved direction |
+| Q-098 | ACCEPTED | Provide central integration management with permission scope, connection status, testing and disconnection. | Resolved direction |
+| Q-099 | OPEN | What source extraction fallback should be allowed when deterministic parsing fails? | Integrations & Feasibility |
+| Q-100 | OPEN | How should repeated source scans and unchanged listings be handled? | Integrations & Feasibility |
+| Q-101 | OPEN | How should source access restrictions and failures be handled? | Integrations & Feasibility |
+| Q-102 | OPEN | Which calendar integrations should be evaluated? | Integrations & Feasibility |
+| Q-103 | OPEN | What source feasibility evidence should be required before MVP inclusion? | Integrations & Feasibility |
