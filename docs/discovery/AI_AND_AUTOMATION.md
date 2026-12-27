@@ -19,3 +19,11 @@ Next: Q-074–Q-078. Approval expiry, material-change criteria, recovery limits,
 ## Open economic feasibility
 PO raised concern that recurring credit purchases may undermine commercial adoption and questioned API economics. Do not treat API rejection or a billing model as approved. Compare subscription-funded API, BYOK, local models, self-hosted models and hybrid execution; assess unit economics, licensing, quality and operational costs in feasibility. Proposed: separate internal cost controls from customer billing and avoid unnecessary model calls for deterministic operations. No provider selected.
 Next: Q-079–Q-083.
+
+## Accepted cost-efficiency and automation direction
+- Defer selection of customer billing model; no pricing model approved.
+- Minimize unnecessary AI calls; use deterministic mechanisms where appropriate.
+- Compare commercial APIs, local models, self-hosting, BYOK and hybrid execution during feasibility.
+- Provide global and individual automation controls and configurable notifications.
+- Continue AI and automation discovery for another round.
+Q-077 remains open. Q-079 billing selection deferred. Q-081 is a feasibility analysis commitment, not an implementation requirement for all five options. Next: Q-084–Q-088. No automation configured.

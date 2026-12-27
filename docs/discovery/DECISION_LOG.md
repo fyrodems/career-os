@@ -87,3 +87,9 @@
 | D-079 | 2026-12-27 | ACCEPTED | Persist progress and resume automatically when safe; otherwise request user decision. | PO Q-076. |
 | D-080 | 2026-12-27 | OPEN | Monthly and task budgets, warnings and approval before exceeding budget selected provisionally; PO requests further cost and commercialization analysis due to recurring credit purchase friction. API economics and billing model remain open. | PO Q-077. |
 | D-081 | 2026-12-27 | ACCEPTED | Retrieve relevant knowledge and task state from persistent sources; pass only necessary context. | PO Q-078. |
+
+| D-082 | 2026-12-27 | ACCEPTED | Defer selection of customer billing model; no pricing model approved. | PO Q-079. |
+| D-083 | 2026-12-27 | ACCEPTED | Minimize unnecessary AI calls; use deterministic mechanisms where appropriate. | PO Q-080. |
+| D-084 | 2026-12-27 | ACCEPTED | Compare commercial APIs, local models, self-hosting, BYOK and hybrid execution during feasibility. | PO Q-081. |
+| D-085 | 2026-12-27 | ACCEPTED | Provide global and individual automation controls and configurable notifications. | PO Q-082. |
+| D-086 | 2026-12-27 | ACCEPTED | Continue AI and automation discovery for another round. | PO Q-083. |

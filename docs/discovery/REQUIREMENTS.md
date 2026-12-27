@@ -119,3 +119,8 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-074 | Non-functional | Persist progress and resume automatically when safe; otherwise request user decision. | TBD | ACCEPTED | PO Q-076 | Detailed criteria TBD. |
 | R-075 | Functional | Monthly and task budgets, warnings and approval before exceeding budget selected provisionally; PO requests further cost and commercialization analysis due to recurring credit purchase friction. API economics and billing model remain open. | TBD | PROPOSED | PO Q-077 | Detailed criteria TBD. |
 | R-076 | Non-functional | Retrieve relevant knowledge and task state from persistent sources; pass only necessary context. | TBD | ACCEPTED | PO Q-078 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-077 | Non-functional | Minimize unnecessary AI calls; use deterministic mechanisms where appropriate. | TBD | ACCEPTED | PO Q-080 | Detailed criteria TBD. |
+| R-078 | Functional | Provide global and individual automation controls and configurable notifications. | TBD | ACCEPTED | PO Q-082 | Detailed criteria TBD. |

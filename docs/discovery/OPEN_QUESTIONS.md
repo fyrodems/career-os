@@ -82,8 +82,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-076 | ACCEPTED | Persist progress and resume automatically when safe; otherwise request user decision. | Resolved direction |
 | Q-077 | OPEN | Monthly and task budgets, warnings and approval before exceeding budget selected provisionally; PO requests further cost and commercialization analysis due to recurring credit purchase friction. API economics and billing model remain open. | Economic feasibility |
 | Q-078 | ACCEPTED | Retrieve relevant knowledge and task state from persistent sources; pass only necessary context. | Resolved direction |
-| Q-079 | OPEN | Should cost controls be internal or customer-facing? | AI & Automation |
-| Q-080 | OPEN | Should deterministic operations avoid unnecessary AI calls? | AI & Automation |
-| Q-081 | OPEN | Which AI execution options should feasibility analysis compare? | AI & Automation |
-| Q-082 | OPEN | How should automation controls and notifications work? | AI & Automation |
-| Q-083 | OPEN | Approve AI discovery with economic feasibility tracked separately or request another round. | AI & Automation |
+| Q-079 | DEFERRED | Defer selection of customer billing model; no pricing model approved. | Billing selection deferred |
+| Q-080 | ACCEPTED | Minimize unnecessary AI calls; use deterministic mechanisms where appropriate. | Resolved |
+| Q-081 | ACCEPTED | Compare commercial APIs, local models, self-hosting, BYOK and hybrid execution during feasibility. | Resolved |
+| Q-082 | ACCEPTED | Provide global and individual automation controls and configurable notifications. | Resolved |
+| Q-083 | ACCEPTED | Continue AI and automation discovery for another round. | Resolved |
+| Q-084 | OPEN | How should agent outputs be validated? | AI & Automation |
+| Q-085 | OPEN | How should user corrections influence future behavior? | AI & Automation |
+| Q-086 | OPEN | How should agent instructions be governed? | AI & Automation |
+| Q-087 | OPEN | How should approval expiry and ambiguous external action outcomes be handled? | AI & Automation |
+| Q-088 | OPEN | How should users inspect and intervene in agent task execution? | AI & Automation |
