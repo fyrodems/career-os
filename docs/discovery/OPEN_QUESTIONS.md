@@ -62,8 +62,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-056 | ACCEPTED | Distinguish user-confirmed, documented, inferred and outdated information; retain provenance. These attributes may overlap; detailed semantics remain open. | Resolved |
 | Q-057 | ACCEPTED | Automatically retain newly discovered information as unconfirmed; require approval before use in CVs. | Resolved |
 | Q-058 | ACCEPTED | Career Memory is the authoritative career knowledge source; master CV is a separate derived document. | Resolved |
-| Q-059 | OPEN | How should conflicting career facts be resolved? | Knowledge |
-| Q-060 | OPEN | How should outdated career knowledge be managed? | Knowledge |
-| Q-061 | OPEN | How should users review and approve pending knowledge? | Knowledge |
-| Q-062 | OPEN | How should knowledge be exported and transferred? | Knowledge |
-| Q-063 | OPEN | How should sent application documents be retained? | Knowledge |
+| Q-059 | ACCEPTED | Preserve conflicting career facts, flag conflicts and request user resolution. | Resolved |
+| Q-060 | ACCEPTED | Archive superseded information and retain change history. | Resolved |
+| Q-061 | ACCEPTED | Provide a Knowledge Inbox and approval directly within AI conversations. | Resolved |
+| Q-062 | ACCEPTED | Support complete export and import of knowledge, documents, settings, recruitment history and relationships. | Resolved |
+| Q-063 | ACCEPTED | Retain an immutable copy of the actually submitted CV alongside one current working document. | Resolved |
+| Q-064 | OPEN | What private operational data boundary should be required? | Knowledge |
+| Q-065 | OPEN | How should deletion and archival interact? | Knowledge |
+| Q-066 | OPEN | How should unconfirmed or conflicting claims affect opportunity matching? | Knowledge |
+| Q-067 | OPEN | How should source documents and extracted facts be retained? | Knowledge |
+| Q-068 | OPEN | Approve knowledge discovery or request another round. | Knowledge |

@@ -63,3 +63,9 @@
 | D-059 | 2026-12-27 | ACCEPTED | Distinguish user-confirmed, documented, inferred and outdated information; retain provenance. These attributes may overlap; detailed semantics remain open. | PO Q-056. |
 | D-060 | 2026-12-27 | ACCEPTED | Automatically retain newly discovered information as unconfirmed; require approval before use in CVs. | PO Q-057. |
 | D-061 | 2026-12-27 | ACCEPTED | Career Memory is the authoritative career knowledge source; master CV is a separate derived document. | PO Q-058. |
+
+| D-062 | 2026-12-27 | ACCEPTED | Preserve conflicting career facts, flag conflicts and request user resolution. | PO Q-059. |
+| D-063 | 2026-12-27 | ACCEPTED | Archive superseded information and retain change history. | PO Q-060. |
+| D-064 | 2026-12-27 | ACCEPTED | Provide a Knowledge Inbox and approval directly within AI conversations. | PO Q-061. |
+| D-065 | 2026-12-27 | ACCEPTED | Support complete export and import of knowledge, documents, settings, recruitment history and relationships. | PO Q-062. |
+| D-066 | 2026-12-27 | ACCEPTED | Retain an immutable copy of the actually submitted CV alongside one current working document. | PO Q-063. |

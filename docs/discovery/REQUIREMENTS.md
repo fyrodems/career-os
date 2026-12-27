@@ -88,3 +88,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-055 | Functional | Distinguish user-confirmed, documented, inferred and outdated information; retain provenance. These attributes may overlap; detailed semantics remain open. | TBD | ACCEPTED | PO Q-056 | Detailed criteria TBD. |
 | R-056 | Functional | Automatically retain newly discovered information as unconfirmed; require approval before use in CVs. | TBD | ACCEPTED | PO Q-057 | Detailed criteria TBD. |
 | R-057 | Functional | Career Memory is the authoritative career knowledge source; master CV is a separate derived document. | TBD | ACCEPTED | PO Q-058 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-058 | Functional | Preserve conflicting career facts, flag conflicts and request user resolution. | TBD | ACCEPTED | PO Q-059 | Detailed criteria TBD. |
+| R-059 | Functional | Archive superseded information and retain change history. | TBD | ACCEPTED | PO Q-060 | Detailed criteria TBD. |
+| R-060 | Functional | Provide a Knowledge Inbox and approval directly within AI conversations. | TBD | ACCEPTED | PO Q-061 | Detailed criteria TBD. |
+| R-061 | Functional | Support complete export and import of knowledge, documents, settings, recruitment history and relationships. | TBD | ACCEPTED | PO Q-062 | Detailed criteria TBD. |
+| R-062 | Functional | Retain an immutable copy of the actually submitted CV alongside one current working document. | TBD | ACCEPTED | PO Q-063 | Detailed criteria TBD. |

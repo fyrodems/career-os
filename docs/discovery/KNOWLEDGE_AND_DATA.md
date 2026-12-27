@@ -9,3 +9,11 @@ Session 04. Discover career knowledge categories, import, evidence and verificat
 - Automatically retain newly discovered information as unconfirmed; require approval before use in CVs.
 - Career Memory is the authoritative career knowledge source; master CV is a separate derived document.
 Next: Q-059–Q-063. Private storage, retention, provenance semantics and detailed acceptance criteria remain open. No real personal data included.
+
+## Accepted knowledge lifecycle and portability
+- Preserve conflicting career facts, flag conflicts and request user resolution.
+- Archive superseded information and retain change history.
+- Provide a Knowledge Inbox and approval directly within AI conversations.
+- Support complete export and import of knowledge, documents, settings, recruitment history and relationships.
+- Retain an immutable copy of the actually submitted CV alongside one current working document.
+Next: Q-064–Q-068. Archival is distinct from deletion; deletion policy remains open. Submitted CV snapshots do not introduce multiple working variants. Private storage implementation remains undecided.
