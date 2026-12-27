@@ -208,3 +208,13 @@ Historical note: R-075 is the previous provisional budget direction; R-101 and R
 | R-123 | Non-functional | Assess combined market coverage of all permitted opportunity sources rather than only individual integrations. | TBD | ACCEPTED | PO Q-132 discussion | Coverage against defined lawful reference sample, uniqueness/overlap/freshness; quantitative target TBD sessions 08/09. |
 | R-124 | Non-functional | Select task-appropriate AI model by adequate quality and cost; use deterministic extraction and appropriate filtering before semantic analysis. | TBD | ACCEPTED | PO Q-132 discussion, Q-099/Q-106 | Quality/cost benchmark per task type; no AI extraction, unauthorized paid escalation or fabricated facts. |
 | R-125 | Functional | Support dedicated recruitment-mailbox configuration for single-user MVP, excluding spam and irrelevant material from downstream recruitment processing, with consent and separate send authorization. | TBD | ACCEPTED | PO Q-132 discussion; Q-096/Q-116 | Dedicated account configuration, explicit permission, filtering/privacy tests and explicit send consent; provider/security review still required, no account chosen. |
+
+## Session 07 first-round accepted security directions
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-126 | Security | Require application authentication regardless of local/private-cloud deployment. | TBD | ACCEPTED | PO Q-133 | Access denied to unauthenticated owner-session attempts; detailed auth/session/second-factor criteria TBD. |
+| R-127 | Security | Securely persist integration credentials, support disconnection and revocation, never store secrets in public repositories/logs or expose to unauthorized clients. | TBD | ACCEPTED | PO Q-134 | Protected storage and successful revocation tests; exact mechanism deferred. |
+| R-128 | Privacy | Retain recruitment mailbox metadata, status, necessary excerpts and links to original messages by default; exclude full-message/attachment archival and irrelevant content by default. | TBD | ACCEPTED | PO Q-135/R-125 | Synthetic mailbox retention and exclusion tests; deletion and excerpt policy TBD. |
+| R-129 | Non-functional | Limit technical diagnostic log retention to a maximum of one year; separate recruitment and authorization history lifecycle, redact content and secrets. | TBD | ACCEPTED | PO Q-137/R-071 | No technical log retained past one year under approved policy; shorter default, deletion/backup details TBD. |
+
+Q-136 remains OPEN because the PO asked for clarification of the external-model definition before confirming. No new transfer permission inferred.

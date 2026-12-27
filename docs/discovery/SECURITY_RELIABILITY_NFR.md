@@ -1,5 +1,5 @@
 # Security, Reliability & Non-functional Requirements — Session 07
-Status: OPEN — Discovery. Started 2026-12-27 after explicit Q-132 approval of session 06. No new security controls are approved until PO responses. No implementation, chosen architecture, database design, host configuration, real account access or personal data.
+Status: OPEN — Discovery. Started 2026-12-27 after explicit Q-132 approval of session 06. First-round Q-133/134/135/137 directions accepted; Q-136 unresolved pending clarification. No implementation, chosen architecture, database design, host configuration, real account access or personal data.
 
 ## Accepted constraints carried forward
 - Single-user MVP; future commercialization is deferred. Public GitHub repository contains only project documentation/synthetic examples (R-002). Local/private-cloud portability allowed; actual architecture TBD (R-063).
@@ -13,7 +13,7 @@ Status: OPEN — Discovery. Started 2026-12-27 after explicit Q-132 approval of 
 ## Proposed risk areas for Discovery
 Private access boundary and authentication; credential lifecycle; data classification/retention/deletion; trusted vs untrusted content, prompt-injection and approval boundaries; transport and storage security; mailbox and AI provider data transfer policies, privacy minimization; audit traceability and redaction; backup, restore and recovery targets; offline/provider failure, cancellation and retry safety; reliability/availability/performance/accessibility/maintainability expectations; vulnerability management and future commercial changes. Detailed NFR prioritization/quantitative metrics linked to sessions 08/09. No final technical control design.
 
-## Round 1 — Q-133–Q-137 (OPEN; recommendations only)
+## Round 1 — initial proposals (historical; see accepted answers below)
 | ID | Topic | Proposed default | Trade-off |
 |---|---|---|---|
 | Q-133 | Application owner access | For truly local-only, use trusted device/OS boundary; for remote/cloud require authenticated owner-only access, strong second factor where supported; validate local exposure. | Single app sign-in everywhere provides consistent protection but creates extra login friction. Final topology TBD. |
@@ -23,3 +23,10 @@ Private access boundary and authentication; credential lifecycle; data classific
 | Q-137 | Logs | Keep redacted technical metadata for configurable retention, proposed 90 days; separate durable business/authorization history subject to its own retention/deletion policy. No raw secrets/mail bodies/CVs in logs. | Shorter retention reduces sensitive record exposure but can impair diagnostics; exact duration/controls not selected. |
 
 After first round, ask remaining authorization, data durability, failure and reliability questions; then quality/security acceptance gates. Record PO decisions with stable IDs, rationale and status. No actual safety validation or provider consent performed in Discovery.
+
+## PO answers — round 1 checkpoint
+- Q-133: application authentication irrespective of deployment location (R-126); exact authentication/session design remains open.
+- Q-134: protected persistent credentials, disconnection and revocation (R-127); no implementation selected.
+- Q-135: recruitment metadata, status, necessary excerpts and source links; no full-message/attachment retention by default (R-128).
+- Q-137: technical diagnostic retention maximum one year (R-129); separate durable business/authorization history and deletion controls TBD.
+- Q-136: provisional local/manual sensitive-data processing option, with explicit uncertainty and clarification request. Do NOT mark accepted. An external inference system processes input outside the user's local device (including ChatGPT plan usage via SIWC and the standard OpenAI API; a locally running Career OS client does not make provider inference local). Distinguish user-controlled private remote deployment from provider-managed processing. Clarify that professional experience/skills and direct identifiers/confidential content can be treated differently if explicitly approved; removing direct identifiers is not a guarantee of anonymization. Explain impact: always-local/manual restricted content can still coexist with permitted cloud tasks using minimized context under approved policy; if all professional details are restricted then cloud CV tailoring is substantially limited. No sensitive-data transmission authorized by this clarification.

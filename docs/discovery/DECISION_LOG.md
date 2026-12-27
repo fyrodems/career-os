@@ -160,3 +160,9 @@
 | D-139 | 2026-12-27 | ACCEPTED | Support a dedicated recruitment mailbox configuration for the single-user MVP while retaining explicit consent, downstream filtering, privacy requirements and separated sending authorization. | PO Q-132 discussion; session 07 security review pending. |
 
 | D-140 | 2026-12-27 | ACCEPTED | Close session 06 and open session 07 Security, Reliability & Non-functional Requirements. Preserve approved clarifications and pre-inclusion validation gates. | Explicit PO Q-132 approval; documentation sign-off only, no integration access/spend/test/implementation authorization. |
+
+| D-141 | 2026-12-27 | ACCEPTED | Require application sign-in regardless of deployment location. | PO Q-133; precise auth/session/security controls TBD. |
+| D-142 | 2026-12-27 | ACCEPTED | Securely persist integration credentials with disconnection and revocation; keep secrets out of public repo, logs and unauthorized UI. | PO Q-134; no secret storage implementation selected. |
+| D-143 | 2026-12-27 | ACCEPTED | Persist recruitment metadata, status, necessary excerpts and source links by default; no full mailbox archive. | PO Q-135; existing spam/unrelated content filtering and privacy gates unchanged. |
+| D-144 | 2026-12-27 | ACCEPTED | Set at most one year retention for redacted technical logs, separate from recruitment/authorization history. | PO Q-137; exact default and deletion/backup semantics TBD. |
+| D-145 | 2026-12-27 | OPEN | Clarify what external AI means and confirm final transfer policy; local/manual sensitive-data option provisionally selected but explicitly questioned by PO. | Q-136 remains open; no blanket transfer approval or architecture change. |
