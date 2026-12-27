@@ -187,3 +187,16 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-112 | Functional | On allowance exhaustion offer wait, manual completion or alternative model; paid execution requires prior approval. | TBD | ACCEPTED | Q-123 | Detailed criteria TBD |
 | R-113 | Functional | Retain manual import and consider permitted alternatives including aggregators when direct integration fails. | TBD | ACCEPTED | Q-126 | Detailed criteria TBD |
 | R-114 | Constraint | Use synthetic data first; controlled real-data tests only in private environment. | TBD | ACCEPTED | Q-127 | Detailed criteria TBD |
+
+## Session 06 validation obligations (accepted direction, detailed criteria to be finalized)
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-115 | Constraint | Evaluate sanctioned Sign in with ChatGPT first; standard OpenAI API key fallback only with required paid approval. | TBD | ACCEPTED | Q-109/Q-123 | Identity, granted inference scope and completed request tested separately; no unauthorized access/paid fallback. |
+| R-116 | Non-functional | Review single-user AI costs after 30 active usage days with weekly reviews. | TBD | ACCEPTED | Q-112 | Weekly and final reports with measured versus unknown costs; operational pilot after implementation, protocol validated earlier. |
+| R-117 | Constraint | Evaluate both local and cloud eligibility/cost before selecting architecture; validate ChatGPT Free, Plus, standard API and one alternative model. | TBD | ACCEPTED | Q-124/Q-125 | Same agreed benchmark and eligibility evidence across variants; record unavailable cases. |
+| R-118 | Constraint | Separate desk research in Discovery from authorized technical validation before implementation. | Must | ACCEPTED | Q-128/R-110 | No live tests during Discovery; results and approval gates before integration inclusion. |
+| R-119 | Constraint | Record reproducible test scenario, expected and actual result, cost, performance, limitations and evidence. | TBD | ACCEPTED | Q-129 | Each test uses evidence template and records NOT TESTED when no result. |
+| R-120 | Constraint | Evaluate failed integration impact; seek PO decision to substitute, reduce scope or block implementation if essential. | TBD | ACCEPTED | Q-130 | Failure decision and alternative recorded; hard access/safety gates remain. |
+| R-121 | Non-functional | Compare alternative model by low total cost, adequate task quality, favorable license and low vendor dependency. | TBD | ACCEPTED | Q-131 | Benchmark quality, cost, artifacts/license and portability; exact thresholds TBD. |
+
+Historical note: R-075 is the previous provisional budget direction; R-101 and R-104 now define the accepted single-user cost control policy. Enforcement feasibility and customer billing remain unresolved; do not treat historical PROPOSED status as overturning accepted policy. R-98 and R-99 retain their existing IDs. Q-096/R-090 incoming reply drafting does not approve proactive automated follow-ups excluded under R-042.

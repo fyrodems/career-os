@@ -43,3 +43,6 @@ AI Task Center, Activity Log and agent configuration are distinct conceptual res
 - Provide side-effect-free agent configuration testing, result comparison and rollback.
 - Approve AI and automation discovery; carry unresolved economic feasibility into session 06.
 Q-077 remains open; billing deferred. Detailed risk classification, retry limits, authorization defaults and MVP scope remain undecided. Earlier pending round references are historical.
+
+## Session 06 clarification (2026-12-27)
+Earlier statements that Q-077 remains open are historical: Q-110 and Q-114 resolve the single-user budget direction (R-101/R-104), while actual enforcement, economic results and Q-079/Q-108 commercial billing remain unresolved. See [Feasibility Report](FEASIBILITY_REPORT.md) and [Technical Validation Plan](TECHNICAL_VALIDATION_PLAN.md). No provider, automation or architecture selected; session 06 approval pending.

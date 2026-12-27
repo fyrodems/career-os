@@ -1,5 +1,5 @@
 # Integrations & Feasibility
-Status: PROPOSED
+Status: DESK RESEARCH COMPLETE — session 06 PO approval pending; technical validation not started
 Session 06. Evaluate source access, restrictions, communication integrations, document formats and permissions (Q-094–Q-098). Carry Q-077 and Q-081: compare commercial API, local models, self-hosting, BYOK and hybrid execution on cost, licensing, quality and operational feasibility. Billing selection deferred (Q-079). No provider, final architecture or implementation approved. Validate access and terms before claiming feasibility; manual fallback remains available. No personal data in public repository.
 
 ## Accepted integration direction
@@ -62,3 +62,14 @@ PO requests investigation of Free account support. Proposed target, not guarante
 Proposed lifecycle: Discovery, Technical Validation, Architecture & Design, MVP Implementation, MVP Evaluation, Product Evolution. Only separation of validation before implementation is approved; remaining lifecycle labels are proposed. Desk research outstanding; no technical tests performed.
 
 Q-129–Q-131 accepted. See TECHNICAL_VALIDATION_PLAN.md. Integration requirements elicitation complete; desk research and PO session approval outstanding.
+
+## Desk research checkpoint — 2026-12-27
+
+See [Feasibility Report](FEASIBILITY_REPORT.md), [Integration Registry](INTEGRATION_REGISTRY.md), and [Technical Validation Plan](TECHNICAL_VALIDATION_PLAN.md). Earlier statements about pending research and preliminary evidence are historical, superseded by this checkpoint. The report covers 29 entries with 51 source references and 22 planned test scenarios; all runtime statuses remain NOT TESTED. In particular:
+- Authorized local/open-source Sign in with ChatGPT is a credible candidate; Free inference remains unverified, and remotely offered/paid deployments require separate eligibility. Standard API is independently metered. OpenAI now documents optional hard spend limits with enforcement delay; verify actual settings and preserve Career OS pre-task budget guard.
+- Official JJIT MCP is restricted to supported assistant servers, not an available direct Career OS interface. NFJ terms restrict repeated extraction; Pracuj direct access and current full terms unverified; LinkedIn posting API is not candidate search. No unattended source collection without rights. Employer/ATS APIs, CBOP historic export and aggregators are candidates conditional on rights/quality/limits/cost.
+- Google Personal OAuth mode is a candidate for one-user testing; mail/calendar scopes and policy/fees remain validation and security gates. Full mailbox access is not unrestricted data processing, and no send or submission is authorized by this report.
+- Proposed independent benchmark: Qwen3-8B, not a final model choice. Proposed internal document exchange/ICS and source onboarding are test candidates, not approved formats or architecture.
+- Correct historical inconsistency: Q-077 single-user cost-control policy resolved by Q-110/Q-114 (R-101/R-104); R-075 and D-080 preserve older provisional direction, enforcement and future commercial billing remain open. R-042/Q-043 excludes proactive follow-up drafting; Q-096 permits replies to incoming recruitment messages.
+
+All material evidence gaps are tracked in the registry and validation plan. Q-132 asks explicit PO approval to close session 06; no closure inferred. No implementation, technical tests, account connection, real-data processing, or spend.

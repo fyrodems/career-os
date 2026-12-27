@@ -17,3 +17,11 @@ Orchestrator, Job Radar, CV Lab, Application Manager, Interview Coach, Career An
 
 ## Session protocol
 Read AGENTS.md and STATE.md at the start of each session. Update STATE.md and the decision log after substantive work.
+
+## Discovery session 06 deliverables
+- [Integrations & Feasibility](docs/discovery/INTEGRATIONS_AND_FEASIBILITY.md)
+- [Feasibility Report](docs/discovery/FEASIBILITY_REPORT.md)
+- [Integration Registry](docs/discovery/INTEGRATION_REGISTRY.md)
+- [Technical Validation Plan](docs/discovery/TECHNICAL_VALIDATION_PLAN.md)
+
+Documentation only; no integrations validated or enabled. Refer to STATE.md for approval status.

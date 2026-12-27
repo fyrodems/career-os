@@ -138,3 +138,5 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-129 | ACCEPTED | Record reproducible test scenario, expected and actual result, cost, performance, limitations and evidence. | Resolved |
 | Q-130 | ACCEPTED | Assess failed integration impact; substitute, reduce scope or block implementation if essential, subject to PO approval. | Resolved |
 | Q-131 | ACCEPTED | Select alternative model by low cost, adequate quality, favorable license and low vendor dependency. | Resolved |
+
+| Q-132 | OPEN | Approve the Session 06 Feasibility Report, Integration Registry and Technical Validation Plan (desk research complete with explicitly tracked uncertainties; no integration activation, paid request, architecture or implementation approval), or request changes before closure. | Blocks session 06 closure; all runtime evidence remains outstanding |
