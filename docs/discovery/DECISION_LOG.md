@@ -75,3 +75,9 @@
 | D-069 | 2026-12-27 | ACCEPTED | Present potential fit separately without increasing confirmed Match Score. | PO Q-066. |
 | D-070 | 2026-12-27 | ACCEPTED | Retain source documents and provenance relationships while allowing user deletion of originals. | PO Q-067. |
 | D-071 | 2026-12-27 | ACCEPTED | Approve knowledge and data discovery and close session 04. | PO Q-068. |
+
+| D-072 | 2026-12-27 | ACCEPTED | Adopt L1 autonomous discovery, availability checks, fit analysis, deduplication and reminders; L2 human approval of prepared documents, new confirmed facts and goal/preference changes; L3 explicit authorization for submission, recruiter contact and permanent deletion; L4 prohibit fabrication, unauthorized applications and publication of private data. Existing interest gate for document preparation remains binding. | PO Q-069. |
+| D-073 | 2026-12-27 | ACCEPTED | Submission authorization applies only to the specific application and approved content; material changes require renewed authorization. | PO Q-070. |
+| D-074 | 2026-12-27 | ACCEPTED | Support switching AI providers and selecting different models for different tasks without loss of knowledge or configuration. | PO Q-071. |
+| D-075 | 2026-12-27 | ACCEPTED | Use bounded recovery attempts and alternative methods within existing permissions; report unresolved problems and possible actions. | PO Q-072. |
+| D-076 | 2026-12-27 | ACCEPTED | Expose activity history, statuses, errors, sources, costs, decision rationales and approvals. Cost availability and log retention remain open. | PO Q-073. |

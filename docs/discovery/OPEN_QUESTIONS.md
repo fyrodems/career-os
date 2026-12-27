@@ -72,8 +72,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-066 | ACCEPTED | Present potential fit separately without increasing confirmed Match Score. | Resolved |
 | Q-067 | ACCEPTED | Retain source documents and provenance relationships while allowing user deletion of originals. | Resolved |
 | Q-068 | ACCEPTED | Approve knowledge and data discovery and close session 04. | Resolved |
-| Q-069 | OPEN | Which actions may AI perform autonomously? | AI & Automation |
-| Q-070 | OPEN | How should approval scope and expiry work? | AI & Automation |
-| Q-071 | OPEN | How should model selection and provider portability work? | AI & Automation |
-| Q-072 | OPEN | How should AI handle uncertainty and failure? | AI & Automation |
-| Q-073 | OPEN | How should users inspect AI activity? | AI & Automation |
+| Q-069 | ACCEPTED | Adopt L1 autonomous discovery, availability checks, fit analysis, deduplication and reminders; L2 human approval of prepared documents, new confirmed facts and goal/preference changes; L3 explicit authorization for submission, recruiter contact and permanent deletion; L4 prohibit fabrication, unauthorized applications and publication of private data. Existing interest gate for document preparation remains binding. | Resolved direction |
+| Q-070 | ACCEPTED | Submission authorization applies only to the specific application and approved content; material changes require renewed authorization. | Resolved direction |
+| Q-071 | ACCEPTED | Support switching AI providers and selecting different models for different tasks without loss of knowledge or configuration. | Resolved direction |
+| Q-072 | ACCEPTED | Use bounded recovery attempts and alternative methods within existing permissions; report unresolved problems and possible actions. | Resolved direction |
+| Q-073 | ACCEPTED | Expose activity history, statuses, errors, sources, costs, decision rationales and approvals. Cost availability and log retention remain open. | Resolved direction |
+| Q-074 | OPEN | How should autonomous discovery be scheduled? | AI & Automation |
+| Q-075 | OPEN | How should agents coordinate tasks? | AI & Automation |
+| Q-076 | OPEN | How should interrupted tasks resume? | AI & Automation |
+| Q-077 | OPEN | How should AI costs and limits be controlled? | AI & Automation |
+| Q-078 | OPEN | How should the system handle context across conversations? | AI & Automation |

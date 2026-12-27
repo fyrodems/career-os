@@ -103,3 +103,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-064 | Functional | Support archival or permanent deletion with disclosure of affected relationships and consequences. | TBD | ACCEPTED | PO Q-065 | Detailed criteria TBD. |
 | R-065 | Functional | Present potential fit separately without increasing confirmed Match Score. | TBD | ACCEPTED | PO Q-066 | Detailed criteria TBD. |
 | R-066 | Functional | Retain source documents and provenance relationships while allowing user deletion of originals. | TBD | ACCEPTED | PO Q-067 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-067 | Functional | Adopt L1 autonomous discovery, availability checks, fit analysis, deduplication and reminders; L2 human approval of prepared documents, new confirmed facts and goal/preference changes; L3 explicit authorization for submission, recruiter contact and permanent deletion; L4 prohibit fabrication, unauthorized applications and publication of private data. Existing interest gate for document preparation remains binding. | TBD | ACCEPTED | PO Q-069 | Detailed criteria TBD. |
+| R-068 | Functional | Submission authorization applies only to the specific application and approved content; material changes require renewed authorization. | TBD | ACCEPTED | PO Q-070 | Detailed criteria TBD. |
+| R-069 | Non-functional | Support switching AI providers and selecting different models for different tasks without loss of knowledge or configuration. | TBD | ACCEPTED | PO Q-071 | Detailed criteria TBD. |
+| R-070 | Non-functional | Use bounded recovery attempts and alternative methods within existing permissions; report unresolved problems and possible actions. | TBD | ACCEPTED | PO Q-072 | Detailed criteria TBD. |
+| R-071 | Functional | Expose activity history, statuses, errors, sources, costs, decision rationales and approvals. Cost availability and log retention remain open. | TBD | ACCEPTED | PO Q-073 | Detailed criteria TBD. |
