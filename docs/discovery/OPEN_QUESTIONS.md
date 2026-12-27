@@ -135,6 +135,6 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-127 | ACCEPTED | Use synthetic data first; controlled real-data tests only in private environment. | Resolved |
 | Q-128 | ACCEPTED | Complete desk research in Discovery; perform technical validation separately before implementation. | Resolved |
 
-| Q-129 | OPEN | Technical validation acceptance evidence | Feasibility |
-| Q-130 | OPEN | Handling failed optional integrations | Feasibility |
-| Q-131 | OPEN | Alternative model selection criteria | Feasibility |
+| Q-129 | ACCEPTED | Record reproducible test scenario, expected and actual result, cost, performance, limitations and evidence. | Resolved |
+| Q-130 | ACCEPTED | Assess failed integration impact; substitute, reduce scope or block implementation if essential, subject to PO approval. | Resolved |
+| Q-131 | ACCEPTED | Select alternative model by low cost, adequate quality, favorable license and low vendor dependency. | Resolved |

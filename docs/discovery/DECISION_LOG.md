@@ -147,3 +147,7 @@
 | D-129 | 2026-12-27 | ACCEPTED | Retain manual import and consider permitted alternatives including aggregators when direct integration fails. | PO Q-126. |
 | D-130 | 2026-12-27 | ACCEPTED | Use synthetic data first; controlled real-data tests only in private environment. | PO Q-127. |
 | D-131 | 2026-12-27 | ACCEPTED | Complete desk research in Discovery; perform technical validation separately before implementation. | PO Q-128. |
+
+| D-132 | 2026-12-27 | ACCEPTED | Record reproducible test scenario, expected and actual result, cost, performance, limitations and evidence. | PO Q-129. |
+| D-133 | 2026-12-27 | ACCEPTED | Assess failed integration impact; substitute, reduce scope or block implementation if essential, subject to PO approval. | PO Q-130. |
+| D-134 | 2026-12-27 | ACCEPTED | Select alternative model by low cost, adequate quality, favorable license and low vendor dependency. | PO Q-131. |

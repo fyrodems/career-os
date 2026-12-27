@@ -60,3 +60,5 @@ PO requests investigation of Free account support. Proposed target, not guarante
 - Use synthetic data first; controlled real-data tests only in private environment.
 - Complete desk research in Discovery; perform technical validation separately before implementation.
 Proposed lifecycle: Discovery, Technical Validation, Architecture & Design, MVP Implementation, MVP Evaluation, Product Evolution. Only separation of validation before implementation is approved; remaining lifecycle labels are proposed. Desk research outstanding; no technical tests performed.
+
+Q-129–Q-131 accepted. See TECHNICAL_VALIDATION_PLAN.md. Integration requirements elicitation complete; desk research and PO session approval outstanding.
