@@ -123,3 +123,9 @@
 | D-109 | 2026-12-27 | ACCEPTED | Choose the least expensive model meeting task quality requirements. | PO Q-106. |
 | D-110 | 2026-12-27 | ACCEPTED | Keep non-AI functions available during AI unavailability; allow deferral or manual completion. | PO Q-107. |
 | D-111 | 2026-12-27 | ACCEPTED | Defer customer credit policy until economic evidence is available. | PO Q-108. |
+
+| D-112 | 2026-12-27 | ACCEPTED | Verify authorized Sign in with ChatGPT eligibility first; fall back to OpenAI API key if unavailable. | PO Q-109. |
+| D-113 | 2026-12-27 | ACCEPTED | Set single-user MVP AI experiment monthly spending ceiling to PLN 50, excluding other infrastructure. | PO Q-110. |
+| D-114 | 2026-12-27 | ACCEPTED | Measure usage, cost, model, task type, duration, cache, retries and result quality; distinguish unavailable metrics from zero. | PO Q-111. |
+| D-115 | 2026-12-27 | ACCEPTED | Review economic results after 30 active usage days, with weekly cost reviews. | PO Q-112. |
+| D-116 | 2026-12-27 | ACCEPTED | All integrations are optional; available capabilities depend on connected services. | PO Q-113. |

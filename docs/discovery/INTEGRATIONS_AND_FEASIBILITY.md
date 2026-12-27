@@ -25,3 +25,11 @@ Q-099 applies to job-source extraction, not semantic analysis or unrelated docum
 - Keep non-AI functions available during AI unavailability; allow deferral or manual completion.
 - Defer customer credit policy until economic evidence is available.
 PO preference: start with an authorized OpenAI connection for single-user MVP and measure actual consumption before selecting long-term AI delivery. Proposed experiment, not provider or architecture approval. Official documentation checked 2026-12-27: API billing is separate from ChatGPT Plus; eligible participating tools may use authorized shared allowance, but Career OS eligibility is unverified. API responses expose token usage. Never reuse session credentials or commit keys. Sources: https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus ; https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform ; https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs . Q-077 remains open; Q-079 and Q-108 deferred. Next Q-109–Q-113.
+
+## Accepted single-user economic experiment
+- Verify authorized Sign in with ChatGPT eligibility first; fall back to OpenAI API key if unavailable.
+- Set single-user MVP AI experiment monthly spending ceiling to PLN 50, excluding other infrastructure.
+- Measure usage, cost, model, task type, duration, cache, retries and result quality; distinguish unavailable metrics from zero.
+- Review economic results after 30 active usage days, with weekly cost reviews.
+- All integrations are optional; available capabilities depend on connected services.
+No account credentials or keys configured. Authorized subscription access eligibility remains unverified. Monthly spending ceiling enforcement, currency conversion, taxes, and telemetry availability need validation; do not assume provider billing alerts enforce hard caps. Thirty active usage days may span multiple billing months. Q-077 remains open for enforcement; commercial billing deferred. Next Q-114–Q-118. Source access evidence still outstanding.

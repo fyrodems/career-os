@@ -161,3 +161,9 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-98 | Non-functional | Measure total cost including models, infrastructure, storage, maintenance, licensing and cost per active user. | TBD | ACCEPTED | PO Q-105 | Detailed criteria TBD. |
 | R-99 | Non-functional | Choose the least expensive model meeting task quality requirements. | TBD | ACCEPTED | PO Q-106 | Detailed criteria TBD. |
 | R-100 | Non-functional | Keep non-AI functions available during AI unavailability; allow deferral or manual completion. | TBD | ACCEPTED | PO Q-107 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-101 | Constraint | Set single-user MVP AI experiment monthly spending ceiling to PLN 50, excluding other infrastructure. | TBD | ACCEPTED | PO Q-110 | Detailed criteria TBD. |
+| R-102 | Functional | Measure usage, cost, model, task type, duration, cache, retries and result quality; distinguish unavailable metrics from zero. | TBD | ACCEPTED | PO Q-111 | Detailed criteria TBD. |
+| R-103 | Constraint | All integrations are optional; available capabilities depend on connected services. | TBD | ACCEPTED | PO Q-113 | Detailed criteria TBD. |

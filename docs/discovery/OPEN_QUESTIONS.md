@@ -112,8 +112,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-106 | ACCEPTED | Choose the least expensive model meeting task quality requirements. | Resolved direction |
 | Q-107 | ACCEPTED | Keep non-AI functions available during AI unavailability; allow deferral or manual completion. | Resolved direction |
 | Q-108 | DEFERRED | Defer customer credit policy until economic evidence is available. | Resolved direction |
-| Q-109 | OPEN | Which authorized AI access path should MVP evaluate first? | Integrations & Feasibility |
-| Q-110 | OPEN | What initial experiment spending cap is acceptable? | Integrations & Feasibility |
-| Q-111 | OPEN | Which usage telemetry should be collected? | Integrations & Feasibility |
-| Q-112 | OPEN | When should economic results be reviewed? | Integrations & Feasibility |
-| Q-113 | OPEN | Which external dependencies should be mandatory for MVP? | Integrations & Feasibility |
+| Q-109 | ACCEPTED | Verify authorized Sign in with ChatGPT eligibility first; fall back to OpenAI API key if unavailable. | Resolved direction |
+| Q-110 | ACCEPTED | Set single-user MVP AI experiment monthly spending ceiling to PLN 50, excluding other infrastructure. | Resolved direction |
+| Q-111 | ACCEPTED | Measure usage, cost, model, task type, duration, cache, retries and result quality; distinguish unavailable metrics from zero. | Resolved direction |
+| Q-112 | ACCEPTED | Review economic results after 30 active usage days, with weekly cost reviews. | Resolved direction |
+| Q-113 | ACCEPTED | All integrations are optional; available capabilities depend on connected services. | Resolved direction |
+| Q-114 | OPEN | How should the experiment spending ceiling be enforced? | Integrations & Feasibility |
+| Q-115 | OPEN | Which job sources should be researched first? | Integrations & Feasibility |
+| Q-116 | OPEN | What scope of email access is acceptable? | Integrations & Feasibility |
+| Q-117 | OPEN | How should unsupported external application submission work? | Integrations & Feasibility |
+| Q-118 | OPEN | How should integration failures and feasibility evidence be classified? | Integrations & Feasibility |
