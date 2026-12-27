@@ -41,3 +41,6 @@ No account credentials or keys configured. Authorized subscription access eligib
 - For unsupported submission integrations, prepare materials, redirect to form, provide copyable answers and allow user confirmation of submission.
 - Maintain an integration registry with feasibility status, access methods, restrictions, costs, evidence, verification date and alternatives.
 Q-077 MVP cost policy resolved by Q-110/Q-114; hard-cap enforcement remains unverified. Proposed privacy safeguard: deterministic recruitment-message filtering before LLM processing; full mailbox permission does not imply unrestricted AI processing. Security approval pending. Source feasibility report remains outstanding; no provider access verified in this round.
+
+## Preliminary evidence
+See INTEGRATION_REGISTRY.md. Official OpenAI open-source authorization path identified; eligibility remains unverified. No integration passes all feasibility gates. Further research required before approval.
