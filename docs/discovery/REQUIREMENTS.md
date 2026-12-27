@@ -167,3 +167,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-101 | Constraint | Set single-user MVP AI experiment monthly spending ceiling to PLN 50, excluding other infrastructure. | TBD | ACCEPTED | PO Q-110 | Detailed criteria TBD. |
 | R-102 | Functional | Measure usage, cost, model, task type, duration, cache, retries and result quality; distinguish unavailable metrics from zero. | TBD | ACCEPTED | PO Q-111 | Detailed criteria TBD. |
 | R-103 | Constraint | All integrations are optional; available capabilities depend on connected services. | TBD | ACCEPTED | PO Q-113 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-104 | Functional | Warn at 80% of AI budget; estimate costs before execution and block tasks predicted to exceed the limit; allow explicit manual budget increases. | TBD | ACCEPTED | PO Q-114 | Detailed criteria TBD. |
+| R-105 | Constraint | Prioritize Polish IT job boards, LinkedIn, employer websites and public institutions for feasibility research. | TBD | ACCEPTED | PO Q-115 | Detailed criteria TBD. |
+| R-106 | Functional | Allow full mailbox access with explicit consent; processing scope and privacy safeguards require separate approval. | TBD | ACCEPTED | PO Q-116 | Detailed criteria TBD. |
+| R-107 | Functional | For unsupported submission integrations, prepare materials, redirect to form, provide copyable answers and allow user confirmation of submission. | TBD | ACCEPTED | PO Q-117 | Detailed criteria TBD. |
+| R-108 | Functional | Maintain an integration registry with feasibility status, access methods, restrictions, costs, evidence, verification date and alternatives. | TBD | ACCEPTED | PO Q-118 | Detailed criteria TBD. |

@@ -33,3 +33,11 @@ PO preference: start with an authorized OpenAI connection for single-user MVP an
 - Review economic results after 30 active usage days, with weekly cost reviews.
 - All integrations are optional; available capabilities depend on connected services.
 No account credentials or keys configured. Authorized subscription access eligibility remains unverified. Monthly spending ceiling enforcement, currency conversion, taxes, and telemetry availability need validation; do not assume provider billing alerts enforce hard caps. Thirty active usage days may span multiple billing months. Q-077 remains open for enforcement; commercial billing deferred. Next Q-114–Q-118. Source access evidence still outstanding.
+
+## Accepted integration constraints and controls
+- Warn at 80% of AI budget; estimate costs before execution and block tasks predicted to exceed the limit; allow explicit manual budget increases.
+- Prioritize Polish IT job boards, LinkedIn, employer websites and public institutions for feasibility research.
+- Allow full mailbox access with explicit consent; processing scope and privacy safeguards require separate approval.
+- For unsupported submission integrations, prepare materials, redirect to form, provide copyable answers and allow user confirmation of submission.
+- Maintain an integration registry with feasibility status, access methods, restrictions, costs, evidence, verification date and alternatives.
+Q-077 MVP cost policy resolved by Q-110/Q-114; hard-cap enforcement remains unverified. Proposed privacy safeguard: deterministic recruitment-message filtering before LLM processing; full mailbox permission does not imply unrestricted AI processing. Security approval pending. Source feasibility report remains outstanding; no provider access verified in this round.

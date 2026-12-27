@@ -80,7 +80,7 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-074 | ACCEPTED | Configurable discovery frequency per source plus on-demand discovery. | Resolved direction |
 | Q-075 | ACCEPTED | Orchestrator delegates tasks to specialized agents. | Resolved direction |
 | Q-076 | ACCEPTED | Persist progress and resume automatically when safe; otherwise request user decision. | Resolved direction |
-| Q-077 | OPEN | Monthly and task budgets, warnings and approval before exceeding budget selected provisionally; PO requests further cost and commercialization analysis due to recurring credit purchase friction. API economics and billing model remain open. | Economic feasibility |
+| Q-077 | ACCEPTED | MVP cost control policy resolved by Q-110 and Q-114; enforcement feasibility outstanding | Commercial billing deferred |
 | Q-078 | ACCEPTED | Retrieve relevant knowledge and task state from persistent sources; pass only necessary context. | Resolved direction |
 | Q-079 | DEFERRED | Defer selection of customer billing model; no pricing model approved. | Billing selection deferred |
 | Q-080 | ACCEPTED | Minimize unnecessary AI calls; use deterministic mechanisms where appropriate. | Resolved |
@@ -117,8 +117,8 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-111 | ACCEPTED | Measure usage, cost, model, task type, duration, cache, retries and result quality; distinguish unavailable metrics from zero. | Resolved direction |
 | Q-112 | ACCEPTED | Review economic results after 30 active usage days, with weekly cost reviews. | Resolved direction |
 | Q-113 | ACCEPTED | All integrations are optional; available capabilities depend on connected services. | Resolved direction |
-| Q-114 | OPEN | How should the experiment spending ceiling be enforced? | Integrations & Feasibility |
-| Q-115 | OPEN | Which job sources should be researched first? | Integrations & Feasibility |
-| Q-116 | OPEN | What scope of email access is acceptable? | Integrations & Feasibility |
-| Q-117 | OPEN | How should unsupported external application submission work? | Integrations & Feasibility |
-| Q-118 | OPEN | How should integration failures and feasibility evidence be classified? | Integrations & Feasibility |
+| Q-114 | ACCEPTED | Warn at 80% of AI budget; estimate costs before execution and block tasks predicted to exceed the limit; allow explicit manual budget increases. | Resolved direction |
+| Q-115 | ACCEPTED | Prioritize Polish IT job boards, LinkedIn, employer websites and public institutions for feasibility research. | Resolved direction |
+| Q-116 | ACCEPTED | Allow full mailbox access with explicit consent; processing scope and privacy safeguards require separate approval. | Resolved direction |
+| Q-117 | ACCEPTED | For unsupported submission integrations, prepare materials, redirect to form, provide copyable answers and allow user confirmation of submission. | Resolved direction |
+| Q-118 | ACCEPTED | Maintain an integration registry with feasibility status, access methods, restrictions, costs, evidence, verification date and alternatives. | Resolved direction |
