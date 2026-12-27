@@ -92,8 +92,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-086 | ACCEPTED | Allow configurable agent instructions with change history and protection of higher-level safety rules. | Resolved direction |
 | Q-087 | ACCEPTED | Verify ambiguous external action outcomes before retrying; stop and request user decision if uncertainty persists. | Resolved direction |
 | Q-088 | ACCEPTED | Provide AI Task Center with task list, progress, queue, dependencies, errors, pause, cancellation and resume controls. | Resolved direction |
-| Q-089 | OPEN | When should explicit action authorization expire? | AI & Automation |
-| Q-090 | OPEN | How should the system prioritize tasks and dependencies? | AI & Automation |
-| Q-091 | OPEN | How should AI-generated results expose evidence and uncertainty? | AI & Automation |
-| Q-092 | OPEN | How should agent instruction changes be tested before activation? | AI & Automation |
-| Q-093 | OPEN | Approve AI discovery with economic feasibility outstanding or request another round. | AI & Automation |
+| Q-089 | ACCEPTED | Support configurable authorization expiry and revocation before execution. | Resolved direction |
+| Q-090 | ACCEPTED | Orchestrator prioritizes tasks and accounts for dependencies; user can manually reorder tasks. | Resolved direction |
+| Q-091 | ACCEPTED | Expose results, concise rationales, sources, assumptions and uncertainty. | Resolved direction |
+| Q-092 | ACCEPTED | Provide side-effect-free agent configuration testing, result comparison and rollback. | Resolved direction |
+| Q-093 | ACCEPTED | Approve AI and automation discovery; carry unresolved economic feasibility into session 06. | Resolved direction |
+| Q-094 | OPEN | Which job sources should feasibility prioritize? | Integrations & Feasibility |
+| Q-095 | OPEN | How should unsupported or restricted sources be handled? | Integrations & Feasibility |
+| Q-096 | OPEN | Which recruitment communication integrations should be evaluated? | Integrations & Feasibility |
+| Q-097 | OPEN | Which document import and export formats should be supported? | Integrations & Feasibility |
+| Q-098 | OPEN | Which integration access model should be preferred? | Integrations & Feasibility |

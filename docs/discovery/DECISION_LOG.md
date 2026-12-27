@@ -99,3 +99,9 @@
 | D-089 | 2026-12-27 | ACCEPTED | Allow configurable agent instructions with change history and protection of higher-level safety rules. | PO Q-086. |
 | D-090 | 2026-12-27 | ACCEPTED | Verify ambiguous external action outcomes before retrying; stop and request user decision if uncertainty persists. | PO Q-087. |
 | D-091 | 2026-12-27 | ACCEPTED | Provide AI Task Center with task list, progress, queue, dependencies, errors, pause, cancellation and resume controls. | PO Q-088. |
+
+| D-092 | 2026-12-27 | ACCEPTED | Support configurable authorization expiry and revocation before execution. | PO Q-089. |
+| D-093 | 2026-12-27 | ACCEPTED | Orchestrator prioritizes tasks and accounts for dependencies; user can manually reorder tasks. | PO Q-090. |
+| D-094 | 2026-12-27 | ACCEPTED | Expose results, concise rationales, sources, assumptions and uncertainty. | PO Q-091. |
+| D-095 | 2026-12-27 | ACCEPTED | Provide side-effect-free agent configuration testing, result comparison and rollback. | PO Q-092. |
+| D-096 | 2026-12-27 | ACCEPTED | Approve AI and automation discovery; carry unresolved economic feasibility into session 06. | PO Q-093. |

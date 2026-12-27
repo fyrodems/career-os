@@ -1,5 +1,5 @@
 # AI & Automation
-Status: PROPOSED
+Status: ACCEPTED — AI and automation discovery approved
 Session 05. Discover autonomy boundaries, approval scope, provider portability, uncertainty and failure handling, and activity transparency (Q-069–Q-073). Existing rules: no unauthorized application submission, no fabricated claims, approval before using unconfirmed facts in CVs, document approval separate from submission authorization. No automation configuration or implementation.
 
 ## Accepted autonomy and control
@@ -35,3 +35,11 @@ Q-077 remains open. Q-079 billing selection deferred. Q-081 is a feasibility ana
 - Verify ambiguous external action outcomes before retrying; stop and request user decision if uncertainty persists.
 - Provide AI Task Center with task list, progress, queue, dependencies, errors, pause, cancellation and resume controls.
 AI Task Center, Activity Log and agent configuration are distinct conceptual responsibilities, not mandated separate screens or services. AI review does not replace human authorization. High-risk classification, retry limits, cancellation semantics and MVP depth remain open. Next: Q-089–Q-093.
+
+## Final accepted decisions
+- Support configurable authorization expiry and revocation before execution.
+- Orchestrator prioritizes tasks and accounts for dependencies; user can manually reorder tasks.
+- Expose results, concise rationales, sources, assumptions and uncertainty.
+- Provide side-effect-free agent configuration testing, result comparison and rollback.
+- Approve AI and automation discovery; carry unresolved economic feasibility into session 06.
+Q-077 remains open; billing deferred. Detailed risk classification, retry limits, authorization defaults and MVP scope remain undecided. Earlier pending round references are historical.

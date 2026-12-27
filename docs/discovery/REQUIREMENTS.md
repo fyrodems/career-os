@@ -132,3 +132,10 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-081 | Functional | Allow configurable agent instructions with change history and protection of higher-level safety rules. | TBD | ACCEPTED | PO Q-086 | Detailed criteria TBD. |
 | R-082 | Functional | Verify ambiguous external action outcomes before retrying; stop and request user decision if uncertainty persists. | TBD | ACCEPTED | PO Q-087 | Detailed criteria TBD. |
 | R-083 | Functional | Provide AI Task Center with task list, progress, queue, dependencies, errors, pause, cancellation and resume controls. | TBD | ACCEPTED | PO Q-088 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-084 | Functional | Support configurable authorization expiry and revocation before execution. | TBD | ACCEPTED | PO Q-089 | Detailed criteria TBD. |
+| R-085 | Functional | Orchestrator prioritizes tasks and accounts for dependencies; user can manually reorder tasks. | TBD | ACCEPTED | PO Q-090 | Detailed criteria TBD. |
+| R-086 | Functional | Expose results, concise rationales, sources, assumptions and uncertainty. | TBD | ACCEPTED | PO Q-091 | Detailed criteria TBD. |
+| R-087 | Functional | Provide side-effect-free agent configuration testing, result comparison and rollback. | TBD | ACCEPTED | PO Q-092 | Detailed criteria TBD. |
