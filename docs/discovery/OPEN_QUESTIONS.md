@@ -67,8 +67,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-061 | ACCEPTED | Provide a Knowledge Inbox and approval directly within AI conversations. | Resolved |
 | Q-062 | ACCEPTED | Support complete export and import of knowledge, documents, settings, recruitment history and relationships. | Resolved |
 | Q-063 | ACCEPTED | Retain an immutable copy of the actually submitted CV alongside one current working document. | Resolved |
-| Q-064 | OPEN | What private operational data boundary should be required? | Knowledge |
-| Q-065 | OPEN | How should deletion and archival interact? | Knowledge |
-| Q-066 | OPEN | How should unconfirmed or conflicting claims affect opportunity matching? | Knowledge |
-| Q-067 | OPEN | How should source documents and extracted facts be retained? | Knowledge |
-| Q-068 | OPEN | Approve knowledge discovery or request another round. | Knowledge |
+| Q-064 | ACCEPTED | Permit local and private cloud storage without vendor lock-in; public repository remains free of personal data. | Resolved |
+| Q-065 | ACCEPTED | Support archival or permanent deletion with disclosure of affected relationships and consequences. | Resolved |
+| Q-066 | ACCEPTED | Present potential fit separately without increasing confirmed Match Score. | Resolved |
+| Q-067 | ACCEPTED | Retain source documents and provenance relationships while allowing user deletion of originals. | Resolved |
+| Q-068 | ACCEPTED | Approve knowledge and data discovery and close session 04. | Resolved |
+| Q-069 | OPEN | Which actions may AI perform autonomously? | AI & Automation |
+| Q-070 | OPEN | How should approval scope and expiry work? | AI & Automation |
+| Q-071 | OPEN | How should model selection and provider portability work? | AI & Automation |
+| Q-072 | OPEN | How should AI handle uncertainty and failure? | AI & Automation |
+| Q-073 | OPEN | How should users inspect AI activity? | AI & Automation |

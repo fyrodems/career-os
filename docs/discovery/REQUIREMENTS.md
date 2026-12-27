@@ -96,3 +96,10 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-060 | Functional | Provide a Knowledge Inbox and approval directly within AI conversations. | TBD | ACCEPTED | PO Q-061 | Detailed criteria TBD. |
 | R-061 | Functional | Support complete export and import of knowledge, documents, settings, recruitment history and relationships. | TBD | ACCEPTED | PO Q-062 | Detailed criteria TBD. |
 | R-062 | Functional | Retain an immutable copy of the actually submitted CV alongside one current working document. | TBD | ACCEPTED | PO Q-063 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-063 | Non-functional | Permit local and private cloud storage without vendor lock-in; public repository remains free of personal data. | TBD | ACCEPTED | PO Q-064 | Detailed criteria TBD. |
+| R-064 | Functional | Support archival or permanent deletion with disclosure of affected relationships and consequences. | TBD | ACCEPTED | PO Q-065 | Detailed criteria TBD. |
+| R-065 | Functional | Present potential fit separately without increasing confirmed Match Score. | TBD | ACCEPTED | PO Q-066 | Detailed criteria TBD. |
+| R-066 | Functional | Retain source documents and provenance relationships while allowing user deletion of originals. | TBD | ACCEPTED | PO Q-067 | Detailed criteria TBD. |

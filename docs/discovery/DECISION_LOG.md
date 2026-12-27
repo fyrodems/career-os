@@ -69,3 +69,9 @@
 | D-064 | 2026-12-27 | ACCEPTED | Provide a Knowledge Inbox and approval directly within AI conversations. | PO Q-061. |
 | D-065 | 2026-12-27 | ACCEPTED | Support complete export and import of knowledge, documents, settings, recruitment history and relationships. | PO Q-062. |
 | D-066 | 2026-12-27 | ACCEPTED | Retain an immutable copy of the actually submitted CV alongside one current working document. | PO Q-063. |
+
+| D-067 | 2026-12-27 | ACCEPTED | Permit local and private cloud storage without vendor lock-in; public repository remains free of personal data. | PO Q-064. |
+| D-068 | 2026-12-27 | ACCEPTED | Support archival or permanent deletion with disclosure of affected relationships and consequences. | PO Q-065. |
+| D-069 | 2026-12-27 | ACCEPTED | Present potential fit separately without increasing confirmed Match Score. | PO Q-066. |
+| D-070 | 2026-12-27 | ACCEPTED | Retain source documents and provenance relationships while allowing user deletion of originals. | PO Q-067. |
+| D-071 | 2026-12-27 | ACCEPTED | Approve knowledge and data discovery and close session 04. | PO Q-068. |

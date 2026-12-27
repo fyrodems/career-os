@@ -1,5 +1,5 @@
 # Knowledge & Data
-Status: PROPOSED
+Status: ACCEPTED — knowledge discovery approved
 Session 04. Discover career knowledge categories, import, evidence and verification, update approval and master CV relationship (Q-054–Q-058). Public repository contains project documentation and synthetic examples only. Private operational storage boundary and lifecycle remain open. No database design or implementation.
 
 ## Accepted knowledge foundations
@@ -17,3 +17,11 @@ Next: Q-059–Q-063. Private storage, retention, provenance semantics and detail
 - Support complete export and import of knowledge, documents, settings, recruitment history and relationships.
 - Retain an immutable copy of the actually submitted CV alongside one current working document.
 Next: Q-064–Q-068. Archival is distinct from deletion; deletion policy remains open. Submitted CV snapshots do not introduce multiple working variants. Private storage implementation remains undecided.
+
+## Final accepted knowledge decisions
+- Permit local and private cloud storage without vendor lock-in; public repository remains free of personal data.
+- Support archival or permanent deletion with disclosure of affected relationships and consequences.
+- Present potential fit separately without increasing confirmed Match Score.
+- Retain source documents and provenance relationships while allowing user deletion of originals.
+- Approve knowledge and data discovery and close session 04.
+Storage implementation, export format, deletion propagation and backup retention remain open for subsequent sessions. Earlier pending round references are historical.
