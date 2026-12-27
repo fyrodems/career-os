@@ -51,3 +51,6 @@ Costs are estimates/categories, not quotes, where no current account/contract ev
 
 ## Historical mapping
 Preserves every preliminary registry category: OpenAI I-001–005; LinkedIn I-009; JJIT I-006; NFJ I-007; Pracuj I-008; Is It Fair? I-010; civil service I-011/I-012; Outlook I-020/I-022; Gmail/Google Calendar I-019/I-021; employer ATS I-013–016/I-024/I-029. Expanded to internal exchange, storage and international candidates.
+
+## PO discussion update — 2026-12-27
+I-001/I-002 and I-003 are intended dual AI access candidates if independently validated, with deliberate standard API evaluation during the first 30 active usage days even when the subscription route works. No extra paid authorization granted. The normal route and routing details are subject to validation (Q-123). For I-006–018/I-029, report combined lawful market sample coverage and unique contribution in addition to individual source results. I-019/I-020 support dedicated recruitment accounts; ordinary consent/limited-use/privacy requirements still apply. Use task-appropriate model selection (including I-004) subject to quality and authorization; extraction/filtering remains deterministic where appropriate. No registry status changes and no connection made.

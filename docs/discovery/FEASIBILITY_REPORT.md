@@ -1,6 +1,6 @@
 # Feasibility Report — Session 06
 
-Date: 2026-12-27 | Status: DOCUMENTATION-LEVEL ANALYSIS COMPLETE; PO approval pending | Scope: single-user Career OS MVP discovery (Q-094–Q-131 and Q-077/Q-081). This is **not** a technical validation report.
+Date: 2026-12-27 | Status: DOCUMENTATION-LEVEL ANALYSIS COMPLETE; updated after PO discussion; final session approval pending | Scope: single-user Career OS MVP discovery (Q-094–Q-131 and Q-077/Q-081). This is **not** a technical validation report.
 
 ## 1. Executive conclusion
 
@@ -171,3 +171,12 @@ Sources reviewed 2026-12-27 via public documentation/search. URL identifies sour
 - **S49** — iCalendar RFC 5545: https://www.rfc-editor.org/rfc/rfc5545
 - **S50** — GDPR official text, especially Art. 5 and 32: https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/
 - **S51** — Workable account jobs reference (employer scope): https://workable.readme.io/reference/jobs
+
+## PO clarification following session 06 discussion — 2026-12-27
+
+- Subject to successful authorized validation, support both Sign in with ChatGPT and standard OpenAI API key integration in the single-user MVP. Prefer eligible subscription access for normal use, but API is also an intentional evaluation route, not merely an outage fallback. Measure its actual incremental cost during the first 30 active usage days even if SIWC works. The user explicitly selects or approves paid execution; the existing PLN 50 monthly AI cap and PLN 40 warning apply across incremental paid AI usage. No additional testing spend is authorized; no automatic API switch or duplication of every task. Architecture remains open and selected integrations can be enabled only after validation.
+- Assess combined permitted source coverage against a defined, lawful reference sample for the configured market, not merely the number of connected sources. Proposed metrics: unique relevant active opportunities found/reference opportunities, unique contribution, overlap, freshness and missing source reasons; actual market denominator not known, sampling and accepted target to be fixed in sessions 08/09. If coverage is insufficient for the core job-search outcome, ask PO to substitute, reduce scope or block implementation.
+- Use deterministic ingestion/filtering and task-appropriate model selection: candidate cheap model for fit tasks, higher-quality model for evidence-sensitive CV work, stronger reasoning for strategy (if later in scope); no AI extraction; actual routing, quality thresholds, model/provider selection and strategy scope not decided. Select cheapest model meeting quality threshold, never escalate to paid execution silently.
+- For a personal single-user MVP, a dedicated recruitment mailbox is a supported low-noise configuration; full mailbox delegated read remains an accepted option after consent, but spam and unrelated messages should be filtered, processing and sending permission separated, and sensitive third-party content remains subject to policy/security review. Do not select or connect a real account during Discovery and do not assume a dedicated mailbox removes privacy, retention or transfer obligations.
+
+These refinements supersede any fallback-only reading of Q-109/R-115. They do not authorize actual tests, spending, account access or implementation. Q-132 session sign-off remains open.
