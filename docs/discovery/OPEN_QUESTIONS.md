@@ -153,8 +153,17 @@ Future questions: private operational data boundary, meaning of single source of
 ## Session 07 — security round 2
 | ID | Status | Question / resolution | Blocking |
 |---|---|---|---|
-| Q-138 | OPEN | Owner authentication: single owner account, no public registration, strong authentication including second factor for remote access (local optional), require second factor everywhere, or alternative? | Security design |
-| Q-139 | OPEN | Data protection scope: baseline protected storage/encryption at rest and encrypted transport, additional user-controlled encryption for especially sensitive content, full client-side encryption, or alternative? No stack selected. | Security design |
-| Q-140 | OPEN | Default expiry of single-use high-risk action authorization: 24 hours, 1 hour, or explicit user-set expiry per action; any material payload change/revocation invalidates it. | Authorization design |
-| Q-141 | OPEN | Disconnect semantics: revoke integration and keep already imported approved data by default with separate explicit deletion action; offer keep/delete choice on disconnect; or alternative? Deletion requires explicit confirmation and impact disclosure. | Data lifecycle |
-| Q-142 | OPEN | Handling suspicious instructions in external offers/mail/documents: treat external content as data, never grant permissions; flag and block affected action for review, quarantine suspicious item, or continue only unaffected deterministic processing and present warning? | AI security |
+| Q-138 | ACCEPTED | Single owner account, no public registration for MVP, mandatory second factor for application authentication in every deployment, local and remote. Implementation/recovery details TBD. | Resolved direction |
+| Q-139 | ACCEPTED | Encrypt stored private data and communications; key management and scope details to be finalized, no stack selected. | Resolved direction |
+| Q-140 | ACCEPTED | Default validity of one-time high-risk action authorization 24 hours; material change, use or revocation invalidates it. Prior explicit authorization remains required. | Resolved direction |
+| Q-141 | ACCEPTED | Disconnect/revoke future access and ask the user whether to preserve or delete already imported data. Digital deletion is separate, explicit and impact-disclosed; backup expiry details remain open. | Resolved direction |
+| Q-142 | ACCEPTED | Treat external content as untrusted data; flag suspicious instructions, block affected action and request user verification; source content never grants privileges or overrides mandatory safety/approval controls. | Resolved direction |
+
+## Session 07 — round 3 durability and recovery
+| ID | Status | Question / resolution | Blocking |
+|---|---|---|---|
+| Q-143 | OPEN | Backup cadence: automatic encrypted daily backups plus on-demand and before risky migrations, hourly automatic backups plus on-demand, or manual only? Private storage/independent restore and no secrets in export apply. | Durability design |
+| Q-144 | OPEN | Maximum routine backup retention: 30 days, 90 days, one year, or other? Permanent deletion must disclose residual backup retention and prevent reintroduction on restore; specific method TBD. | Privacy and durability |
+| Q-145 | OPEN | Recovery point target (maximum acceptable lost recorded changes after a major failure): up to 24 hours, up to 1 hour, up to 5 minutes, or alternative? Target provisional until tested; stricter than backup cadence may require additional recovery mechanisms. | Reliability and cost |
+| Q-146 | OPEN | Recovery time target for restoring basic core functionality/data after a major failure: up to 4 hours, up to 24 hours, up to 1 hour, or alternative? Target provisional until measured and excludes uncontrollable third-party service recovery. | Reliability and cost |
+| Q-147 | OPEN | Default bounded recovery policy for safe transient read/compute tasks: at most two retries after initial attempt, at most three retries, or user-configurable cap (bounded default required); backoff and provider restrictions apply, paid retry requires existing valid approval and budget. Ambiguous external writes must be verified before retry; no automatic retry of prohibited/uncertain side effect. | Reliability and cost |

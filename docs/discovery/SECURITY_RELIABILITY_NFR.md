@@ -34,7 +34,7 @@ After first round, ask remaining authorization, data durability, failure and rel
 ## Final Q-136 answer and data classification direction
 The PO explicitly chose the hybrid model and clarified that given name, surname, phone and email may be passed to external AI. This supersedes the earlier provisional local/manual-only preference; the earlier checkpoint is historical. It is not a blanket grant to every model, provider or purpose. Minimize context: omit identifiers if not needed, allow relevant career information and necessary contact details only in permitted provider/purpose/category context after provider terms and security checks. Restricted particularly sensitive content remains local/manual; credentials, passwords, access keys and tokens never sent to models. Mail data transfer remains subject to applicable provider policy and security gate; process only relevant permitted excerpts. The policy does not grant actual account access or current real-data processing. Exact category/retention rules, provider approval and test criteria to be finalized; pseudonymized content is not necessarily anonymous.
 
-## Round 2 — Q-138–Q-142 (OPEN)
+## Round 2 — initial proposals (historical; see accepted answers below)
 | ID | Topic | Proposed default | Trade-off |
 |---|---|---|---|
 | Q-138 | Owner account and authentication strength | No public registration, one owner account; strong second factor for remote access, optional locally; application sign-in always. | MFA everywhere increases protection and friction. Exact method TBD. |
@@ -43,4 +43,22 @@ The PO explicitly chose the hybrid model and clarified that given name, surname,
 | Q-141 | Disconnect vs retention | Stop future operations and revoke access; retain approved imported data/provenance unless user separately explicitly deletes after impact disclosure. | A keep/delete choice on disconnect can reduce steps but should not surprise user; deletion semantics and backups still TBD. |
 | Q-142 | Untrusted content | Treat source text as data only, never authority; flag suspicious content, block affected action and require review, allow independently safe unaffected tasks. | Quarantine entire item reduces risk but can hide useful data; deterministic unaffected processing can continue with warning. |
 
-No implementation or new round-2 decisions yet. Next rounds: data durability and failure recovery; reliability and other NFRs.
+No implementation. Round 2 subsequently accepted; next rounds: data durability and failure recovery; reliability and other NFRs.
+
+## Round 2 accepted answers
+- Q-138/R-131: one owner account and **mandatory 2FA everywhere**, including local deployment. No public registration in single-user scope. Account recovery must not bypass mandatory authentication; exact factors, recovery UX and session rules TBD.
+- Q-139/R-132: encrypt stored private data and communication. No encryption library/storage or key management scheme selected; ensure backup and restore do not undermine protections.
+- Q-140/R-133: 24-hour default high-risk authorization validity, specific payload/scope, single use; invalid after use, material change, expiry or revocation. No blind retry after uncertain side effect.
+- Q-141/R-134: disconnection stops future use and revokes authorized access; prompt user explicitly to keep imported approved data or delete it (including disclosed relationships/consequences). Deletion requires explicit confirmation, backups and provider-side data handled by applicable policies. No connection or deletion executed.
+- Q-142/R-135: external text is data rather than authority; flag suspicious prompt instructions, stop affected action and ask a human to verify. External content cannot grant authority or override mandatory constraints. User review cannot waive prohibited actions or authorize unrelated side effects.
+
+## Round 3 — Q-143–Q-147 (OPEN; recommendations only)
+| ID | Topic | Proposed default | Trade-off |
+|---|---|---|---|
+| Q-143 | Backup cadence | Automatic encrypted daily backups, plus on-demand and before risky migrations; restore checks; private separate copy where feasible. | Hourly backups reduce data loss but raise storage/ops; manual-only has larger risk of missed recovery points. |
+| Q-144 | Backup retention | 30 days routine rolling retention. | 90 days or one year allows recovery from older unnoticed corruption but increases sensitive-data retention and storage. Disclose residual backup data after permanent deletion; prevent silent reintroduction. |
+| Q-145 | Recovery point objective (RPO) | Up to 24 hours of recorded changes lost after major failure; target to verify. | Hour/5-minute targets may require additional durable copies/logs and cost; backup interval alone is not proof of RPO. |
+| Q-146 | Recovery time objective (RTO) | Up to 4 hours to restore basic application/data functionality after major failure; target to verify. | 1 hour may need faster automation/availability investment; 24 hours simpler but may interrupt recruitment. Does not promise recovery of independent providers. |
+| Q-147 | Safe retry cap | Up to 2 retries after first attempt for transient safe read/compute tasks, bounded backoff respecting provider limits. | 3 retries may improve recovery but cost time/AI spend; configurable cap requires safety maximum. Paid retry requires budget and authorization. No automatic replay of ambiguous external writes, no retry of denied permission/quota exhaustion or unsafe operations. |
+
+All proposed targets are pending PO decision and validation. No architecture, scheduled backup, encryption configuration, or technical test performed.

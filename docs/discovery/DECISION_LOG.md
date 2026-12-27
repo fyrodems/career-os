@@ -166,3 +166,9 @@
 | D-143 | 2026-12-27 | ACCEPTED | Persist recruitment metadata, status, necessary excerpts and source links by default; no full mailbox archive. | PO Q-135; existing spam/unrelated content filtering and privacy gates unchanged. |
 | D-144 | 2026-12-27 | ACCEPTED | Set at most one year retention for redacted technical logs, separate from recruitment/authorization history. | PO Q-137; exact default and deletion/backup semantics TBD. |
 | D-145 | 2026-12-27 | ACCEPTED | Use hybrid data-classified and minimized AI processing. Contact details (given name, surname, telephone, email) may be passed when necessary to approved providers/purposes; restricted sensitive content stays local/manual, credentials never sent to models. | PO final Q-136 answer; prior provisional local-only answer superseded; provider data policy/security and real-data validation gates remain, no actual transfer authorized. |
+
+| D-146 | 2026-12-27 | ACCEPTED | Single owner account with mandatory second-factor authentication in all MVP deployments, local and remote. No public registration. | PO Q-138; exact method and account recovery TBD. |
+| D-147 | 2026-12-27 | ACCEPTED | Encrypt stored private data and communication. | PO Q-139; key management and selected architecture TBD. |
+| D-148 | 2026-12-27 | ACCEPTED | Default high-risk one-time action authorization expires after 24 hours; use, revocation or materially changed payload invalidates it. | PO Q-140; no automatic approval of side effects. |
+| D-149 | 2026-12-27 | ACCEPTED | On integration disconnect ask user whether preserve or delete imported data; revoke future access independently. Explicit deletion and impact disclosure required. | PO Q-141, earlier Q-065/Q-067; backup/deletion propagation TBD. |
+| D-150 | 2026-12-27 | ACCEPTED | Treat untrusted source content as data, flag suspected manipulation, block affected action and ask user to verify; no overriding higher-level security or authorization policy. | PO Q-142. |

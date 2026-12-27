@@ -222,3 +222,12 @@ Q-136 clarified and approved; provisional local-only option superseded.
 | ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
 |---|---|---|---|---|---|---|
 | R-130 | Privacy | Classify data and minimize AI context in a hybrid processing policy. Permit necessary career context and contact details (given name, surname, phone, email) to approved external models under permitted purposes/provider and security gates; restrict particularly sensitive content to approved local/manual processing and prohibit secrets in prompts. | TBD | ACCEPTED | Final PO Q-136 | Test category-based allow/deny decisions, minimized payload and mailbox policy; no unnecessary identifiers, secret disclosure or unrestricted transfer. Exact category definitions and retention/provider eligibility TBD. |
+
+## Round 2 accepted security directions
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-131 | Security | Require single owner account and mandatory second-factor authentication in every deployment; no public registration for MVP. | TBD | ACCEPTED | PO Q-138/R-126 | Verify unauthorized and second-factor-bypass attempts fail in local and remote modes; method/recovery TBD. |
+| R-132 | Security | Encrypt stored private data and communications. | TBD | ACCEPTED | PO Q-139 | Encrypted storage/transport, key protection and restore test; exact mechanisms TBD. |
+| R-133 | Security | Default one-time high-risk action authorization validity to 24 hours; invalidate at use, revocation or material change. | TBD | ACCEPTED | PO Q-140/R-068/R-084 | Synthetic tests before and after expiry, payload changes, double execution, revocation; no unapproved side effects. |
+| R-134 | Privacy | At integration disconnection revoke access and provide explicit keep/delete choice for imported data, with deletion impact disclosure and confirmation. | TBD | ACCEPTED | PO Q-141/R-064/R-092 | Test disconnect, stop pending jobs, revocation, both user choices, affected relationships and retention disclosures. |
+| R-135 | Security | Treat external materials as untrusted content; flag suspected manipulation, block affected action and ask user for verification. External content cannot acquire privileges or override constraints. | TBD | ACCEPTED | PO Q-142/R-067 | Malicious synthetic content never triggers external action; affected action stopped and visible; no automatic harmful retry. |
