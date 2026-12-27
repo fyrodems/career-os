@@ -9,3 +9,13 @@ Session 05. Discover autonomy boundaries, approval scope, provider portability, 
 - Use bounded recovery attempts and alternative methods within existing permissions; report unresolved problems and possible actions.
 - Expose activity history, statuses, errors, sources, costs, decision rationales and approvals. Cost availability and log retention remain open.
 Next: Q-074–Q-078. Approval expiry, material-change criteria, recovery limits, cost availability and log retention remain open. No provider or implementation selected.
+
+## Orchestration and continuity
+- Configurable discovery frequency per source plus on-demand discovery.
+- Orchestrator delegates tasks to specialized agents.
+- Persist progress and resume automatically when safe; otherwise request user decision.
+- Monthly and task budgets, warnings and approval before exceeding budget selected provisionally; PO requests further cost and commercialization analysis due to recurring credit purchase friction. API economics and billing model remain open.
+- Retrieve relevant knowledge and task state from persistent sources; pass only necessary context.
+## Open economic feasibility
+PO raised concern that recurring credit purchases may undermine commercial adoption and questioned API economics. Do not treat API rejection or a billing model as approved. Compare subscription-funded API, BYOK, local models, self-hosted models and hybrid execution; assess unit economics, licensing, quality and operational costs in feasibility. Proposed: separate internal cost controls from customer billing and avoid unnecessary model calls for deterministic operations. No provider selected.
+Next: Q-079–Q-083.

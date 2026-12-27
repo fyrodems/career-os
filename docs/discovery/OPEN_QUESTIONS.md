@@ -77,8 +77,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-071 | ACCEPTED | Support switching AI providers and selecting different models for different tasks without loss of knowledge or configuration. | Resolved direction |
 | Q-072 | ACCEPTED | Use bounded recovery attempts and alternative methods within existing permissions; report unresolved problems and possible actions. | Resolved direction |
 | Q-073 | ACCEPTED | Expose activity history, statuses, errors, sources, costs, decision rationales and approvals. Cost availability and log retention remain open. | Resolved direction |
-| Q-074 | OPEN | How should autonomous discovery be scheduled? | AI & Automation |
-| Q-075 | OPEN | How should agents coordinate tasks? | AI & Automation |
-| Q-076 | OPEN | How should interrupted tasks resume? | AI & Automation |
-| Q-077 | OPEN | How should AI costs and limits be controlled? | AI & Automation |
-| Q-078 | OPEN | How should the system handle context across conversations? | AI & Automation |
+| Q-074 | ACCEPTED | Configurable discovery frequency per source plus on-demand discovery. | Resolved direction |
+| Q-075 | ACCEPTED | Orchestrator delegates tasks to specialized agents. | Resolved direction |
+| Q-076 | ACCEPTED | Persist progress and resume automatically when safe; otherwise request user decision. | Resolved direction |
+| Q-077 | OPEN | Monthly and task budgets, warnings and approval before exceeding budget selected provisionally; PO requests further cost and commercialization analysis due to recurring credit purchase friction. API economics and billing model remain open. | Economic feasibility |
+| Q-078 | ACCEPTED | Retrieve relevant knowledge and task state from persistent sources; pass only necessary context. | Resolved direction |
+| Q-079 | OPEN | Should cost controls be internal or customer-facing? | AI & Automation |
+| Q-080 | OPEN | Should deterministic operations avoid unnecessary AI calls? | AI & Automation |
+| Q-081 | OPEN | Which AI execution options should feasibility analysis compare? | AI & Automation |
+| Q-082 | OPEN | How should automation controls and notifications work? | AI & Automation |
+| Q-083 | OPEN | Approve AI discovery with economic feasibility tracked separately or request another round. | AI & Automation |

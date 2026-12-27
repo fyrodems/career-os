@@ -111,3 +111,11 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-069 | Non-functional | Support switching AI providers and selecting different models for different tasks without loss of knowledge or configuration. | TBD | ACCEPTED | PO Q-071 | Detailed criteria TBD. |
 | R-070 | Non-functional | Use bounded recovery attempts and alternative methods within existing permissions; report unresolved problems and possible actions. | TBD | ACCEPTED | PO Q-072 | Detailed criteria TBD. |
 | R-071 | Functional | Expose activity history, statuses, errors, sources, costs, decision rationales and approvals. Cost availability and log retention remain open. | TBD | ACCEPTED | PO Q-073 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-072 | Functional | Configurable discovery frequency per source plus on-demand discovery. | TBD | ACCEPTED | PO Q-074 | Detailed criteria TBD. |
+| R-073 | Functional | Orchestrator delegates tasks to specialized agents. | TBD | ACCEPTED | PO Q-075 | Detailed criteria TBD. |
+| R-074 | Non-functional | Persist progress and resume automatically when safe; otherwise request user decision. | TBD | ACCEPTED | PO Q-076 | Detailed criteria TBD. |
+| R-075 | Functional | Monthly and task budgets, warnings and approval before exceeding budget selected provisionally; PO requests further cost and commercialization analysis due to recurring credit purchase friction. API economics and billing model remain open. | TBD | PROPOSED | PO Q-077 | Detailed criteria TBD. |
+| R-076 | Non-functional | Retrieve relevant knowledge and task state from persistent sources; pass only necessary context. | TBD | ACCEPTED | PO Q-078 | Detailed criteria TBD. |

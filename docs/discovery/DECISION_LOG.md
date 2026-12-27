@@ -81,3 +81,9 @@
 | D-074 | 2026-12-27 | ACCEPTED | Support switching AI providers and selecting different models for different tasks without loss of knowledge or configuration. | PO Q-071. |
 | D-075 | 2026-12-27 | ACCEPTED | Use bounded recovery attempts and alternative methods within existing permissions; report unresolved problems and possible actions. | PO Q-072. |
 | D-076 | 2026-12-27 | ACCEPTED | Expose activity history, statuses, errors, sources, costs, decision rationales and approvals. Cost availability and log retention remain open. | PO Q-073. |
+
+| D-077 | 2026-12-27 | ACCEPTED | Configurable discovery frequency per source plus on-demand discovery. | PO Q-074. |
+| D-078 | 2026-12-27 | ACCEPTED | Orchestrator delegates tasks to specialized agents. | PO Q-075. |
+| D-079 | 2026-12-27 | ACCEPTED | Persist progress and resume automatically when safe; otherwise request user decision. | PO Q-076. |
+| D-080 | 2026-12-27 | OPEN | Monthly and task budgets, warnings and approval before exceeding budget selected provisionally; PO requests further cost and commercialization analysis due to recurring credit purchase friction. API economics and billing model remain open. | PO Q-077. |
+| D-081 | 2026-12-27 | ACCEPTED | Retrieve relevant knowledge and task state from persistent sources; pass only necessary context. | PO Q-078. |
