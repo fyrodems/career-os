@@ -139,4 +139,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-130 | ACCEPTED | Assess failed integration impact; substitute, reduce scope or block implementation if essential, subject to PO approval. | Resolved |
 | Q-131 | ACCEPTED | Select alternative model by low cost, adequate quality, favorable license and low vendor dependency. | Resolved |
 
-| Q-132 | OPEN | Approve the Session 06 Feasibility Report, Integration Registry and Technical Validation Plan (desk research complete with explicitly tracked uncertainties; no integration activation, paid request, architecture or implementation approval), or request changes before closure. PO provided refinements in discussion (D-136–D-139); updated deliverables submitted again for explicit approval. | Blocks session 06 closure; all runtime evidence remains outstanding |
+| Q-132 | ACCEPTED | Explicitly approve updated session 06 Feasibility Report, Integration Registry and Technical Validation Plan; close session 06 and open session 07. Clarifications D-136–D-139 accepted. No live access, paid request, architecturally binding decision or implementation authorized. | Session 06 closed; validation gates outstanding |
+
+## Session 07 — security and privacy, round 1
+| ID | Status | Question / resolution | Blocking |
+|---|---|---|---|
+| Q-133 | OPEN | Access boundary for single-user MVP: rely on OS/trusted local device for local-only deployment; require dedicated authenticated access for remote/cloud, with strong second factor where supported; or require application sign-in for every deployment; or alternative? | Security design |
+| Q-134 | OPEN | Credential lifecycle: use deployment-appropriate protected secret storage, never public repository/logs/UI, revoke/disconnect and rotate; allow secure persistence for automatic integrations, or require session-only reconnect, or alternative? | Security design |
+| Q-135 | OPEN | Recruitment mailbox retention: keep only required metadata/status, relevant minimal excerpts and provider links by default; retain full relevant messages/attachments privately, or fetch original content on demand without retaining bodies; or alternative? Spam/unrelated content excluded from downstream processing. | Privacy and integration gate |
+| Q-136 | OPEN | External AI data transfer: allow only explicitly approved provider/purpose/category and minimized required context after policy/security clearance, require approval for every sensitive task, or keep sensitive content local/manual only? Never send passwords/tokens or unapproved mailbox data. | Privacy and integration gate |
+| Q-137 | OPEN | Separate durable recruitment/authorization history from technical diagnostics: redacted diagnostic metadata with configurable bounded retention (proposed 90-day default) and user deletion, shorter fixed retention, or alternative? Do not include raw secrets/mail bodies/CVs in logs. | Privacy and audit design |

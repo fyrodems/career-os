@@ -25,3 +25,6 @@ Read AGENTS.md and STATE.md at the start of each session. Update STATE.md and th
 - [Technical Validation Plan](docs/discovery/TECHNICAL_VALIDATION_PLAN.md)
 
 Documentation only; no integrations validated or enabled. Refer to STATE.md for approval status.
+
+## Discovery session 07
+- [Security, Reliability & Non-functional Requirements](docs/discovery/SECURITY_RELIABILITY_NFR.md) (open; session 06 approved).

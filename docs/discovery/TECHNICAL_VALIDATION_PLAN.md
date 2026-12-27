@@ -1,6 +1,6 @@
 # Technical Validation Plan
 
-Status: PROPOSED — Q-120/Q-125/Q-127–Q-131 evaluation policy accepted; detailed plan submitted with session 06, execution NOT STARTED.
+Status: APPROVED DISCOVERY PLAN (Q-132, 2026-12-27) — Q-120/Q-125/Q-127–Q-131 evaluation policy accepted; execution NOT STARTED. Detailed quantitative criteria and separate test authorization still pending.
 Version: 2026-12-27. See [Feasibility Report](FEASIBILITY_REPORT.md) and [Integration Registry](INTEGRATION_REGISTRY.md). Q-094–Q-131 are accepted directions, not authorization for tests, credentials, spending, provider selection, real data or implementation.
 
 ## 1. Entry, sequencing and safeguards

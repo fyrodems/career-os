@@ -1,5 +1,5 @@
 # Integrations & Feasibility
-Status: DESK RESEARCH COMPLETE — session 06 PO approval pending; technical validation not started
+Status: APPROVED (Q-132, 2026-12-27) — desk feasibility; technical validation not started
 Session 06. Evaluate source access, restrictions, communication integrations, document formats and permissions (Q-094–Q-098). Carry Q-077 and Q-081: compare commercial API, local models, self-hosting, BYOK and hybrid execution on cost, licensing, quality and operational feasibility. Billing selection deferred (Q-079). No provider, final architecture or implementation approved. Validate access and terms before claiming feasibility; manual fallback remains available. No personal data in public repository.
 
 ## Accepted integration direction
@@ -72,7 +72,7 @@ See [Feasibility Report](FEASIBILITY_REPORT.md), [Integration Registry](INTEGRAT
 - Proposed independent benchmark: Qwen3-8B, not a final model choice. Proposed internal document exchange/ICS and source onboarding are test candidates, not approved formats or architecture.
 - Correct historical inconsistency: Q-077 single-user cost-control policy resolved by Q-110/Q-114 (R-101/R-104); R-075 and D-080 preserve older provisional direction, enforcement and future commercial billing remain open. R-042/Q-043 excludes proactive follow-up drafting; Q-096 permits replies to incoming recruitment messages.
 
-All material evidence gaps are tracked in the registry and validation plan. Q-132 asks explicit PO approval to close session 06; no closure inferred. No implementation, technical tests, account connection, real-data processing, or spend.
+All material evidence gaps are tracked in the registry and validation plan. Q-132 was explicitly approved by the PO on 2026-12-27; session 06 closed. No implementation, technical tests, account connection, real-data processing, or spend.
 
 ## PO clarification following session 06 discussion — 2026-12-27
 
@@ -81,4 +81,4 @@ All material evidence gaps are tracked in the registry and validation plan. Q-13
 - Use deterministic ingestion/filtering and task-appropriate model selection: candidate cheap model for fit tasks, higher-quality model for evidence-sensitive CV work, stronger reasoning for strategy (if later in scope); no AI extraction; actual routing, quality thresholds, model/provider selection and strategy scope not decided. Select cheapest model meeting quality threshold, never escalate to paid execution silently.
 - For a personal single-user MVP, a dedicated recruitment mailbox is a supported low-noise configuration; full mailbox delegated read remains an accepted option after consent, but spam and unrelated messages should be filtered, processing and sending permission separated, and sensitive third-party content remains subject to policy/security review. Do not select or connect a real account during Discovery and do not assume a dedicated mailbox removes privacy, retention or transfer obligations.
 
-These refinements supersede any fallback-only reading of Q-109/R-115. They do not authorize actual tests, spending, account access or implementation. Q-132 session sign-off remains open.
+These refinements supersede any fallback-only reading of Q-109/R-115. They do not authorize actual tests, spending, account access or implementation. Q-132 subsequently approved; session 06 closed. Hereafter refer to session 07 for security gates.

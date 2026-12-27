@@ -1,6 +1,6 @@
 # Integration Registry
 
-Status: DESK RESEARCH COMPLETE FOR IDENTIFIED CANDIDATES — PO session approval pending.
+Status: DESK RESEARCH COMPLETE FOR IDENTIFIED CANDIDATES — PO session 06 approval recorded (Q-132, 2026-12-27).
 Reviewed: 2026-12-27. All runtime validation statuses are **NOT TESTED**. This registry is not an enablement list, a legal clearance, an architecture decision, or permission to access real accounts. See [Feasibility Report](FEASIBILITY_REPORT.md) for evidence, [Technical Validation Plan](TECHNICAL_VALIDATION_PLAN.md) for test IDs, and Q-103/Q-118/Q-120. No integration has passed all gates.
 
 ## Status vocabulary

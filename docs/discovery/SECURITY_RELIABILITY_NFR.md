@@ -1,0 +1,25 @@
+# Security, Reliability & Non-functional Requirements — Session 07
+Status: OPEN — Discovery. Started 2026-12-27 after explicit Q-132 approval of session 06. No new security controls are approved until PO responses. No implementation, chosen architecture, database design, host configuration, real account access or personal data.
+
+## Accepted constraints carried forward
+- Single-user MVP; future commercialization is deferred. Public GitHub repository contains only project documentation/synthetic examples (R-002). Local/private-cloud portability allowed; actual architecture TBD (R-063).
+- R-064/R-066: archival and permanent deletion distinct, affected relationships disclosed; preserve provenance and original documents unless user deletes.
+- R-067/R-068/R-084: authorization layers, specific application/content approval, approval expiry/revocation; no fabricated facts, unauthorized applications, recruiter contact, permanent deletion or private publication.
+- R-070/R-071/R-095: bounded permitted recovery, transparent error/status/history; logs lifecycle unresolved.
+- R-090/R-106/R-125: delegated full mailbox access with explicit consent supported, dedicated recruitment-mailbox scenario and spam/irrelevant filtering; sending separately explicitly authorized. Provider terms/privacy gate for external AI; actual processing/persistence and transfer policy pending.
+- R-093/R-094/R-101/R-104/R-112/R-122: no AI extraction of job-source data; reuse unchanged analyses; PLN 50 monthly AI cap, alert at PLN 40, no paid execution without approval. Both AI routes if proven; no access or spending authorized.
+- Q-127/Q-128: synthetic-first technical validation only after Discovery; real data only with approval in private environment. All integration runtime status NOT TESTED.
+
+## Proposed risk areas for Discovery
+Private access boundary and authentication; credential lifecycle; data classification/retention/deletion; trusted vs untrusted content, prompt-injection and approval boundaries; transport and storage security; mailbox and AI provider data transfer policies, privacy minimization; audit traceability and redaction; backup, restore and recovery targets; offline/provider failure, cancellation and retry safety; reliability/availability/performance/accessibility/maintainability expectations; vulnerability management and future commercial changes. Detailed NFR prioritization/quantitative metrics linked to sessions 08/09. No final technical control design.
+
+## Round 1 — Q-133–Q-137 (OPEN; recommendations only)
+| ID | Topic | Proposed default | Trade-off |
+|---|---|---|---|
+| Q-133 | Application owner access | For truly local-only, use trusted device/OS boundary; for remote/cloud require authenticated owner-only access, strong second factor where supported; validate local exposure. | Single app sign-in everywhere provides consistent protection but creates extra login friction. Final topology TBD. |
+| Q-134 | Credentials | Protect API keys/OAuth secrets in deployment-appropriate secret storage; never expose or commit them; secure persistence with revocation/rotation and access controls. | Session-only reduces persistence exposure but blocks unattended work after logout/restart. |
+| Q-135 | Mail retention | Store minimal recruitment metadata, relevant excerpts and source links; retrieve full content on demand; avoid retaining unrelated data/spam. | Retaining entire relevant messages/attachments helps offline search/portability but increases sensitive data and deletion obligations. |
+| Q-136 | External AI transfer | Explicit provider/purpose/data-category approval, minimized context after terms/security clearance; no credentials; sensitive mail transfer subject to validated policy. | Per-task approval gives granular control but more friction; local/manual-only protects transfer boundary at possible quality/availability cost. |
+| Q-137 | Logs | Keep redacted technical metadata for configurable retention, proposed 90 days; separate durable business/authorization history subject to its own retention/deletion policy. No raw secrets/mail bodies/CVs in logs. | Shorter retention reduces sensitive record exposure but can impair diagnostics; exact duration/controls not selected. |
+
+After first round, ask remaining authorization, data durability, failure and reliability questions; then quality/security acceptance gates. Record PO decisions with stable IDs, rationale and status. No actual safety validation or provider consent performed in Discovery.

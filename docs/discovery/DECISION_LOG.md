@@ -152,9 +152,11 @@
 | D-133 | 2026-12-27 | ACCEPTED | Assess failed integration impact; substitute, reduce scope or block implementation if essential, subject to PO approval. | PO Q-130. |
 | D-134 | 2026-12-27 | ACCEPTED | Select alternative model by low cost, adequate quality, favorable license and low vendor dependency. | PO Q-131. |
 
-| D-135 | 2026-12-27 | PROPOSED | Submit Session 06 desk feasibility findings, updated registry and planned validation scenarios for explicit approval. Treat all integrations as NOT TESTED until separately validated; Qwen3-8B proposed only as one alternative benchmark; authorization/terms, quality, cost, limits and security gaps remain gates. | Evidence review: FEASIBILITY_REPORT.md, INTEGRATION_REGISTRY.md, TECHNICAL_VALIDATION_PLAN.md. Q-132 pending. |
+| D-135 | 2026-12-27 | ACCEPTED | Approve Session 06 desk feasibility findings, updated registry and planned validation scenarios. Treat all integrations as NOT TESTED until separately validated; Qwen3-8B proposed only as one alternative benchmark; authorization/terms, quality, cost, limits and security gaps remain gates. | Evidence review: FEASIBILITY_REPORT.md, INTEGRATION_REGISTRY.md, TECHNICAL_VALIDATION_PLAN.md. Q-132 explicitly approved. |
 
 | D-136 | 2026-12-27 | ACCEPTED | If feasible and validated, support both SIWC and standard API integrations and intentionally measure API cash costs in the first 30 active usage days even if SIWC works. | PO Q-132 discussion; paid approval and PLN 50 monthly guard unchanged; no activation/spend. |
 | D-137 | 2026-12-27 | ACCEPTED | Measure combined market coverage of permitted sources, not just integration count. | PO Q-132 discussion; denominator, threshold and sampling TBD. |
 | D-138 | 2026-12-27 | ACCEPTED | Use task-appropriate cost/quality routing with deterministic extraction and appropriate deterministic filtering. | PO Q-132 discussion; example model tiers and final routing not selected. |
 | D-139 | 2026-12-27 | ACCEPTED | Support a dedicated recruitment mailbox configuration for the single-user MVP while retaining explicit consent, downstream filtering, privacy requirements and separated sending authorization. | PO Q-132 discussion; session 07 security review pending. |
+
+| D-140 | 2026-12-27 | ACCEPTED | Close session 06 and open session 07 Security, Reliability & Non-functional Requirements. Preserve approved clarifications and pre-inclusion validation gates. | Explicit PO Q-132 approval; documentation sign-off only, no integration access/spend/test/implementation authorization. |
