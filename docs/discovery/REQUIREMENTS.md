@@ -175,3 +175,8 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-106 | Functional | Allow full mailbox access with explicit consent; processing scope and privacy safeguards require separate approval. | TBD | ACCEPTED | PO Q-116 | Detailed criteria TBD. |
 | R-107 | Functional | For unsupported submission integrations, prepare materials, redirect to form, provide copyable answers and allow user confirmation of submission. | TBD | ACCEPTED | PO Q-117 | Detailed criteria TBD. |
 | R-108 | Functional | Maintain an integration registry with feasibility status, access methods, restrictions, costs, evidence, verification date and alternatives. | TBD | ACCEPTED | PO Q-118 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-109 | Constraint | Prefer direct permitted portal integrations | TBD | ACCEPTED | Q-119 | Feasibility gates apply |
+| R-110 | Constraint | Technical validation before final MVP inclusion | Must | ACCEPTED | Q-120 | Successful authorized test documented |

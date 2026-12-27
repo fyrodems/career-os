@@ -123,6 +123,10 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-117 | ACCEPTED | For unsupported submission integrations, prepare materials, redirect to form, provide copyable answers and allow user confirmation of submission. | Resolved direction |
 | Q-118 | ACCEPTED | Maintain an integration registry with feasibility status, access methods, restrictions, costs, evidence, verification date and alternatives. | Resolved direction |
 
-| Q-119 | OPEN | Prioritize documented candidate sources or continue broad research? | Feasibility |
-| Q-120 | OPEN | Require live validation before MVP integration inclusion? | Feasibility |
-| Q-121 | OPEN | Which remaining research scope should be completed first? | Feasibility |
+| Q-119 | ACCEPTED | Prefer direct job portal integrations over aggregators, subject to permitted access and feasibility. | Resolved |
+| Q-120 | ACCEPTED | Require technical validation before final MVP integration inclusion. | Resolved |
+| Q-121 | ACCEPTED | Continue feasibility research across AI access, job sources, communication, calendars and ATS. | Resolved |
+
+| Q-122 | OPEN | Free-account AI support target and fallback | Feasibility |
+| Q-123 | OPEN | Behavior when subscription allowance exhausted | Feasibility |
+| Q-124 | OPEN | Local versus remote experiment constraints | Feasibility |

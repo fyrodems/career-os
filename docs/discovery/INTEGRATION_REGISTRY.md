@@ -14,3 +14,6 @@ Status: PROPOSED — preliminary desk research, 2026-12-27. No live access tests
 | Employer ATS | Unverified | further official research required | TBD | manual import |
 
 No integration passes all Q-103 gates yet. Quality, stability, licensing and actual costs require further evidence. No AI extraction. No credentials or personal data.
+
+### OpenAI eligibility update — 2026-12-27
+See official sources in INTEGRATIONS_AND_FEASIBILITY.md. Free inference unverified; paid/remote distribution requires separate access request. No live test.

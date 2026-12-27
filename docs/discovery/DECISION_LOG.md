@@ -135,3 +135,7 @@
 | D-119 | 2026-12-27 | ACCEPTED | Allow full mailbox access with explicit consent; processing scope and privacy safeguards require separate approval. | PO Q-116. |
 | D-120 | 2026-12-27 | ACCEPTED | For unsupported submission integrations, prepare materials, redirect to form, provide copyable answers and allow user confirmation of submission. | PO Q-117. |
 | D-121 | 2026-12-27 | ACCEPTED | Maintain an integration registry with feasibility status, access methods, restrictions, costs, evidence, verification date and alternatives. | PO Q-118. |
+
+| D-122 | 2026-12-27 | ACCEPTED | Prefer direct job portal integrations over aggregators, subject to permitted access and feasibility. | PO Q-119. |
+| D-123 | 2026-12-27 | ACCEPTED | Require technical validation before final MVP integration inclusion. | PO Q-120. |
+| D-124 | 2026-12-27 | ACCEPTED | Continue feasibility research across AI access, job sources, communication, calendars and ATS. | PO Q-121. |

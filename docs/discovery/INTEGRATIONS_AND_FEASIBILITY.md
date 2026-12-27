@@ -44,3 +44,9 @@ Q-077 MVP cost policy resolved by Q-110/Q-114; hard-cap enforcement remains unve
 
 ## Preliminary evidence
 See INTEGRATION_REGISTRY.md. Official OpenAI open-source authorization path identified; eligibility remains unverified. No integration passes all feasibility gates. Further research required before approval.
+
+## Direct integration preference and account eligibility
+- Prefer direct job portal integrations over aggregators, subject to permitted access and feasibility.
+- Require technical validation before final MVP integration inclusion.
+- Continue feasibility research across AI access, job sources, communication, calendars and ATS.
+PO requests investigation of Free account support. Proposed target, not guaranteed inference entitlement. Official sources checked 2026-12-27: https://developers.openai.com/siwc/quickstart describes eligible Plus/Pro inference; https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites says supported OSS tools remain available to all users; Free inference entitlement remains unverified. https://developers.openai.com/siwc/token-sharing-open-source distinguishes local/open-source from paid or remotely hosted apps requiring separate access request. Test Free and paid accounts separately, with explicit consent and synthetic data. No technical tests performed. Other integration research remains outstanding.
