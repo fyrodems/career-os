@@ -50,3 +50,13 @@ See INTEGRATION_REGISTRY.md. Official OpenAI open-source authorization path iden
 - Require technical validation before final MVP integration inclusion.
 - Continue feasibility research across AI access, job sources, communication, calendars and ATS.
 PO requests investigation of Free account support. Proposed target, not guaranteed inference entitlement. Official sources checked 2026-12-27: https://developers.openai.com/siwc/quickstart describes eligible Plus/Pro inference; https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites says supported OSS tools remain available to all users; Free inference entitlement remains unverified. https://developers.openai.com/siwc/token-sharing-open-source distinguishes local/open-source from paid or remotely hosted apps requiring separate access request. Test Free and paid accounts separately, with explicit consent and synthetic data. No technical tests performed. Other integration research remains outstanding.
+
+## Accepted validation scope
+- Support non-AI operation and eventually alternative providers or local models if Free inference is unavailable.
+- On allowance exhaustion offer wait, manual completion or alternative model; paid execution requires prior approval.
+- Evaluate local and cloud deployment before architecture selection.
+- Validate ChatGPT Free, Plus, standard API and one alternative model.
+- Retain manual import and consider permitted alternatives including aggregators when direct integration fails.
+- Use synthetic data first; controlled real-data tests only in private environment.
+- Complete desk research in Discovery; perform technical validation separately before implementation.
+Proposed lifecycle: Discovery, Technical Validation, Architecture & Design, MVP Implementation, MVP Evaluation, Product Evolution. Only separation of validation before implementation is approved; remaining lifecycle labels are proposed. Desk research outstanding; no technical tests performed.

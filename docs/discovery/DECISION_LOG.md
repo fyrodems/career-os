@@ -139,3 +139,11 @@
 | D-122 | 2026-12-27 | ACCEPTED | Prefer direct job portal integrations over aggregators, subject to permitted access and feasibility. | PO Q-119. |
 | D-123 | 2026-12-27 | ACCEPTED | Require technical validation before final MVP integration inclusion. | PO Q-120. |
 | D-124 | 2026-12-27 | ACCEPTED | Continue feasibility research across AI access, job sources, communication, calendars and ATS. | PO Q-121. |
+
+| D-125 | 2026-12-27 | ACCEPTED | Support non-AI operation and eventually alternative providers or local models if Free inference is unavailable. | PO Q-122. |
+| D-126 | 2026-12-27 | ACCEPTED | On allowance exhaustion offer wait, manual completion or alternative model; paid execution requires prior approval. | PO Q-123. |
+| D-127 | 2026-12-27 | ACCEPTED | Evaluate local and cloud deployment before architecture selection. | PO Q-124. |
+| D-128 | 2026-12-27 | ACCEPTED | Validate ChatGPT Free, Plus, standard API and one alternative model. | PO Q-125. |
+| D-129 | 2026-12-27 | ACCEPTED | Retain manual import and consider permitted alternatives including aggregators when direct integration fails. | PO Q-126. |
+| D-130 | 2026-12-27 | ACCEPTED | Use synthetic data first; controlled real-data tests only in private environment. | PO Q-127. |
+| D-131 | 2026-12-27 | ACCEPTED | Complete desk research in Discovery; perform technical validation separately before implementation. | PO Q-128. |

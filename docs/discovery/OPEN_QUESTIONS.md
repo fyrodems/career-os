@@ -127,6 +127,14 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-120 | ACCEPTED | Require technical validation before final MVP integration inclusion. | Resolved |
 | Q-121 | ACCEPTED | Continue feasibility research across AI access, job sources, communication, calendars and ATS. | Resolved |
 
-| Q-122 | OPEN | Free-account AI support target and fallback | Feasibility |
-| Q-123 | OPEN | Behavior when subscription allowance exhausted | Feasibility |
-| Q-124 | OPEN | Local versus remote experiment constraints | Feasibility |
+| Q-122 | ACCEPTED | Support non-AI operation and eventually alternative providers or local models if Free inference is unavailable. | Resolved |
+| Q-123 | ACCEPTED | On allowance exhaustion offer wait, manual completion or alternative model; paid execution requires prior approval. | Resolved |
+| Q-124 | ACCEPTED | Evaluate local and cloud deployment before architecture selection. | Resolved |
+| Q-125 | ACCEPTED | Validate ChatGPT Free, Plus, standard API and one alternative model. | Resolved |
+| Q-126 | ACCEPTED | Retain manual import and consider permitted alternatives including aggregators when direct integration fails. | Resolved |
+| Q-127 | ACCEPTED | Use synthetic data first; controlled real-data tests only in private environment. | Resolved |
+| Q-128 | ACCEPTED | Complete desk research in Discovery; perform technical validation separately before implementation. | Resolved |
+
+| Q-129 | OPEN | Technical validation acceptance evidence | Feasibility |
+| Q-130 | OPEN | Handling failed optional integrations | Feasibility |
+| Q-131 | OPEN | Alternative model selection criteria | Feasibility |

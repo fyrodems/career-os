@@ -10,3 +10,5 @@ Exit gate: approved vision, problems and needs identified, prioritized FR/NFR, a
 Latest checkpoint: preliminary integration registry created; session 06 remains open. Next: complete missing evidence and review Q-119–Q-121 (source strategy, validation gate, remaining research scope).
 
 Latest checkpoint: Q-119–Q-121 accepted; Q-122–Q-124 open. Session 06 remains open; investigate Free inference eligibility and remaining integration evidence.
+
+Latest checkpoint: Q-122–Q-128 accepted; Q-129–Q-131 open. Session 06 remains open. Desk research outstanding; technical validation separate before implementation.

@@ -180,3 +180,10 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 |---|---|---|---|---|---|---|
 | R-109 | Constraint | Prefer direct permitted portal integrations | TBD | ACCEPTED | Q-119 | Feasibility gates apply |
 | R-110 | Constraint | Technical validation before final MVP inclusion | Must | ACCEPTED | Q-120 | Successful authorized test documented |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-111 | Functional | Support non-AI operation and eventually alternative providers or local models if Free inference is unavailable. | TBD | ACCEPTED | Q-122 | Detailed criteria TBD |
+| R-112 | Functional | On allowance exhaustion offer wait, manual completion or alternative model; paid execution requires prior approval. | TBD | ACCEPTED | Q-123 | Detailed criteria TBD |
+| R-113 | Functional | Retain manual import and consider permitted alternatives including aggregators when direct integration fails. | TBD | ACCEPTED | Q-126 | Detailed criteria TBD |
+| R-114 | Constraint | Use synthetic data first; controlled real-data tests only in private environment. | TBD | ACCEPTED | Q-127 | Detailed criteria TBD |
