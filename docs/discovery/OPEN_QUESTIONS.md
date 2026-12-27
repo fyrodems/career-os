@@ -107,8 +107,13 @@ Future questions: private operational data boundary, meaning of single source of
 | Q-101 | ACCEPTED | Use bounded permitted recovery attempts, expose integration status and propose alternatives. | Resolved direction |
 | Q-102 | ACCEPTED | Provide internal calendar and optional external calendar integrations; external event creation requires approval. | Resolved direction |
 | Q-103 | ACCEPTED | Before MVP inclusion, verify integration access, terms, costs, data quality, stability, limits and alternatives. | Resolved direction |
-| Q-104 | OPEN | What usage scenarios should economic feasibility model? | Integrations & Feasibility |
-| Q-105 | OPEN | What cost measurement and comparison criteria should be required? | Integrations & Feasibility |
-| Q-106 | OPEN | What quality tradeoffs are acceptable for lower-cost models? | Integrations & Feasibility |
-| Q-107 | OPEN | What should happen when AI execution is unavailable or too costly? | Integrations & Feasibility |
-| Q-108 | OPEN | Should customer-facing credit purchases be excluded as a product constraint or remain a commercial question? | Integrations & Feasibility |
+| Q-104 | ACCEPTED | Limit initial economic analysis to single-user MVP. | Resolved direction |
+| Q-105 | ACCEPTED | Measure total cost including models, infrastructure, storage, maintenance, licensing and cost per active user. | Resolved direction |
+| Q-106 | ACCEPTED | Choose the least expensive model meeting task quality requirements. | Resolved direction |
+| Q-107 | ACCEPTED | Keep non-AI functions available during AI unavailability; allow deferral or manual completion. | Resolved direction |
+| Q-108 | DEFERRED | Defer customer credit policy until economic evidence is available. | Resolved direction |
+| Q-109 | OPEN | Which authorized AI access path should MVP evaluate first? | Integrations & Feasibility |
+| Q-110 | OPEN | What initial experiment spending cap is acceptable? | Integrations & Feasibility |
+| Q-111 | OPEN | Which usage telemetry should be collected? | Integrations & Feasibility |
+| Q-112 | OPEN | When should economic results be reviewed? | Integrations & Feasibility |
+| Q-113 | OPEN | Which external dependencies should be mandatory for MVP? | Integrations & Feasibility |

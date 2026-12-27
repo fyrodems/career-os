@@ -117,3 +117,9 @@
 | D-104 | 2026-12-27 | ACCEPTED | Use bounded permitted recovery attempts, expose integration status and propose alternatives. | PO Q-101. |
 | D-105 | 2026-12-27 | ACCEPTED | Provide internal calendar and optional external calendar integrations; external event creation requires approval. | PO Q-102. |
 | D-106 | 2026-12-27 | ACCEPTED | Before MVP inclusion, verify integration access, terms, costs, data quality, stability, limits and alternatives. | PO Q-103. |
+
+| D-107 | 2026-12-27 | ACCEPTED | Limit initial economic analysis to single-user MVP. | PO Q-104. |
+| D-108 | 2026-12-27 | ACCEPTED | Measure total cost including models, infrastructure, storage, maintenance, licensing and cost per active user. | PO Q-105. |
+| D-109 | 2026-12-27 | ACCEPTED | Choose the least expensive model meeting task quality requirements. | PO Q-106. |
+| D-110 | 2026-12-27 | ACCEPTED | Keep non-AI functions available during AI unavailability; allow deferral or manual completion. | PO Q-107. |
+| D-111 | 2026-12-27 | ACCEPTED | Defer customer credit policy until economic evidence is available. | PO Q-108. |

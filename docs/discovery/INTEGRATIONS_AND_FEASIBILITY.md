@@ -17,3 +17,11 @@ Proposed token-efficient ingestion: permitted retrieval, deterministic extractio
 - Provide internal calendar and optional external calendar integrations; external event creation requires approval.
 - Before MVP inclusion, verify integration access, terms, costs, data quality, stability, limits and alternatives.
 Q-099 applies to job-source extraction, not semantic analysis or unrelated document import. Next: Q-104–Q-108 economic feasibility assumptions. No actual provider prices, terms or integration access verified yet. Billing remains deferred.
+
+## Accepted economic scope
+- Limit initial economic analysis to single-user MVP.
+- Measure total cost including models, infrastructure, storage, maintenance, licensing and cost per active user.
+- Choose the least expensive model meeting task quality requirements.
+- Keep non-AI functions available during AI unavailability; allow deferral or manual completion.
+- Defer customer credit policy until economic evidence is available.
+PO preference: start with an authorized OpenAI connection for single-user MVP and measure actual consumption before selecting long-term AI delivery. Proposed experiment, not provider or architecture approval. Official documentation checked 2026-12-27: API billing is separate from ChatGPT Plus; eligible participating tools may use authorized shared allowance, but Career OS eligibility is unverified. API responses expose token usage. Never reuse session credentials or commit keys. Sources: https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus ; https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform ; https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs . Q-077 remains open; Q-079 and Q-108 deferred. Next Q-109–Q-113.

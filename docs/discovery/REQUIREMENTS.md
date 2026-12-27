@@ -155,3 +155,9 @@ Further requirements, dependencies, risks, edge cases and measurable criteria to
 | R-095 | Functional | Use bounded permitted recovery attempts, expose integration status and propose alternatives. | TBD | ACCEPTED | PO Q-101 | Detailed criteria TBD. |
 | R-096 | Functional | Provide internal calendar and optional external calendar integrations; external event creation requires approval. | TBD | ACCEPTED | PO Q-102 | Detailed criteria TBD. |
 | R-097 | Constraint | Before MVP inclusion, verify integration access, terms, costs, data quality, stability, limits and alternatives. | TBD | ACCEPTED | PO Q-103 | Detailed criteria TBD. |
+
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-98 | Non-functional | Measure total cost including models, infrastructure, storage, maintenance, licensing and cost per active user. | TBD | ACCEPTED | PO Q-105 | Detailed criteria TBD. |
+| R-99 | Non-functional | Choose the least expensive model meeting task quality requirements. | TBD | ACCEPTED | PO Q-106 | Detailed criteria TBD. |
+| R-100 | Non-functional | Keep non-AI functions available during AI unavailability; allow deferral or manual completion. | TBD | ACCEPTED | PO Q-107 | Detailed criteria TBD. |
