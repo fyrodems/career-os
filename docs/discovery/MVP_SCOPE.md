@@ -1,5 +1,5 @@
 # MVP scope
-Status: OPEN — session 08 started 2026-12-28 after explicit Q-158. First-round scope directions Q-159–Q-163 accepted; final package and priority mapping pending. Earlier explicit exclusions remain binding.
+Status: OPEN — session 08 started 2026-12-28 after explicit Q-158. Scope directions Q-159–Q-168 accepted; final package and priority mapping pending. Earlier explicit exclusions remain binding.
 Candidate release strategy: prioritize a complete high-value workflow rather than delivering every candidate module partially. Validate against PO problems, feasibility, privacy constraints and measurable success criteria.
 Prioritization method proposed: MoSCoW plus explicit rationale, dependencies, risk and expected user value.
 Deferred from current phase: implementation, final stack, database design, automation configuration and personal data imports.
@@ -45,7 +45,7 @@ First-round answers subsequently accepted below; examples and remaining recommen
 - Q-162/R-154: tailored CV, application form answers, optional on-demand cover letters and replies to recruitment emails. Distinguish replies from deferred proactive follow-up; no send/submission without separate explicit authorization. For unsupported ATS, prepare materials and copyable answers, redirect and user confirms actual send.
 - Q-163/R-155: integrated dashboard, contextual AI chat, AI Task Center, activity history and managed consent/authorizations. Scope depth includes previously approved queue/status/progress/dependencies and pause/cancel/resume controls; no final screen or agent architecture selected. Cost, privacy, action safety, provider outage and task transparency remain requirements.
 
-## Round 2 — Q-164–Q-168 (OPEN; recommendations only)
+## Round 2 — initial proposals (historical; see accepted answers below)
 | ID | Area | Proposed recommendation | Trade-off |
 |---|---|---|---|
 | Q-164 | Job Radar and Career Mission depth | Retain configs and one active mission; standard/custom criteria; scheduled/on-demand retrieval, verification/dedup/fit, inbox, daily digest and optional high-fit alerts. | Defer digest/alerts if needed; core automatic coverage gate remains. |
@@ -55,3 +55,21 @@ First-round answers subsequently accepted below; examples and remaining recommen
 | Q-168 | Career Analytics | Basic funnel, response rate/time, source/document effectiveness and time/cost summaries from available evidence. | Counts and cost only simpler; advanced analytics/AI recommendations imply more data and assumptions. |
 
 Final priority mapping, conditional integration inclusion, exclusions, remaining scope questions and PO sign-off pending. No implementation or tests.
+
+## Round 2 accepted scope — 2026-12-28
+- Q-164/R-156: Full Job Radar: one active Career Mission, retained configurations, standard/custom criteria, scheduled/on-demand discovery, availability verification, deduplication and fit, source trail, central inbox, daily digest and optional high-fit alerts. Automated relevant market coverage remains mandatory; no source access/AI extraction violations.
+- Q-165/R-157: detailed Application Manager statuses/timeline, deadlines/reminders, immutable actually submitted CV, manual status updates and proposed updates from permitted validated integrations. Dedicated recruitment-task materials and functional Interview Coach remain excluded; status can represent interview/task without dedicated capability.
+- Q-166/R-158: optional validated dedicated recruitment mailbox read, suggested status updates, draft on-demand replies and send after explicit separate approval. No real-data access, automatic forwarding, unattended send, or user connection mandated. Manual tracking/draft copy independent.
+- Q-167/R-159: internal calendar and reminders in MVP; optional independently validated external event synchronization/write integration under explicit authorization. No automatic invitations; internal workflow independent.
+- Q-168/R-160: Career Analytics basic funnel, response rates/times, source/document effectiveness and cost metrics, report unavailable metrics and sample limitations. Advanced predictive analytics, causal attribution or AI-generated strategy not implied.
+
+## Round 3 — Q-169–Q-173 (OPEN; recommendations only)
+| ID | Area | Proposed recommendation | Trade-off |
+|---|---|---|---|
+| Q-169 | Document editing/output | Editable content, configurable templates, preview, PDF/DOCX output; master CV separated and submitted immutable snapshot; manual/AI edits. | Full visual editor significant design/rendering scope; fixed template reduces flexibility. Import/exchange and rendering validation remain required. |
+| Q-170 | AI routes | Both sanctioned SIWC and API if independently validated; test independent alternative and optionally expose if adequate/feasible. | Requiring third production route may increase effort; alternative benchmark does not guarantee inclusion; paid approval and cap remain. |
+| Q-171 | Agent settings | Task-specific model/automation/budget settings and editable agent instructions with history, safe trial and rollback, higher-level safety rules immutable. | Simpler settings could defer advanced configuration; custom agents/marketplace broader scope. |
+| Q-172 | Notification channels | In-app notifications, optional validated external channels for owner after consent; digest/reminders and security/cost alerts retained. | In-app only lower complexity; multi-channel delivery requires privacy/permission checks. |
+| Q-173 | Additional explicit non-goals | Multi-user/public commercial onboarding/billing, native mobile apps, full offline cloud sync, proactive ongoing monitoring, unsupported auto-submission, agent marketplace; preserve previous express exclusions and permanent safety rules. | Can revisit later; no unauthorized access/submission permitted even in future. |
+
+No final prioritization/matrix accepted yet. After answers, propose MoSCoW mapping across all requirements and explicit conditional gates, dependencies and non-goals for PO sign-off. No implementation or tests.

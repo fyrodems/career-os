@@ -199,3 +199,9 @@
 | D-170 | 2026-12-28 | ACCEPTED | Structured career facts, evidence, document imports, manual editing and AI-assisted knowledge acquisition included in MVP, contingent on validated permitted processing. | PO Q-161; facts approved before use; independent master CV and portability. |
 | D-171 | 2026-12-28 | ACCEPTED | Tailored CV, copyable application form answers, optional on-demand cover letters/recruiter replies within MVP. | PO Q-162; truthful evidence and separate send authorization, no proactive automated follow-ups. |
 | D-172 | 2026-12-28 | ACCEPTED | MVP Orchestrator includes dashboard, contextual chat, AI Task Center, history and consent management. | PO Q-163; cost, security and task control requirements unchanged. |
+
+| D-173 | 2026-12-28 | ACCEPTED | Full Job Radar/Career Mission scope including configured scheduled and on-demand discovery, availability/fit/inbox, daily digest and optional high-fit alerts. | PO Q-164; permitted automated coverage gate. |
+| D-174 | 2026-12-28 | ACCEPTED | Detailed Application Manager status history, deadlines/reminders, immutable submitted CV and proposed updates from validated integrations. | PO Q-165; manual fallback, no deferred dedicated recruitment task/interview features. |
+| D-175 | 2026-12-28 | ACCEPTED | Include optional validated recruitment mailbox read, proposed updates, reply preparation and separately authorized send. | PO Q-166; conditional, no real access or send permission. |
+| D-176 | 2026-12-28 | ACCEPTED | Internal calendar/reminders and optional independently validated external integration with explicit event-write approval. | PO Q-167; connection optional. |
+| D-177 | 2026-12-28 | ACCEPTED | Basic Career Analytics: funnel, response rate/time, source and document effectiveness and costs. | PO Q-168; actual evidence and uncertainty, no causal claim or advanced AI recommendations implied. |
