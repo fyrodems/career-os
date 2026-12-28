@@ -21,9 +21,9 @@ G-005 (ACCEPTED): Target successful employment within less than six months; not 
 ## Candidate success metrics
 SM-001: Signed employment agreement less than six months after active search starts (accepted target). Job quality must also be assessed; thresholds TBD.
 SM-002: Reduced manual job-board browsing (accepted direction; target: no manual job-board browsing in the desired end state; 5–10 minutes/day reviewing recommendations and at most 30 minutes/week managing recruitment processes. Interviews and recruitment tasks measured separately. Browsing-only historical baseline unavailable; no percentage reduction inferred).
-SM-003: Application preparation time reduction of 70% (PROPOSED).
-SM-004: At least 80% relevant recommendations (PROPOSED).
-SM-005: Availability verification attempted for all recommended listings (PROPOSED; rules for unverifiable listings open).
+SM-003: Application preparation time reduction of 70% (historical PROPOSAL, superseded by Q-177/D-187). Not a product KPI or release metric; no obligatory baseline or percentage target. Reducing repeated manual work is qualitative value.
+SM-004 (ACCEPTED, Q-176): At least 80% of assessed unique confirmed recommendations relevant to the active mission. Unassessed items not assumed irrelevant; record denominators, limits and missed relevant listings.
+SM-005 (ACCEPTED direction, Q-178): confirmed recommendations verified active; unverified availability shown in distinct labeled digest section, never counted as verified; expired history retained. Freshness and exact acceptance protocol pending.
 SM-006: Zero fabricated experience or skills (existing accepted rule R-004).
 External hiring decisions are outside product control. Metrics need baselines, definitions and evidence collection.
 ## Candidate capabilities
@@ -37,5 +37,5 @@ Single-user MVP; future commercial product. Proposed principle: single-user, not
 - JTBD-003: When evaluating opportunities or offers, help me balance time to employment with job quality.
 - JTBD-004: When a search ends or resumes, retain reusable career knowledge so I do not start from scratch.
 ## Measurement design (PROPOSED)
-Track time separately for opportunity discovery, application preparation, interview/task preparation, and participation in interviews/tasks. Measure browsing reduction against a comparable browsing-only baseline; do not equate total recruitment effort with browsing effort. The accepted targets are stated above. Historical total effort is not a valid browsing-only baseline; detailed measurement protocol remains for session 09. Do not store personal search history in the public repository.
+Retain already accepted review/management time goals, separate interviews/tasks from management effort, and technical execution duration/latency for operations and economics. Do not require a time study or quantitative application preparation-time reduction KPI (Q-177). Historical total effort is not a valid browsing-only baseline; no fabricated percentage reduction. Benchmark AI models for qualitative task suitability and continuous improvement, not a global AI quality KPI (Q-179). Coverage reference sample measured first; decide threshold on evidence (Q-175). Do not store personal search history in the public repository.
 JTBD approved; journeys remain to be validated.

@@ -4,7 +4,7 @@
 
 - Requirement source: [REQUIREMENTS_HISTORY.md](REQUIREMENTS_HISTORY.md) — exact original register with original requirement, rationale and acceptance criteria.
 - Approved Q-174 priority baseline (historical snapshot of proposal): [MVP_PRIORITY_MATRIX_HISTORY.md](MVP_PRIORITY_MATRIX_HISTORY.md) — exact original 165-row proposed matrix and component notes.
-- Decision source: [DECISION_LOG.md](DECISION_LOG.md) — previous rows unchanged; appended D-184 and D-185.
+- Decision source: [DECISION_LOG.md](DECISION_LOG.md) — previous rows unchanged; appended D-184–D-188.
 - Original snapshot: [commit d76f02e](https://github.com/fyrodems/career-os/tree/d76f02e07dc1166756da11e0016c77ac109614f8).
 
 ## Requirements
@@ -366,10 +366,14 @@
 | D-183 | CD-01 | PROPOSED |
 | D-184 | CD-01 | ACCEPTED |
 | D-185 | CD-01 | ACCEPTED |
+| D-186 | CD-05 | ACCEPTED |
+| D-187 | CD-03 | ACCEPTED |
+| D-188 | CD-12 | ACCEPTED |
 
 ## Coverage control
 
 - Requirements: 165/165 mapped, 34 nonempty groups, no duplicate primary assignment or missing ID.
-- Decisions: 185/185 mapped, 18 nonempty cards, no duplicate primary assignment or missing ID; includes 183 prior records plus D-184/D-185.
+- Decisions: 188/188 mapped, 18 nonempty cards, no duplicate primary assignment or missing ID; includes 183 prior records plus D-184–D-188.
 - The historic requirement and priority matrices are preserved byte-for-byte; historical decision rows unchanged. 
 - Q-174 ACCEPTED; scope and priorities approved, session 09 metrics pending. Detailed source rules, acceptance criteria, history and mixed priority caveats are not eliminated by classification. Future issues must cite relevant CR and applicable R details.
+- Later accepted session 09 refinements (no new CR groups or priority changes): D-186 -> CR-06/08/09/10/16/25, D-187 -> CR-01/11/16/31, D-188 -> CR-02/09/11/19/21/22/23/25. See current requirements and [quality, metrics, acceptance & risks](QUALITY_ACCEPTANCE_RISKS.md); history remains exact.

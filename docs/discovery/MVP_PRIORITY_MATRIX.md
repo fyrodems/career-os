@@ -71,3 +71,5 @@ Counts are source records, not separate features or work estimates. 34 groups: 2
 6. **Operational evaluation:** CR-23, CR-16, CR-31: 30 active usage days and weekly costs, deliberate API cash-cost measurement with permission, distinguish subscription and full TCO, actual workflow outcomes. Post-release evaluation, not pre-release 30-day usage requirement.
 
 Q-174 ACCEPTED. Priorities approved; precise quality metrics, thresholds, validation and release acceptance remain open in session 09. The historical matrix is the exact approved priority baseline as proposed at the time, not evidence that any gate has passed.
+
+Session 09 refinements (D-186–D-188): 80% relevant assessed confirmed recommendations; measure permitted coverage before setting the threshold and decide applicability before dependent implementation; unverified availability separate labeled digest section. No product KPI for preparation-time reduction nor a global numerical AI quality threshold. Preserve task suitability benchmarks, mandatory safety/evidence/usability gates and full economics diagnostics. No priority/feature reduction.
