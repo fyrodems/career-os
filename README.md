@@ -43,4 +43,6 @@ Documentation only; no integrations validated or enabled. Refer to STATE.md for 
 - [Risk Register](docs/discovery/RISK_REGISTER.md) — approved planning register of 18 risks with mitigation and decision triggers; all risks open/unmeasured.
 
 ## Discovery session 10
-- [Roadmap & Architecture Handoff](docs/discovery/ROADMAP_ARCHITECTURE_HANDOFF.md) — in progress. Q-185–Q-189 pending; architecture selection follows Technical Validation evidence, not Discovery alone.
+- [Roadmap & Architecture Handoff](docs/discovery/ROADMAP_ARCHITECTURE_HANDOFF.md) — Q-185–Q-189 accepted; Q-190 final Discovery approval pending. Architecture selection follows Technical Validation evidence, not Discovery alone.
+- [Technical Validation Handoff](docs/discovery/TECHNICAL_VALIDATION_HANDOFF.md) — proposed execution batches, evidence and explicit authorization gates.
+- [Discovery Exit Report](docs/discovery/DISCOVERY_EXIT_REPORT.md) — readiness checklist, accepted constraints and assigned unresolved evidence gates, pending explicit Q-190 approval.
