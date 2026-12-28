@@ -38,4 +38,6 @@ Documentation only; no integrations validated or enabled. Refer to STATE.md for 
 - [Traceability Matrix](docs/discovery/TRACEABILITY_MATRIX.md) — all original IDs and statuses; [historical requirements](docs/discovery/REQUIREMENTS_HISTORY.md) and [historical priority proposal](docs/discovery/MVP_PRIORITY_MATRIX_HISTORY.md) preserved.
 
 ## Discovery session 09
-- [Quality, Metrics, Acceptance & Risks](docs/discovery/QUALITY_ACCEPTANCE_RISKS.md) — in progress; Q-175–Q-179 accepted; round 2 Q-180–Q-183 pending.
+- [Quality, Metrics, Acceptance & Risks](docs/discovery/QUALITY_ACCEPTANCE_RISKS.md) — in progress; Q-175–Q-183 accepted; Q-184 final session approval pending.
+- [MVP Acceptance Plan](docs/discovery/MVP_ACCEPTANCE_PLAN.md) — proposed 34-group acceptance evidence plan and phase gates.
+- [Risk Register](docs/discovery/RISK_REGISTER.md) — proposed 18 risks with mitigation and decision triggers.
