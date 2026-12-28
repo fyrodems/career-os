@@ -249,3 +249,14 @@ Q-136 clarified and approved; provisional local-only option superseded.
 | R-143 | Reliability | Support basic locally available manual/core functionality with unavailable internet or external services; no mandatory full offline cloud synchronization. | TBD | ACCEPTED | PO Q-150/R-100 | Local synthetic offline test retains permitted read/edit/manual use; unavailable actions disabled/deferred; no false external success. |
 | R-144 | Accessibility | Target WCAG 2.2 AA for all scoped MVP UI. | TBD | ACCEPTED | PO Q-151 | Automated and manual accessibility checks of scoped flows and documented issues; no conformance claim until demonstrated. |
 | R-145 | Quality | Gate releases on automated core workflow, security and data-integrity tests and a backup/rollback plan for risky migrations. | TBD | ACCEPTED | PO Q-152/R-136 | Required checks pass, migration backup and rollback/recovery evidence recorded; no deployment policy or automation configuration selected. |
+
+## Round 5 accepted operational security and maintainability directions
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-146 | Security | Default interactive session inactivity lock after 30 minutes, authenticated unlock and mandatory 2FA policy; no implicit grant extension. | TBD | ACCEPTED | PO Q-153/R-131 | Synthetic inactivity boundary, unauthorized unlock and session/task authorization separation tests; implementation TBD. |
+| R-147 | Security | Stop affected functions/integrations and alert owner during suspected security incident; suspend all external and AI operations for serious/systemic or uncertain-scope threats until reviewed recovery. | TBD | ACCEPTED | PO Q-154/R-135 | Simulated local vs systemic threats, global AI/external action block, safe local access where feasible, explicit review and recovery evidence. |
+| R-148 | Operability | Private status dashboard and notifications for faults, security, backup and cost events, retaining privacy and redaction. | TBD | ACCEPTED | PO Q-155/R-071/R-092/R-104/R-129 | Simulated incidents visible in status and alerts; no unapproved telemetry or private content leak; delivery/severity details TBD. |
+| R-149 | UX | Responsive desktop/mobile UI for scoped core workflows including review and approval. | TBD | ACCEPTED | PO Q-156/R-144 | Agreed desktop/mobile viewport and interaction tests for scoped flows; browser/device matrix TBD. |
+| R-150 | Security | Automated dependency/vulnerability checks before deployment and weekly security review; unresolved critical security findings block release. | TBD | ACCEPTED | PO Q-157/R-145 | Review/check evidence, critical finding simulated release block; remediation targets and tools TBD. |
+
+Q-133–Q-157 directions accepted; session-level approval Q-158 pending. Detailed prioritization and quality thresholds remain in sessions 08/09. No final MVP scope or architecture implied by accepted directions.

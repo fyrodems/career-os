@@ -180,8 +180,10 @@ Future questions: private operational data boundary, meaning of single source of
 ## Session 07 — round 5 operational security and maintainability
 | ID | Status | Question / resolution | Blocking |
 |---|---|---|---|
-| Q-153 | OPEN | Default interactive session inactivity lock: 30 minutes, 1 hour, or 8 hours, with authenticated unlock and configurable duration subject to security review? Background work only within separately authorized scope; lock never extends authorization or bypasses 2FA. | Authentication lifecycle |
-| Q-154 | OPEN | Suspected security incident: stop affected operation/integration and contain, alert owner, suspend all external/AI actions if systemic/uncertain, require owner-reviewed recovery; or immediately suspend all external/AI actions for any suspected incident until owner review? Preserve safe local access where possible. | Incident response |
-| Q-155 | OPEN | Health and cost monitoring: private dashboard/status and alerts for critical failures, security events, backup/restore errors and budget warnings; or dashboard and only critical security/cost alerts? Redacted logs and no unapproved external telemetry; detailed delivery channel TBD. | Operability |
-| Q-156 | OPEN | Device support: responsive desktop and mobile UI for scoped core workflows, desktop-first with basic mobile review/approval, or desktop-only in MVP? No client framework/native app requirement chosen. | UX/quality scope |
-| Q-157 | OPEN | Dependency/security maintenance: automated dependency/vulnerability checks before releases and regular weekly review, or automated release checks and monthly review, or alternative cadence? Block release on unresolved critical security findings; incidents handled separately. | Maintenance/release safety |
+| Q-153 | ACCEPTED | Default interactive session inactivity lock after 30 minutes with authenticated unlock; existing mandatory 2FA and separate task authorization rules remain. | Resolved direction |
+| Q-154 | ACCEPTED | Contain incidents by stopping affected functions and notifying owner; for serious/systemic or uncertain-scope threats suspend all external and AI operations until owner-reviewed recovery. | Resolved direction |
+| Q-155 | ACCEPTED | Private status dashboard and notifications for failures, security, backups and costs; redacted evidence and no unapproved external telemetry. | Resolved direction |
+| Q-156 | ACCEPTED | Responsive desktop and mobile UI supporting scoped core workflows; no native app or framework requirement selected. | Resolved direction |
+| Q-157 | ACCEPTED | Automated dependency/vulnerability checks before deployment and weekly security review; unresolved critical security findings block release, incident handling separately. | Resolved direction |
+
+| Q-158 | OPEN | Approve consolidated Session 07 Security, Reliability & Non-functional Requirements (Q-133–Q-157; R-126–R-150), technical validation obligations and explicitly deferred implementation/measurement details; close session 07 and begin session 08, or request changes. No tests, spending, architecture, final MVP scope or implementation authorized. | Blocks session 07 closure |

@@ -1,5 +1,5 @@
 # Security, Reliability & Non-functional Requirements — Session 07
-Status: OPEN — Discovery. Started 2026-12-27 after explicit Q-132 approval of session 06. First-round Q-133–Q-137 directions accepted. Q-136 clarified and approved (hybrid AI transfer). No implementation, chosen architecture, database design, host configuration, real account access or personal data.
+Status: ELICITATION COMPLETE — Q-133–Q-157 accepted; session-level Q-158 approval pending. Started 2026-12-27 after explicit Q-132 approval of session 06; checkpoint 2026-12-28. No implementation, architecture, host configuration, real account access or personal data.
 
 ## Accepted constraints carried forward
 - Single-user MVP; future commercialization is deferred. Public GitHub repository contains only project documentation/synthetic examples (R-002). Local/private-cloud portability allowed; actual architecture TBD (R-063).
@@ -87,7 +87,7 @@ Round 3 targets subsequently accepted; runtime validation remains pending. No ar
 - Q-151/R-144: WCAG 2.2 AA target for the entire scoped MVP UI; verify via automated and manual accessibility tests before claiming conformance.
 - Q-152/R-145: automated core workflow/security/data integrity checks and rollback plan before release; risky migrations require backups. Test design, release process and implementation selected later.
 
-## Final elicitation round — Q-153–Q-157 (OPEN; recommendations only)
+## Final elicitation round — initial proposals (historical; see accepted answers below)
 | ID | Topic | Proposed default | Trade-off |
 |---|---|---|---|
 | Q-153 | Interactive session security | Lock after 30 minutes inactivity, authenticated unlock, configurable later; 2FA requirement remains. | Longer timeout reduces friction but increases unattended session exposure. Lock does not implicitly cancel independent approved tasks or extend grants. |
@@ -96,4 +96,37 @@ Round 3 targets subsequently accepted; runtime validation remains pending. No ar
 | Q-156 | Device support | Responsive desktop/mobile interface for core scoped workflows (including review/approval); no native app requirement. | Desktop-first can reduce MVP design/test work but makes mobile use less convenient. Exact support matrix TBD. |
 | Q-157 | Dependency/security maintenance | Automated release checks and weekly vulnerability review; critical unresolved security findings block release, incidents handled separately. | Monthly review lowers overhead; important provider/dependency changes still require revalidation. |
 
-No new final-round answer inferred. Consolidate and request explicit session 07 sign-off after answers; retained technical validation and economic gates remain.
+Final-round answers subsequently accepted; retained technical validation and economic gates remain.
+
+## Round 5 accepted answers — 2026-12-28
+- Q-153/R-146: default lock after 30 minutes of inactivity with authenticated unlock; no relaxation of mandatory 2FA. Existing separately authorized background work does not gain duration or authority from interactive session status. Exact session and recovery policy TBD.
+- Q-154/R-147: stop affected functions/integrations and notify owner; suspend all external and AI operations for serious/systemic or uncertain-scope threats until reviewed recovery. Where feasible, allow independently safe local access without bypassing protection.
+- Q-155/R-148: private health/status panel and alerts for faults, security, backup and costs; redacted metadata, no unapproved external monitoring ingress or data transfer; severity and notification channels TBD.
+- Q-156/R-149: responsive desktop/mobile UI for core workflows, including review and approval; no selected web/native technology, exact supported device/browser matrix TBD.
+- Q-157/R-150: automated dependency/vulnerability checks before deployment and weekly security review; unresolved critical findings block release; incident recovery policy independent. No scheduled action or CI configured.
+
+## Consolidated session 07 sign-off summary
+
+All 25 elicitation questions Q-133–Q-157 are accepted, with corresponding requirements R-126–R-150. Approval of this session confirms the design direction/targets and not actual compliance or rollout.
+
+| Area | Binding accepted direction / objective | Evidence required |
+|---|---|---|
+| Identity and session | Single owner, no public registration, mandatory app sign-in and 2FA everywhere; 30-minute inactivity lock; protected persisted credentials, disconnection and revocation | Synthetic local/remote authentication and lock/recovery/credential/revocation tests; key/factor recovery design |
+| Privacy and encryption | Encryption at rest and in transit; hybrid minimized AI context; necessary name/surname/phone/email permitted only for approved provider/purpose, restricted sensitive content local/manual, no credentials in prompts; minimal recruitment metadata/excerpts/links; explicit retain/delete on disconnect | Synthetic payload/scope/category checks, applicable provider policy and consent, encrypted backups/restore, revocation/deletion, no private public content |
+| Agent/action safety | 24-hour default one-time high-risk grant; material changes/expiry/revoke/use invalidate. Flag malicious external instructions and block affected action for review; incident containment, critical or uncertain systemic threat pauses all external/AI operations | Permission and adverse input/action tests, uncertain side-effect reconciliation, owner-reviewed safe recovery |
+| Durability | Encrypted daily/on-demand/pre-migration backups; 30-day retention; RPO <= 5 min, core RTO <= 1 h; no deleted-data resurrection | Synthetic destructive restore with verified timestamps and data integrity; extra recovery mechanism beyond daily backup, total cost and feasibility; provider outage separate |
+| Reliability and economics | At most two additional safe transient retries, no blind/unauthorized side-effect retry, budget/approval respected; basic local offline/manual workflow; no fixed MVP uptime percentage | Failure/outage/429 simulations, recovery, cost ledger and no retry on invalid grant; observe uptime separately |
+| Performance and access | p95 <= 1 s ordinary core operations; differentiated asynchronous task measurements; WCAG 2.2 AA objective across scoped MVP; responsive desktop/mobile core flows | Representative environment/data/workload benchmark, manual/automated accessibility and viewport tests; no conformance or performance claim until measured |
+| Operability and release | Private dashboard/alerts for errors/security/backups/cost; technical diagnostics <= 1 year separated from business/approval history; automated core/security/integrity and dependency/vulnerability checks before deployment; risky migration backup/rollback; weekly review; block critical findings | Redaction/notification trials, retention, simulated critical release failure and rollback, review evidence |
+
+### Principal risks and deferred decisions
+- RPO 5 minutes and RTO 1 hour are strict compared with daily backup and single-user cost goals. Test additional recovery options, cost, recovery scope and provider-independent gaps; do not lower targets without PO decision.
+- Mandatory 2FA everywhere requires secure account recovery/lockout handling and authentication flow. Final factor, unlock, session validity, key management and recovery mechanism depend on architecture; no bypass permitted.
+- Hybrid contact-data handling, mailbox and other provider permissions need provider policy/security assessment and minimal data transfer. Define restricted categories, retention/deletion propagation and credential rotation in implementation design and test before live data.
+- Whole MVP WCAG AA, p95 <= 1 second, responsive core workflows and release checks may add effort. Session 08 prioritizes features; session 09 fixes measurement definitions, supported environment, representative fixtures, severity/quality thresholds and acceptance evidence. Accepted targets must not be silently reduced.
+- Incident severity/recovery thresholds, notification channels, diagnostic cleanup details and weekly-review implementation remain to be designed. Existing mandatory privacy/authorization/cost gates persist.
+- “No fixed uptime percentage” does not remove recovery objectives, interruption visibility, backup checks or security gates.
+- Full offline cloud sync, public registration/multi-user functionality and final architecture are not in approved scope by this session; scope to be confirmed in session 08. No technical/runtime tests performed, no provider or implementation selected.
+
+## Session exit
+Q-158 is OPEN for explicit PO approval of the consolidated session 07 conclusions and validation obligations. Do not mark the session closed until approved. Once approved, move to session 08 (MVP scope, priorities, non-goals).

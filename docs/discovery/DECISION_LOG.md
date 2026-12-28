@@ -184,3 +184,10 @@
 | D-158 | 2026-12-28 | ACCEPTED | Basic locally available functionality survives unavailable internet/external services; no full offline cloud edit/sync requirement. | PO Q-150/R-100. |
 | D-159 | 2026-12-28 | ACCEPTED | WCAG 2.2 AA as accessibility objective for all scoped MVP UI. | PO Q-151; no conformance claim until validated. |
 | D-160 | 2026-12-28 | ACCEPTED | Require automated core workflow/security/data-integrity checks and migration backup/rollback plan before release. | PO Q-152/R-136. |
+
+| D-161 | 2026-12-28 | ACCEPTED | Default interactive inactivity lock after 30 minutes with authenticated unlock; mandatory 2FA remains. | PO Q-153; exact auth/recovery/session details TBD. |
+| D-162 | 2026-12-28 | ACCEPTED | Contain security incidents, block affected functionality and alert owner; suspend all external and AI operations on serious/systemic or uncertain-scope threat until reviewed recovery. | PO Q-154; no global suspension solely for harmless handled input. |
+| D-163 | 2026-12-28 | ACCEPTED | Provide private status dashboard and notifications for failures, security, backup and cost events. | PO Q-155; delivery and severity thresholds TBD, redaction required. |
+| D-164 | 2026-12-28 | ACCEPTED | Responsive desktop/mobile core workflows in MVP. | PO Q-156; supported devices/browser matrix TBD, no native app/framework decision. |
+| D-165 | 2026-12-28 | ACCEPTED | Automated dependency/vulnerability checks prior to deployment plus weekly security review; unresolved critical security findings block release. | PO Q-157; no automation configured. |
+| D-166 | 2026-12-28 | PROPOSED | Submit consolidated session 07 conclusions for explicit approval; carry open evidence, architecture and test details to later gates. | Q-158 pending; no session closure inferred. |
