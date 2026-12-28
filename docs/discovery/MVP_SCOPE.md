@@ -1,5 +1,5 @@
 # MVP scope
-Status: OPEN — session 08 started 2026-12-28 after explicit Q-158. Scope directions Q-159–Q-168 accepted; final package and priority mapping pending. Earlier explicit exclusions remain binding.
+Status: ELICITATION COMPLETE — Q-159–Q-173 accepted; proposed MoSCoW matrix, dependencies and final session-level Q-174 approval pending. 2026-12-28. No architecture, implementation or technical validation approved.
 Candidate release strategy: prioritize a complete high-value workflow rather than delivering every candidate module partially. Validate against PO problems, feasibility, privacy constraints and measurable success criteria.
 Prioritization method proposed: MoSCoW plus explicit rationale, dependencies, risk and expected user value.
 Deferred from current phase: implementation, final stack, database design, automation configuration and personal data imports.
@@ -63,7 +63,7 @@ Final priority mapping, conditional integration inclusion, exclusions, remaining
 - Q-167/R-159: internal calendar and reminders in MVP; optional independently validated external event synchronization/write integration under explicit authorization. No automatic invitations; internal workflow independent.
 - Q-168/R-160: Career Analytics basic funnel, response rates/times, source/document effectiveness and cost metrics, report unavailable metrics and sample limitations. Advanced predictive analytics, causal attribution or AI-generated strategy not implied.
 
-## Round 3 — Q-169–Q-173 (OPEN; recommendations only)
+## Round 3 — initial proposals (historical; see accepted answers below)
 | ID | Area | Proposed recommendation | Trade-off |
 |---|---|---|---|
 | Q-169 | Document editing/output | Editable content, configurable templates, preview, PDF/DOCX output; master CV separated and submitted immutable snapshot; manual/AI edits. | Full visual editor significant design/rendering scope; fixed template reduces flexibility. Import/exchange and rendering validation remain required. |
@@ -72,4 +72,36 @@ Final priority mapping, conditional integration inclusion, exclusions, remaining
 | Q-172 | Notification channels | In-app notifications, optional validated external channels for owner after consent; digest/reminders and security/cost alerts retained. | In-app only lower complexity; multi-channel delivery requires privacy/permission checks. |
 | Q-173 | Additional explicit non-goals | Multi-user/public commercial onboarding/billing, native mobile apps, full offline cloud sync, proactive ongoing monitoring, unsupported auto-submission, agent marketplace; preserve previous express exclusions and permanent safety rules. | Can revisit later; no unauthorized access/submission permitted even in future. |
 
-No final prioritization/matrix accepted yet. After answers, propose MoSCoW mapping across all requirements and explicit conditional gates, dependencies and non-goals for PO sign-off. No implementation or tests.
+Round 3 subsequently accepted. Proposed matrix below; no implementation or tests.
+
+## Round 3 accepted scope — 2026-12-28
+- Q-169/R-161: content editing, configurable templates, preview and PDF/DOCX output; independent master, one current tailored working CV per opportunity, immutable sent snapshot, manual/AI-directed editing. Full drag-and-drop layout editor not scoped. Existing import/exchange support retained; exact render compatibility/quality to validate.
+- Q-170/R-162: both sanctioned SIWC and OpenAI API if independently validated; test one independent alternative, optionally expose if feasible and adequate quality. No automatic paid switch, actual account entitlement, access or cost assumed. Existing PLN 50 cap, PLN 40 warning, approval and deliberate API cost experiment remain.
+- Q-171/R-163: agent instructions/models/automation/budget configuration, version history, side-effect-free test and compare, restore earlier settings; highest-level safety/authorization constraints immutable; no custom agent marketplace.
+- Q-172/R-164: in-app notifications/digest/reminders and optional independently validated external owner channels; no blanket external send permission, apply minimization/consent/security. 
+- Q-173/R-165: additional first-MVP non-goals approved — multi-user/public commercial onboarding/billing, native mobile apps, full disconnected cloud synchronization, proactive ongoing career monitoring, unsupported auto-submission, agent marketplace; prior explicit exclusions unchanged. Unauthorized application/contact, data publication, fabricated claims, forbidden access and secret disclosure remain prohibited permanently, not merely deferred.
+
+## Consolidated first-MVP scope (explicit directions accepted; proposed priority package pending Q-174)
+| Capability area | Core scope | Conditional / deferred boundary |
+|---|---|---|
+| Career Memory | Structured editable confirmed knowledge, source evidence/provenance/conflict resolution, import, AI acquisition, knowledge inbox, complete portable knowledge/document/history export/import; independent master CV. | Authorized external model only for permitted minimized context; direct external profile integrations not mandatory. |
+| Career Mission & Job Radar | One active mission, retained configs, hard/soft/flexible criteria, permitted automatic scheduled/on-demand discovery and manual import, dedup/availability/fit rationale, central inbox/saved/rejected, digest, reminders and high-fit alerts. | Combined meaningful authorized automated coverage is **mandatory gate**. Individual boards/aggregators conditional; no job-source AI extraction. Recurrence interval behavior priority Should proposed; material changes Must. |
+| CV Lab | One current evidence-based tailored CV per opportunity, separate master, document editor/templates/preview PDF/DOCX, copyable form answers, on-demand letters/replies, user review and manual form handoff. | Letter/reply capability proposed Should; external submission only if independently authorized and explicitly approved; unsupported forms user sends and confirms. |
+| Application Manager | Detailed recruitment stages/timeline, immutable sent CV, deadlines/reminders/internal calendar, manual updates. | Validated optional mailbox read/proposed status/reply/approved send and external calendar (Should-C); no dedicated recruitment task content or functional interview coach. |
+| Orchestrator & AI Task Center | Dashboard, state-aware chat, specialized task delegation concept, task list/status/dependency/priority/controls, consent management, activity and cost history, agent/model/automation/budget settings and test/rollback. | Both authorized SIWC/API if feasible; independent alternative benchmark required, production exposure Could. Feedback-to-persistent-rule suggestions Could proposed; no agent marketplace. |
+| Career Analytics | Recruitment funnel, response rate/time, source/document effectiveness, cost evidence; unknown/limited samples explicit. | Advanced predictive/strategy recommendations not scoped. No causal inference without evidence. |
+| Cross-cutting | Owner authentication and 2FA, encryption, consent/privacy, private data/portability/recovery, safe retries/incident containment, RPO 5 minutes, core RTO 1 hour, p95 <= 1 second, WCAG 2.2 AA, responsive, private monitoring/release gates. | No fixed uptime percentage for MVP; quantified targets are accepted, not verified claims; security/budget gates mandatory. |
+
+### Explicit non-goals
+- Functional Interview Coach (placeholder included), dedicated Recruitment Tasks materials, standalone Company Intelligence, Career Strategy, Salary Research, Negotiation Coach, standalone Skill Gap Analysis, Portfolio Management.
+- Multi-user accounts/public registration/commercial onboarding/customer billing, native apps, full offline cloud sync, proactive monitoring between searches, agent marketplace, full visual drag-and-drop document editor not selected.
+- Automated proactive recruiter follow-up drafting not selected (incoming reply drafts permitted). Unsupported automated form submission excluded; unauthorized submissions, recruiter contact, data publication, fabricated claims, credential leakage or prohibited source access always disallowed.
+
+### Requirement priorities and release conditions (PROPOSED)
+See [MVP Priority Matrix](MVP_PRIORITY_MATRIX.md) for all 165 IDs and dependency packages. Primary classifications: 147 Must, 3 Must-C, 3 Should, 4 Should-C, 1 Could, 7 Won't. Counts include refinements/duplicate concerns across sessions, not 165 implementation features. Must-C is mandatory when independently proven/eligible; Should-C is desirable optional validated connector. Mixed requirements list component-level priority; alternative model exposure and optional channels are not automatically blocking. Priorities only become final after Q-174; historical requirement statuses preserved.
+- Essential gates: approved Discovery, lawful meaningful automated market coverage via any validated permitted sources, viable authorized AI route for core AI-assisted workflow, portably verified career knowledge and end-to-end truthful/approved workflow, privacy/cost/security, specified recoverability, accessibility/performance/release checks. If essential feasibility fails or costs are disproportionate, ask PO to substitute, reduce scope or block; do not lower requirements by silence.
+- Conditional desired integrations: SIWC and API individually, mailbox, external calendar/owner notifications, eligible independent model. Manual workflow remains available and connection is optional; no specific job portal required. Coverage class is mandatory notwithstanding optional individual connectors.
+- Sequence: validate rights/coverage/AI and recovery/cost first; foundational private identity/data/consent; synthetic manual pilot (not completed MVP); integrated Job Radar/CV/handoff/tracking; depth/conditional integrations and analytics; release/acceptance; 30-active-day MVP economic evaluation with weekly cost reviews. Detailed roadmap in session 10.
+- Session 09 will establish market reference/target, matching and availability measures, timing/sample/quality targets and acceptance definitions; session 10 architecture handoff. No new test, spend, credential, service or implementation activated. No final stack or timeline.
+
+Q-174 OPEN: approve consolidated scope, priority assignments and unresolved feasibility/measurement gates, or request changes. No session closure inferred.

@@ -205,3 +205,10 @@
 | D-175 | 2026-12-28 | ACCEPTED | Include optional validated recruitment mailbox read, proposed updates, reply preparation and separately authorized send. | PO Q-166; conditional, no real access or send permission. |
 | D-176 | 2026-12-28 | ACCEPTED | Internal calendar/reminders and optional independently validated external integration with explicit event-write approval. | PO Q-167; connection optional. |
 | D-177 | 2026-12-28 | ACCEPTED | Basic Career Analytics: funnel, response rate/time, source and document effectiveness and costs. | PO Q-168; actual evidence and uncertainty, no causal claim or advanced AI recommendations implied. |
+
+| D-178 | 2026-12-28 | ACCEPTED | CV/document sectioned content editor, configurable templates, preview and PDF/DOCX export. | PO Q-169; preserve master and submitted snapshot; full visual layout editor not scoped. |
+| D-179 | 2026-12-28 | ACCEPTED | Include SIWC and standard API if independently validated, test independent alternative and optionally expose if feasible/adequate. | PO Q-170; budget, paid consent and evaluation remain. |
+| D-180 | 2026-12-28 | ACCEPTED | Include agent instructions, task/model/automation/budget configuration, history, safe testing and rollback with immutable safety boundaries. | PO Q-171. |
+| D-181 | 2026-12-28 | ACCEPTED | In-app notifications plus optional validated external owner-notification channels. | PO Q-172; privacy/consent. |
+| D-182 | 2026-12-28 | ACCEPTED | Confirm additional first-MVP non-goals (multi-user/public commercial onboarding/billing, native apps, full offline cloud sync, proactive ongoing career monitoring, unsupported auto-submission, agent marketplace) and prior explicit exclusions. | PO Q-173; permanent unauthorized-action prohibition unchanged. |
+| D-183 | 2026-12-28 | PROPOSED | Submit consolidated session 08 MVP scope and requirement-level MoSCoW matrix, conditional gates, non-goals and dependency sequencing for PO approval. | Q-174 pending. Priorities not finalized; no implementation/architecture authorization. |

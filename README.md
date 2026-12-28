@@ -31,3 +31,5 @@ Documentation only; no integrations validated or enabled. Refer to STATE.md for 
 
 ## Discovery session 08
 - [MVP Scope](docs/discovery/MVP_SCOPE.md) (open; session 07 approved).
+
+- [MVP Priority Matrix](docs/discovery/MVP_PRIORITY_MATRIX.md) — proposed full 165-requirement mapping and conditional gates; Q-174 approval pending.
