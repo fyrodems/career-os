@@ -71,7 +71,7 @@ Round 3 targets subsequently accepted; runtime validation remains pending. No ar
 - Q-147/R-140: at most two additional retries (three total attempts) for safe, permitted transient read/compute tasks; respect backoff, authorization, budget, cancellation and provider constraints. Ambiguous side effects require verification; stop if uncertain. No retries to bypass rate/permission/allowance restrictions.
 - RPO and RTO are accepted product targets, not verified guarantees; if validation indicates infeasible or disproportionate cost, report measurable gaps/alternatives and obtain PO decision before reducing target.
 
-## Round 4 — Q-148–Q-152 (OPEN; recommendations only)
+## Round 4 — initial proposals (historical; see accepted answers below)
 | ID | Topic | Proposed default | Trade-off |
 |---|---|---|---|
 | Q-148 | Availability | 99.5% core availability during defined intended operation; measure core separately from external integration and powered-off local-device periods. | 99.9% may require costly redundancy; best effort simpler but not measurable. Observation window/maintenance treatment to be agreed in session 09. |
@@ -79,3 +79,21 @@ Round 3 targets subsequently accepted; runtime validation remains pending. No ar
 | Q-150 | Offline/degraded mode | Local core records/workflow remain usable without AI and providers when deployment supports local access; no requirement for offline disconnected access to a remote app unless scoped. | Cached read-only or full offline editing/sync across deployment modes increases complexity, security and conflict risks. |
 | Q-151 | Accessibility | Target WCAG 2.2 AA for scoped UI, including keyboard navigation, accessible states and contrast; validate before claiming conformance. | Core-flow accessibility with deferred full audit reduces early test effort; no inaccessible functionality intentionally designed. |
 | Q-152 | Maintainability and release gates | Automated core workflow/security/data-integrity checks plus migration backup/rollback plan before release. | Comprehensive regression checks of all scoped functions on each release cost more but reduce regressions. |
+
+## Round 4 accepted answers — 2026-12-28
+- Q-148/R-141: no fixed uptime percentage/SLA during MVP. Measure interruptions and degraded availability; independent external providers and powered-off local device periods reported separately. RPO/RTO unaffected.
+- Q-149/R-142: p95 ordinary core interactive operation latency <= 1 second; exclude AI, network-integrated fetch and bulk imports from this target and measure them separately. Agree representative workload, device/deployment, sample and timing definition in session 09; no performance claim yet.
+- Q-150/R-143: basic local functionality without unavailable external services/internet. When the deployment provides local access, retain ordinary local read/edit/manual workflows; no mandatory full disconnected cloud cache/edit/sync. No external operation attempted while unavailable, use manual or deferred outcomes.
+- Q-151/R-144: WCAG 2.2 AA target for the entire scoped MVP UI; verify via automated and manual accessibility tests before claiming conformance.
+- Q-152/R-145: automated core workflow/security/data integrity checks and rollback plan before release; risky migrations require backups. Test design, release process and implementation selected later.
+
+## Final elicitation round — Q-153–Q-157 (OPEN; recommendations only)
+| ID | Topic | Proposed default | Trade-off |
+|---|---|---|---|
+| Q-153 | Interactive session security | Lock after 30 minutes inactivity, authenticated unlock, configurable later; 2FA requirement remains. | Longer timeout reduces friction but increases unattended session exposure. Lock does not implicitly cancel independent approved tasks or extend grants. |
+| Q-154 | Incident containment | Stop affected action/integration, alert owner, suspend all external/AI actions on systemic/unknown incident, resume after review. | Global pause for every suspicious event is simpler but may unnecessarily block unaffected local work. No unauthorized recovery or write. |
+| Q-155 | Monitoring | Private status/dashboard and alerts for critical outages/security, backups and cost; redact evidence, no unauthorized external telemetry. | Fewer alerts reduce noise, but can delay recovery; delivery channel and thresholds later. |
+| Q-156 | Device support | Responsive desktop/mobile interface for core scoped workflows (including review/approval); no native app requirement. | Desktop-first can reduce MVP design/test work but makes mobile use less convenient. Exact support matrix TBD. |
+| Q-157 | Dependency/security maintenance | Automated release checks and weekly vulnerability review; critical unresolved security findings block release, incidents handled separately. | Monthly review lowers overhead; important provider/dependency changes still require revalidation. |
+
+No new final-round answer inferred. Consolidate and request explicit session 07 sign-off after answers; retained technical validation and economic gates remain.

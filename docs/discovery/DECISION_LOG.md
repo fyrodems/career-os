@@ -178,3 +178,9 @@
 | D-153 | 2026-12-28 | ACCEPTED | Set core recovery point objective to maximum five minutes of lost recorded changes after major failure. | PO Q-145; requires evaluation beyond daily backups and cost/restore evidence. |
 | D-154 | 2026-12-28 | ACCEPTED | Set core recovery time objective to up to one hour, excluding independent provider restoration. | PO Q-146; recovery exercise required before claim. |
 | D-155 | 2026-12-28 | ACCEPTED | Limit safe transient retries to two additional attempts after initial attempt, with backoff and permission/budget constraints. | PO Q-147; ambiguous external actions must be verified before retry. |
+
+| D-156 | 2026-12-28 | ACCEPTED | No fixed percentage availability objective for MVP; observe interruptions and provider/local conditions separately, preserve recovery targets. | PO Q-148. |
+| D-157 | 2026-12-28 | ACCEPTED | Target p95 <= 1 second for ordinary interactive core operations, excluding asynchronous AI/external/bulk tasks. | PO Q-149; representative benchmark and measurement gate outstanding. |
+| D-158 | 2026-12-28 | ACCEPTED | Basic locally available functionality survives unavailable internet/external services; no full offline cloud edit/sync requirement. | PO Q-150/R-100. |
+| D-159 | 2026-12-28 | ACCEPTED | WCAG 2.2 AA as accessibility objective for all scoped MVP UI. | PO Q-151; no conformance claim until validated. |
+| D-160 | 2026-12-28 | ACCEPTED | Require automated core workflow/security/data-integrity checks and migration backup/rollback plan before release. | PO Q-152/R-136. |
