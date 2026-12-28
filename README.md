@@ -27,4 +27,7 @@ Read AGENTS.md and STATE.md at the start of each session. Update STATE.md and th
 Documentation only; no integrations validated or enabled. Refer to STATE.md for approval status.
 
 ## Discovery session 07
-- [Security, Reliability & Non-functional Requirements](docs/discovery/SECURITY_RELIABILITY_NFR.md) (open; session 06 approved).
+- [Security, Reliability & Non-functional Requirements](docs/discovery/SECURITY_RELIABILITY_NFR.md) (approved; session 07 closed).
+
+## Discovery session 08
+- [MVP Scope](docs/discovery/MVP_SCOPE.md) (open; session 07 approved).

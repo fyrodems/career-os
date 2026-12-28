@@ -190,4 +190,6 @@
 | D-163 | 2026-12-28 | ACCEPTED | Provide private status dashboard and notifications for failures, security, backup and cost events. | PO Q-155; delivery and severity thresholds TBD, redaction required. |
 | D-164 | 2026-12-28 | ACCEPTED | Responsive desktop/mobile core workflows in MVP. | PO Q-156; supported devices/browser matrix TBD, no native app/framework decision. |
 | D-165 | 2026-12-28 | ACCEPTED | Automated dependency/vulnerability checks prior to deployment plus weekly security review; unresolved critical security findings block release. | PO Q-157; no automation configured. |
-| D-166 | 2026-12-28 | PROPOSED | Submit consolidated session 07 conclusions for explicit approval; carry open evidence, architecture and test details to later gates. | Q-158 pending; no session closure inferred. |
+| D-166 | 2026-12-28 | ACCEPTED | Approve consolidated session 07 conclusions; carry open evidence, architecture and test details to later gates. | Explicit PO Q-158 approval. |
+
+| D-167 | 2026-12-28 | ACCEPTED | Close session 07 and open session 08 MVP, Prioritization & Non-goals. Maintain previously accepted security/NFR requirements, conditional integration gates and deferred implementation. | PO Q-158; no final feature scope or priority inferred. |

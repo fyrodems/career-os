@@ -259,4 +259,4 @@ Q-136 clarified and approved; provisional local-only option superseded.
 | R-149 | UX | Responsive desktop/mobile UI for scoped core workflows including review and approval. | TBD | ACCEPTED | PO Q-156/R-144 | Agreed desktop/mobile viewport and interaction tests for scoped flows; browser/device matrix TBD. |
 | R-150 | Security | Automated dependency/vulnerability checks before deployment and weekly security review; unresolved critical security findings block release. | TBD | ACCEPTED | PO Q-157/R-145 | Review/check evidence, critical finding simulated release block; remediation targets and tools TBD. |
 
-Q-133–Q-157 directions accepted; session-level approval Q-158 pending. Detailed prioritization and quality thresholds remain in sessions 08/09. No final MVP scope or architecture implied by accepted directions.
+Q-133–Q-157 directions and session-level Q-158 approved on 2026-12-28. No final MVP priorities approved yet. Detailed prioritization and quality thresholds remain in sessions 08/09. No final MVP scope or architecture implied by accepted directions.

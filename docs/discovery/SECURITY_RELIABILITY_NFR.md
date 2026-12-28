@@ -1,5 +1,5 @@
 # Security, Reliability & Non-functional Requirements — Session 07
-Status: ELICITATION COMPLETE — Q-133–Q-157 accepted; session-level Q-158 approval pending. Started 2026-12-27 after explicit Q-132 approval of session 06; checkpoint 2026-12-28. No implementation, architecture, host configuration, real account access or personal data.
+Status: APPROVED IN DISCOVERY (explicit Q-158, 2026-12-28) — Q-133–Q-157 accepted; runtime validation outstanding. Started 2026-12-27 after explicit Q-132 approval of session 06; checkpoint 2026-12-28. No implementation, architecture, host configuration, real account access or personal data.
 
 ## Accepted constraints carried forward
 - Single-user MVP; future commercialization is deferred. Public GitHub repository contains only project documentation/synthetic examples (R-002). Local/private-cloud portability allowed; actual architecture TBD (R-063).
@@ -129,4 +129,4 @@ All 25 elicitation questions Q-133–Q-157 are accepted, with corresponding requ
 - Full offline cloud sync, public registration/multi-user functionality and final architecture are not in approved scope by this session; scope to be confirmed in session 08. No technical/runtime tests performed, no provider or implementation selected.
 
 ## Session exit
-Q-158 is OPEN for explicit PO approval of the consolidated session 07 conclusions and validation obligations. Do not mark the session closed until approved. Once approved, move to session 08 (MVP scope, priorities, non-goals).
+Q-158 explicitly approved by the PO on 2026-12-28; session 07 closed. Proceed to session 08 (MVP scope, priorities, non-goals). No technical gate cleared by sign-off.
