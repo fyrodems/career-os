@@ -52,7 +52,7 @@ No implementation. Round 2 subsequently accepted; next rounds: data durability a
 - Q-141/R-134: disconnection stops future use and revokes authorized access; prompt user explicitly to keep imported approved data or delete it (including disclosed relationships/consequences). Deletion requires explicit confirmation, backups and provider-side data handled by applicable policies. No connection or deletion executed.
 - Q-142/R-135: external text is data rather than authority; flag suspicious prompt instructions, stop affected action and ask a human to verify. External content cannot grant authority or override mandatory constraints. User review cannot waive prohibited actions or authorize unrelated side effects.
 
-## Round 3 — Q-143–Q-147 (OPEN; recommendations only)
+## Round 3 — initial proposals (historical; see accepted answers below)
 | ID | Topic | Proposed default | Trade-off |
 |---|---|---|---|
 | Q-143 | Backup cadence | Automatic encrypted daily backups, plus on-demand and before risky migrations; restore checks; private separate copy where feasible. | Hourly backups reduce data loss but raise storage/ops; manual-only has larger risk of missed recovery points. |
@@ -61,4 +61,21 @@ No implementation. Round 2 subsequently accepted; next rounds: data durability a
 | Q-146 | Recovery time objective (RTO) | Up to 4 hours to restore basic application/data functionality after major failure; target to verify. | 1 hour may need faster automation/availability investment; 24 hours simpler but may interrupt recruitment. Does not promise recovery of independent providers. |
 | Q-147 | Safe retry cap | Up to 2 retries after first attempt for transient safe read/compute tasks, bounded backoff respecting provider limits. | 3 retries may improve recovery but cost time/AI spend; configurable cap requires safety maximum. Paid retry requires budget and authorization. No automatic replay of ambiguous external writes, no retry of denied permission/quota exhaustion or unsafe operations. |
 
-All proposed targets are pending PO decision and validation. No architecture, scheduled backup, encryption configuration, or technical test performed.
+Round 3 targets subsequently accepted; runtime validation remains pending. No architecture, scheduled backup, encryption configuration, or technical test performed.
+
+## Round 3 accepted answers — 2026-12-28
+- Q-143/R-136: encrypted full backup daily, on demand, and before risky migrations; private recovery copy and restore verification. Backup cadence is distinct from recovery point objective.
+- Q-144/R-137: routine rolling retention 30 days; deleted data must not silently return from backups, disclose retention and affected relationships.
+- Q-145/R-138: RPO <= 5 minutes for recorded changes after major failure. Daily backups alone cannot guarantee this; assess an additional durable recovery/replication/change-log mechanism and its total cost, independently of full backup schedule. No selected architecture or guarantee.
+- Q-146/R-139: RTO <= 1 hour for core authenticated access and data restoration. Excludes independent provider recovery; measure end-to-end from detected major outage to functioning core workflow in representative conditions. Detailed test scenario and recovery scope to be confirmed.
+- Q-147/R-140: at most two additional retries (three total attempts) for safe, permitted transient read/compute tasks; respect backoff, authorization, budget, cancellation and provider constraints. Ambiguous side effects require verification; stop if uncertain. No retries to bypass rate/permission/allowance restrictions.
+- RPO and RTO are accepted product targets, not verified guarantees; if validation indicates infeasible or disproportionate cost, report measurable gaps/alternatives and obtain PO decision before reducing target.
+
+## Round 4 — Q-148–Q-152 (OPEN; recommendations only)
+| ID | Topic | Proposed default | Trade-off |
+|---|---|---|---|
+| Q-148 | Availability | 99.5% core availability during defined intended operation; measure core separately from external integration and powered-off local-device periods. | 99.9% may require costly redundancy; best effort simpler but not measurable. Observation window/maintenance treatment to be agreed in session 09. |
+| Q-149 | Interactive performance | p95 <= 1 second for ordinary core interaction under agreed representative conditions; background AI/import/fetch measured separately; progress remains visible. | 2–3 seconds more forgiving on low-cost hardware; target not proven. |
+| Q-150 | Offline/degraded mode | Local core records/workflow remain usable without AI and providers when deployment supports local access; no requirement for offline disconnected access to a remote app unless scoped. | Cached read-only or full offline editing/sync across deployment modes increases complexity, security and conflict risks. |
+| Q-151 | Accessibility | Target WCAG 2.2 AA for scoped UI, including keyboard navigation, accessible states and contrast; validate before claiming conformance. | Core-flow accessibility with deferred full audit reduces early test effort; no inaccessible functionality intentionally designed. |
+| Q-152 | Maintainability and release gates | Automated core workflow/security/data-integrity checks plus migration backup/rollback plan before release. | Comprehensive regression checks of all scoped functions on each release cost more but reduce regressions. |

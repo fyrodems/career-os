@@ -172,3 +172,9 @@
 | D-148 | 2026-12-27 | ACCEPTED | Default high-risk one-time action authorization expires after 24 hours; use, revocation or materially changed payload invalidates it. | PO Q-140; no automatic approval of side effects. |
 | D-149 | 2026-12-27 | ACCEPTED | On integration disconnect ask user whether preserve or delete imported data; revoke future access independently. Explicit deletion and impact disclosure required. | PO Q-141, earlier Q-065/Q-067; backup/deletion propagation TBD. |
 | D-150 | 2026-12-27 | ACCEPTED | Treat untrusted source content as data, flag suspected manipulation, block affected action and ask user to verify; no overriding higher-level security or authorization policy. | PO Q-142. |
+
+| D-151 | 2026-12-28 | ACCEPTED | Daily encrypted backup plus on-demand and pre-risky-migration backups. | PO Q-143; no mechanism selected. |
+| D-152 | 2026-12-28 | ACCEPTED | Routine rolling backup retention of 30 days; disclose residual backups and prevent resurrection of permanently deleted data. | PO Q-144; implementation TBD. |
+| D-153 | 2026-12-28 | ACCEPTED | Set core recovery point objective to maximum five minutes of lost recorded changes after major failure. | PO Q-145; requires evaluation beyond daily backups and cost/restore evidence. |
+| D-154 | 2026-12-28 | ACCEPTED | Set core recovery time objective to up to one hour, excluding independent provider restoration. | PO Q-146; recovery exercise required before claim. |
+| D-155 | 2026-12-28 | ACCEPTED | Limit safe transient retries to two additional attempts after initial attempt, with backoff and permission/budget constraints. | PO Q-147; ambiguous external actions must be verified before retry. |
