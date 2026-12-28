@@ -1,16 +1,16 @@
 # MVP Priority Matrix — consolidated view
 
-Status: PROPOSED FOR PO APPROVAL (Q-174), 2026-12-28. Documentation consolidation approved (D-184); priority or scope changes not approved. Use [consolidated requirements](REQUIREMENTS.md), [MVP scope](MVP_SCOPE.md), [decision register](DECISION_REGISTER.md) and [traceability](TRACEABILITY_MATRIX.md). The full original [165-source MoSCoW matrix](MVP_PRIORITY_MATRIX_HISTORY.md) remains intact, including component-level exceptions, rationale and delivery packages P0–P12. 
+Status: ACCEPTED — Q-174 / D-185, 2026-12-28. Consolidated priorities and component-level caveats approved; D-184 documentation consolidation preserved. Use [consolidated requirements](REQUIREMENTS.md), [MVP scope](MVP_SCOPE.md), [decision register](DECISION_REGISTER.md) and [traceability](TRACEABILITY_MATRIX.md). The full original [165-source MoSCoW matrix](MVP_PRIORITY_MATRIX_HISTORY.md) remains intact, including component-level exceptions, rationale and delivery packages P0–P12. 
 
 ## Interpretation
 
-Must = required capability/safety or governance, subject to acceptance/feasibility gates. Must-C = independently eligible mandatory component (or mandatory safeguard when applicable); Should = desired capability, any deferral requires explicit PO decision; Should-C = optional independently validated connector, not prerequisite for manual flow; Could = proposed optional enhancement, with long-term direction retained; Won't = explicitly excluded first-release functionality. Enforcement of exclusions and permanent safety rules remains Must. Neither group-level aggregation nor user-optional activation changes component priorities. A mixed group is not an all-Must feature. Original statuses retained. No automatic prioritization or deferral approved.
+Must = required capability/safety or governance, subject to acceptance/feasibility gates. Must-C = independently eligible mandatory component (or mandatory safeguard when applicable); Should = desired capability, any deferral requires explicit PO decision; Should-C = optional independently validated connector, not prerequisite for manual flow; Could = approved optional priority for enhancement, with long-term direction retained; Won't = explicitly excluded first-release functionality. Enforcement of exclusions and permanent safety rules remains Must. Neither group-level aggregation nor user-optional activation changes component priorities. A mixed group is not an all-Must feature. Original statuses retained. No automatic deferral or scope changes approved. Approved priorities retain all source-level and split component exceptions; historical priority proposal is immutable.
 
 ## Consolidated priorities and dependencies
 
 The 34 grouped requirements replace repetitive planning rows. Primary group components below are the set of original primary priorities; component exceptions from the detailed matrix also apply (for example mail/calendar/notifications conditional or letters optional).
 
-| Group | Requirement | Proposed components | Applicability / priority exceptions | Related dependencies (functional, not architecture) |
+| Group | Requirement | Approved components | Applicability / priority exceptions | Related dependencies (functional, not architecture) |
 |---|---|---|---|---|
 | CR-01 | Product governance and single-user scope | Must + Should | R-012: Future readiness/configuration rather than hardcoding one person. Personal identity/settings still configurable; no public registration or multi-user infrastructure in MVP. Original PROPOSED status retained. | Discovery exit; all groups |
 | CR-02 | Truthful career evidence | Must | R-005: Core evidence requirement reinforced by R-027/R-055/R-153; original PROPOSED status retained until explicit reconciliation. | CR-03, CR-19, CR-27 |
@@ -70,4 +70,4 @@ Counts are source records, not separate features or work estimates. 34 groups: 2
 5. **Acceptance and release:** CR-25–32 across all groups, representative synthetic then controlled private tests and acceptance of all scoped obligations; no claim of tests executed or spending approved.
 6. **Operational evaluation:** CR-23, CR-16, CR-31: 30 active usage days and weekly costs, deliberate API cash-cost measurement with permission, distinguish subscription and full TCO, actual workflow outcomes. Post-release evaluation, not pre-release 30-day usage requirement.
 
-Q-174 remains OPEN. No final priorities inferred.
+Q-174 ACCEPTED. Priorities approved; precise quality metrics, thresholds, validation and release acceptance remain open in session 09. The historical matrix is the exact approved priority baseline as proposed at the time, not evidence that any gate has passed.

@@ -1,15 +1,15 @@
 # Traceability matrix — consolidation
 
-2026-12-28. Non-destructive structural consolidation authorized by D-184. The current [34 requirements](REQUIREMENTS.md) and [18 decision cards](DECISION_REGISTER.md) are navigation/planning units; original archived records remain intact with stable IDs. Each historic ID has exactly one primary destination; cross-cutting applicability is retained by original criteria and explicit links. No source status altered, no priority approved, no scope dropped. Existing IDs including R-98 and R-99 are unchanged. 
+2026-12-28. Non-destructive structural consolidation authorized by D-184. The current [34 requirements](REQUIREMENTS.md) and [18 decision cards](DECISION_REGISTER.md) are navigation/planning units; original archived records remain intact with stable IDs. Each historic ID has exactly one primary destination; cross-cutting applicability is retained by original criteria and explicit links. No historical source status altered or scope dropped; Q-174/D-185 approved the frozen priority baseline and component caveats. Existing IDs including R-98 and R-99 are unchanged. 
 
 - Requirement source: [REQUIREMENTS_HISTORY.md](REQUIREMENTS_HISTORY.md) — exact original register with original requirement, rationale and acceptance criteria.
-- Proposed priority details: [MVP_PRIORITY_MATRIX_HISTORY.md](MVP_PRIORITY_MATRIX_HISTORY.md) — exact original 165-row proposed matrix and component notes.
-- Decision source: [DECISION_LOG.md](DECISION_LOG.md) — previous rows unchanged; appended D-184 only.
+- Approved Q-174 priority baseline (historical snapshot of proposal): [MVP_PRIORITY_MATRIX_HISTORY.md](MVP_PRIORITY_MATRIX_HISTORY.md) — exact original 165-row proposed matrix and component notes.
+- Decision source: [DECISION_LOG.md](DECISION_LOG.md) — previous rows unchanged; appended D-184 and D-185.
 - Original snapshot: [commit d76f02e](https://github.com/fyrodems/career-os/tree/d76f02e07dc1166756da11e0016c77ac109614f8).
 
 ## Requirements
 
-| Historical ID | Current group | Original status | Original recorded priority | Q-174 proposed primary priority |
+| Historical ID | Current group | Original status | Original recorded priority | Q-174 approved primary priority |
 |---|---|---|---|---|
 | R-001 | CR-01 | ACCEPTED | Must | Must |
 | R-002 | CR-27 | ACCEPTED | Must | Must |
@@ -365,10 +365,11 @@
 | D-182 | CD-02 | ACCEPTED |
 | D-183 | CD-01 | PROPOSED |
 | D-184 | CD-01 | ACCEPTED |
+| D-185 | CD-01 | ACCEPTED |
 
 ## Coverage control
 
 - Requirements: 165/165 mapped, 34 nonempty groups, no duplicate primary assignment or missing ID.
-- Decisions: 184/184 mapped, 18 nonempty cards, no duplicate primary assignment or missing ID; includes 183 prior records plus D-184.
+- Decisions: 185/185 mapped, 18 nonempty cards, no duplicate primary assignment or missing ID; includes 183 prior records plus D-184/D-185.
 - The historic requirement and priority matrices are preserved byte-for-byte; historical decision rows unchanged. 
-- Q-174 remains OPEN. Detailed source rules, acceptance criteria, history and mixed priority caveats are not eliminated by classification. Future issues must cite relevant CR and applicable R details.
+- Q-174 ACCEPTED; scope and priorities approved, session 09 metrics pending. Detailed source rules, acceptance criteria, history and mixed priority caveats are not eliminated by classification. Future issues must cite relevant CR and applicable R details.

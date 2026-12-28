@@ -13,7 +13,7 @@ See [approved product vision](docs/discovery/PRODUCT_VISION.md).
 - Do not store personal data while the repository is public.
 
 ## Product modules
-Career Memory, Career Mission, Job Radar, CV Lab, Application Manager, Orchestrator, Career Analytics, calendar/communication, integration management and cross-cutting controls. Interview Coach placeholder only; deferred scope remains in MVP Scope. Session 08 final sign-off pending.
+Career Memory, Career Mission, Job Radar, CV Lab, Application Manager, Orchestrator, Career Analytics, calendar/communication, integration management and cross-cutting controls. Interview Coach placeholder only; deferred scope remains in MVP Scope. Session 08 scope and priorities approved (Q-174); session 09 in progress.
 
 ## Session protocol
 Read AGENTS.md and STATE.md at the start of each session. Update STATE.md and the decision log after substantive work.
@@ -34,5 +34,8 @@ Documentation only; no integrations validated or enabled. Refer to STATE.md for 
 
 - [Requirements](docs/discovery/REQUIREMENTS.md) — 34 consolidated groups preserving 165 source records.
 - [Decision Register](docs/discovery/DECISION_REGISTER.md) — 18 decision cards; [chronological Decision Log](docs/discovery/DECISION_LOG.md).
-- [MVP Priority Matrix](docs/discovery/MVP_PRIORITY_MATRIX.md) — unchanged proposal consolidated for review, Q-174 approval pending.
+- [MVP Priority Matrix](docs/discovery/MVP_PRIORITY_MATRIX.md) — consolidated priorities approved (Q-174), component-level caveats retained.
 - [Traceability Matrix](docs/discovery/TRACEABILITY_MATRIX.md) — all original IDs and statuses; [historical requirements](docs/discovery/REQUIREMENTS_HISTORY.md) and [historical priority proposal](docs/discovery/MVP_PRIORITY_MATRIX_HISTORY.md) preserved.
+
+## Discovery session 09
+- [Quality, Metrics, Acceptance & Risks](docs/discovery/QUALITY_ACCEPTANCE_RISKS.md) — in progress; first-round metrics decisions Q-175–Q-179 pending.
