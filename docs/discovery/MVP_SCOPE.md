@@ -1,5 +1,5 @@
 # MVP scope
-Status: OPEN — session 08 started 2026-12-28 after explicit Q-158. No final feature/module scope approved beyond earlier explicit directional constraints and exclusions.
+Status: OPEN — session 08 started 2026-12-28 after explicit Q-158. First-round scope directions Q-159–Q-163 accepted; final package and priority mapping pending. Earlier explicit exclusions remain binding.
 Candidate release strategy: prioritize a complete high-value workflow rather than delivering every candidate module partially. Validate against PO problems, feasibility, privacy constraints and measurable success criteria.
 Prioritization method proposed: MoSCoW plus explicit rationale, dependencies, risk and expected user value.
 Deferred from current phase: implementation, final stack, database design, automation configuration and personal data imports.
@@ -24,10 +24,10 @@ Additional explicit first MVP exclusions: Career Strategy, Salary Research, Nego
 ## Session 08 scope method
 Proposed prioritization: MoSCoW with rationale, dependencies, expected value, feasibility and effort/risk; record accepted decisions and map requirements to feature/service-independent scope. Distinguish MUST for an approved working MVP from conditional MUST (e.g. verified lawful source coverage) and optional independently validated integrations. Security controls, truthful evidence, consent, no personal data in public repo, budget/approval and validation gates cannot be bypassed to save scope. Technical stack, detailed architecture, database and automation setup remain deferred. Later session 09 fixes metrics and acceptance thresholds; technical validation before implementation resolves access and economic/recovery feasibility. A failed essential gate requires documented PO decision, not an unauthorized workaround.
 
-### Candidate first-release workflow (PROPOSED)
-Career Memory confirmed facts and independent master CV → start/resume one active Career Mission (multiple retained configurations) → authorized deterministic job retrieval/manual import, deduplicate and verify availability → fit and provenance → opportunity inbox/review → express interest → generate truthful tailored CV and selected materials → human document approval and separate per-action send/submission authorization or manual handoff → track outcome and reminders → pause/close mission while keeping history and knowledge reusable. This is a proposed cohesive scope, not final authorization. No job-listing AI extraction, paid task without approval, proactive follow-ups or automatic submission.
+### First-release workflow (ACCEPTED DIRECTION — Q-159)
+Career Memory confirmed facts and independent master CV → start/resume one active Career Mission (multiple retained configurations) → authorized deterministic job retrieval/manual import, deduplicate and verify availability → fit and provenance → opportunity inbox/review → express interest → generate truthful tailored CV and selected materials → human document approval and separate per-action send/submission authorization or manual handoff → track outcome and reminders → pause/close mission while keeping history and knowledge reusable. This is accepted cohesive scope direction, not final implementation authorization. No job-listing AI extraction, paid task without approval, proactive follow-ups or automatic submission.
 
-### Round 1 — Q-159–Q-163 (OPEN)
+### Round 1 — initial questions (historical; see accepted answers below)
 | ID | Scope area | Proposed recommendation | Trade-off / question |
 |---|---|---|---|
 | Q-159 | End-to-end workflow | Core search, preparation, approved/manual handoff and tracking outcomes; retain knowledge between searches. | Discovery + CV alone delivers earlier but leaves tracking fragmented; staged pilot not full scope. |
@@ -36,4 +36,22 @@ Career Memory confirmed facts and independent master CV → start/resume one act
 | Q-162 | CV and other materials | Truthful tailored CV, copyable form answers, on-demand cover letters/replies, review and manual handoff; separate send approval. | CV-only faster but more manual work; supported send/ATS integrations conditional and not automatic. |
 | Q-163 | Orchestrator | Dashboard, state-aware chat, core task queue/status/approval/control and activity history, with cost and permission gates. | Defer chat or advanced task UX to reduce build effort; safety and basic transparency cannot be deferred. |
 
-Do not treat examples or recommendations as accepted scope. First-round PO answers pending. Future rounds: source/communication/calendar depth, document formats and editing scope, analytics, agent configuration, notification details, explicit deferred/non-goal list, priorities and dependencies. Security requirements remain binding wherever applicable to approved scope.
+First-round answers subsequently accepted below; examples and remaining recommendations are not automatically approved. Future rounds: source/communication/calendar depth, document formats and editing scope, analytics, agent configuration, notification details, explicit deferred/non-goal list, priorities and dependencies. Security requirements remain binding wherever applicable to approved scope.
+
+## Round 1 accepted scope — 2026-12-28
+- Q-159/R-151: full assisted job search, from knowledge and mission through opportunity discovery/availability/fit/review, application preparation, explicit authorized submission where supported or manual handoff, and recruitment tracking. Retain knowledge/history on mission pause/completion. Prior excluded capabilities remain excluded (Interview Coach placeholder etc.).
+- Q-160/R-152: **automated Job Radar is an essential MVP viability gate.** Meaningful coverage of relevant active jobs through one or more authorized and technically validated sources, evaluated against an agreed lawful reference sample. Manual import fallback remains mandatory direction but manual-only product is not an accepted completed MVP. Define threshold/benchmark session 09; test coverage, rights, stability, limits/cost before implementation; if inadequate, request PO decision to replace/re-scope or block release. No individual external service mandatory without separate approval/validation.
+- Q-161/R-153: structured evidence/provenance, document import, manual edits and AI-assisted knowledge acquisition/elicitation subject to classification/permissions/technical validation. User-confirmed facts required before CV use; preserve separate master CV and portability.
+- Q-162/R-154: tailored CV, application form answers, optional on-demand cover letters and replies to recruitment emails. Distinguish replies from deferred proactive follow-up; no send/submission without separate explicit authorization. For unsupported ATS, prepare materials and copyable answers, redirect and user confirms actual send.
+- Q-163/R-155: integrated dashboard, contextual AI chat, AI Task Center, activity history and managed consent/authorizations. Scope depth includes previously approved queue/status/progress/dependencies and pause/cancel/resume controls; no final screen or agent architecture selected. Cost, privacy, action safety, provider outage and task transparency remain requirements.
+
+## Round 2 — Q-164–Q-168 (OPEN; recommendations only)
+| ID | Area | Proposed recommendation | Trade-off |
+|---|---|---|---|
+| Q-164 | Job Radar and Career Mission depth | Retain configs and one active mission; standard/custom criteria; scheduled/on-demand retrieval, verification/dedup/fit, inbox, daily digest and optional high-fit alerts. | Defer digest/alerts if needed; core automatic coverage gate remains. |
+| Q-165 | Application Manager depth | Detailed stage/timeline, status history, deadlines/reminders, submitted CV snapshot, manual edits and proposed updates from approved integrations. | Manual-only tracking is simpler if mail unavailable; dedicated recruitment tasks and interview coaching still excluded. |
+| Q-166 | Dedicated mailbox | Optional validated full recruitment read/suggestions/on-demand reply and explicitly authorized send; manual workflow independent. | Read-only and copyable draft handoff lower scope; complete mail integration needs consent/policy/technical gates. |
+| Q-167 | Calendar | Internal calendar/reminders and optional validated external calendar event integration; external writes approved. | Internal-only more portable and lower scope; reminder list alone less convenient. |
+| Q-168 | Career Analytics | Basic funnel, response rate/time, source/document effectiveness and time/cost summaries from available evidence. | Counts and cost only simpler; advanced analytics/AI recommendations imply more data and assumptions. |
+
+Final priority mapping, conditional integration inclusion, exclusions, remaining scope questions and PO sign-off pending. No implementation or tests.

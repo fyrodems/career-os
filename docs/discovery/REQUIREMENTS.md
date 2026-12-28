@@ -260,3 +260,12 @@ Q-136 clarified and approved; provisional local-only option superseded.
 | R-150 | Security | Automated dependency/vulnerability checks before deployment and weekly security review; unresolved critical security findings block release. | TBD | ACCEPTED | PO Q-157/R-145 | Review/check evidence, critical finding simulated release block; remediation targets and tools TBD. |
 
 Q-133–Q-157 directions and session-level Q-158 approved on 2026-12-28. No final MVP priorities approved yet. Detailed prioritization and quality thresholds remain in sessions 08/09. No final MVP scope or architecture implied by accepted directions.
+
+## Session 08 round 1 scope decisions
+| ID | Type | Requirement | Priority | Status | Rationale | Acceptance |
+|---|---|---|---|---|---|---|
+| R-151 | Scope | Deliver complete assisted job-search workflow from career knowledge and opportunity discovery through truthful application materials, authorized submission or manual handoff and recruitment tracking. | TBD | ACCEPTED | PO Q-159 | End-to-end synthetic workflow and outcome/history; explicit exclusions and gates maintained. |
+| R-152 | Scope | First MVP requires meaningful lawful validated automated market coverage; manual import remains fallback, not a substitute for this viability gate. | TBD | ACCEPTED | PO Q-160/R-123 | Reference sample and target approved session 09; evidence across permitted sources; unmet gate escalated to PO. |
+| R-153 | Scope | Include structured editable Career Memory, evidence/provenance, document import and AI-assisted information acquisition where permitted/validated, independent master CV and approval of new facts before CV use. | TBD | ACCEPTED | PO Q-161 | Synthetic import/edit/approval and evidence-based reuse; export/restore and privacy obligations retained. |
+| R-154 | Scope | Include tailored CV and copyable form answers plus optional on-demand cover letters and recruiter replies. | TBD | ACCEPTED | PO Q-162 | Verified materials, editable/reviewable, explicit separate authorization for send/submission; manual handoff, no fabrication/proactive follow-up. |
+| R-155 | Scope | Include dashboard, contextual AI chat, AI Task Center, activity history and authorization management. | TBD | ACCEPTED | PO Q-163 | State-aware and permission-bound workflow, task states, human approval and visible cost/errors/history; AI outage retains manual alternatives. |

@@ -193,3 +193,9 @@
 | D-166 | 2026-12-28 | ACCEPTED | Approve consolidated session 07 conclusions; carry open evidence, architecture and test details to later gates. | Explicit PO Q-158 approval. |
 
 | D-167 | 2026-12-28 | ACCEPTED | Close session 07 and open session 08 MVP, Prioritization & Non-goals. Maintain previously accepted security/NFR requirements, conditional integration gates and deferred implementation. | PO Q-158; no final feature scope or priority inferred. |
+
+| D-168 | 2026-12-28 | ACCEPTED | First MVP includes complete assisted search, application preparation/authorized or manual submission handoff and recruitment tracking, preserving reusable knowledge. | PO Q-159; exclusions and approval gates unchanged. |
+| D-169 | 2026-12-28 | ACCEPTED | Meaningful permitted automatic opportunity coverage is a first-MVP completion gate; manual import is fallback, not sufficient alone. | PO Q-160; coverage benchmark/threshold session 09 and technical validation; no unauthorized access, PO decides if unmet. |
+| D-170 | 2026-12-28 | ACCEPTED | Structured career facts, evidence, document imports, manual editing and AI-assisted knowledge acquisition included in MVP, contingent on validated permitted processing. | PO Q-161; facts approved before use; independent master CV and portability. |
+| D-171 | 2026-12-28 | ACCEPTED | Tailored CV, copyable application form answers, optional on-demand cover letters/recruiter replies within MVP. | PO Q-162; truthful evidence and separate send authorization, no proactive automated follow-ups. |
+| D-172 | 2026-12-28 | ACCEPTED | MVP Orchestrator includes dashboard, contextual chat, AI Task Center, history and consent management. | PO Q-163; cost, security and task control requirements unchanged. |
