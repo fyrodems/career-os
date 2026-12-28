@@ -12,8 +12,8 @@ See [approved product vision](docs/discovery/PRODUCT_VISION.md).
 - Verify offer availability before recommending it.
 - Do not store personal data while the repository is public.
 
-## Candidate modules (not approved scope)
-Orchestrator, Job Radar, CV Lab, Application Manager, Interview Coach, Career Analytics, Career Strategy.
+## Product modules
+Career Memory, Career Mission, Job Radar, CV Lab, Application Manager, Orchestrator, Career Analytics, calendar/communication, integration management and cross-cutting controls. Interview Coach placeholder only; deferred scope remains in MVP Scope. Session 08 final sign-off pending.
 
 ## Session protocol
 Read AGENTS.md and STATE.md at the start of each session. Update STATE.md and the decision log after substantive work.
@@ -32,4 +32,7 @@ Documentation only; no integrations validated or enabled. Refer to STATE.md for 
 ## Discovery session 08
 - [MVP Scope](docs/discovery/MVP_SCOPE.md) (open; session 07 approved).
 
-- [MVP Priority Matrix](docs/discovery/MVP_PRIORITY_MATRIX.md) — proposed full 165-requirement mapping and conditional gates; Q-174 approval pending.
+- [Requirements](docs/discovery/REQUIREMENTS.md) — 34 consolidated groups preserving 165 source records.
+- [Decision Register](docs/discovery/DECISION_REGISTER.md) — 18 decision cards; [chronological Decision Log](docs/discovery/DECISION_LOG.md).
+- [MVP Priority Matrix](docs/discovery/MVP_PRIORITY_MATRIX.md) — unchanged proposal consolidated for review, Q-174 approval pending.
+- [Traceability Matrix](docs/discovery/TRACEABILITY_MATRIX.md) — all original IDs and statuses; [historical requirements](docs/discovery/REQUIREMENTS_HISTORY.md) and [historical priority proposal](docs/discovery/MVP_PRIORITY_MATRIX_HISTORY.md) preserved.
