@@ -43,6 +43,8 @@ Documentation only; no integrations validated or enabled. Refer to STATE.md for 
 - [Risk Register](docs/discovery/RISK_REGISTER.md) — approved planning register of 18 risks with mitigation and decision triggers; all risks open/unmeasured.
 
 ## Discovery session 10
-- [Roadmap & Architecture Handoff](docs/discovery/ROADMAP_ARCHITECTURE_HANDOFF.md) — Q-185–Q-189 accepted; Q-190 final Discovery approval pending. Architecture selection follows Technical Validation evidence, not Discovery alone.
-- [Technical Validation Handoff](docs/discovery/TECHNICAL_VALIDATION_HANDOFF.md) — proposed execution batches, evidence and explicit authorization gates.
-- [Discovery Exit Report](docs/discovery/DISCOVERY_EXIT_REPORT.md) — readiness checklist, accepted constraints and assigned unresolved evidence gates, pending explicit Q-190 approval.
+- [Roadmap & Architecture Handoff](docs/discovery/ROADMAP_ARCHITECTURE_HANDOFF.md) — Q-185–Q-190 accepted; Discovery complete 10/10. Architecture selection follows Technical Validation evidence, not Discovery alone.
+- [Technical Validation Handoff](docs/discovery/TECHNICAL_VALIDATION_HANDOFF.md) — approved entry handoff; Technical Validation NOT STARTED, waiting for PO initiation in a new chat.
+- [Discovery Exit Report](docs/discovery/DISCOVERY_EXIT_REPORT.md) — readiness checklist, accepted constraints and assigned unresolved evidence gates, approved Q-190/D-197.
+
+**Current phase status:** Discovery complete (10/10), explicit hold before Technical Validation. The PO will initiate the next phase in a separate new chat. No tests, live provider access, paid operation, final stack or product implementation authorized by Discovery closure.

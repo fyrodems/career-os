@@ -1,6 +1,6 @@
 # Roadmap & Architecture Handoff — Discovery session 10
 
-Status: PROPOSED FINAL ROADMAP FOR Q-190, 2026-12-28. Q-185–Q-189 accepted (D-193–D-195), final Discovery approval pending. Sessions 01–09 approved incl. Q-174 scope/priorities and Q-184 acceptance/risk planning. This is the final Discovery session, not a final architecture, stack, detailed database design, implementation, testing, actual integration, repository visibility change or expenditure authorization.
+Status: ACCEPTED — Q-190/D-197, 2026-12-28. Q-185–Q-190 accepted; sessions 01–10 approved, Discovery closed. Explicit hold: Technical Validation NOT STARTED, PO will initiate it in a new chat. This is the final Discovery roadmap, not a final architecture, stack, detailed database design, implementation, testing, actual integration, repository visibility change or expenditure authorization.
 
 ## Inputs and guardrails (approved)
 Read [vision](PRODUCT_VISION.md), [34 consolidated requirements](REQUIREMENTS.md), [18 decision cards](DECISION_REGISTER.md), [MVP scope](MVP_SCOPE.md), [priorities](MVP_PRIORITY_MATRIX.md), [traceability](TRACEABILITY_MATRIX.md), [security/NFR](SECURITY_RELIABILITY_NFR.md), [feasibility](FEASIBILITY_REPORT.md), [29-entry integration registry](INTEGRATION_REGISTRY.md), [22 scenario Technical Validation Plan](TECHNICAL_VALIDATION_PLAN.md), [MVP Acceptance Plan](MVP_ACCEPTANCE_PLAN.md) and [18-risk register](RISK_REGISTER.md). The historic 165 R IDs and component-level priorities are retained. All TV scenarios NOT TESTED, AC families NOT RUN, risk estimates unmeasured.
@@ -10,7 +10,7 @@ Read [vision](PRODUCT_VISION.md), [34 consolidated requirements](REQUIREMENTS.md
 - Both sanctioned SIWC and API if independently validated; compare Free/Plus/API and one alternative, task-specific qualitative suitability, no global numerical AI KPI or application time reduction KPI. Cheapest adequate authorized task route, no automatic paid fallback. PLN 50 monthly AI cap, 80% warning, forecasts and separate paid consent; 30 active-day operational experiment later.
 - RPO <=5m/RTO <=1h, routine encrypted backup retention 30 days, p95 <=1s ordinary core, WCAG 2.2 AA objective; feasibility and release evidence required. No fixed uptime percentage. All applicable Must and critical safety gates pass; optional connections disabled if ineligible; nonblocking defects require PO documented acceptance.
 
-## Roadmap overview (proposed final handoff; no durations or final stack)
+## Roadmap overview (approved handoff; no durations or final stack)
 
 | Stage | Goal and deliverable | Gate / dependencies |
 |---|---|---|
@@ -40,7 +40,7 @@ Hard filters: permitted provider/deployment/access, privacy/encryption/2FA, capa
 | Q-188 | Validation spend | Planned total PLN 10 AI API validation cap inside monthly PLN 50; separate actual consent, free/synthetic first; no additional test budget or automatic reset. |
 | Q-189 | Repository/runtime | Public code/docs/synthetic fixtures only, private authorized runtime/storage; no repository settings changed |
 
-Q-190 final session and Discovery approval OPEN. See [Technical Validation Handoff](TECHNICAL_VALIDATION_HANDOFF.md) and [Discovery Exit Report](DISCOVERY_EXIT_REPORT.md). Actual Technical Validation is separate — obtain authorized scope/data/accounts/spend before any execution, no real applications/sends during validation. No duplicate requirement groups or material change without PO.
+Q-190 final session and Discovery approval ACCEPTED; do not start Technical Validation in this chat. Await PO initiation in a new chat. See [Technical Validation Handoff](TECHNICAL_VALIDATION_HANDOFF.md) and [Discovery Exit Report](DISCOVERY_EXIT_REPORT.md). Actual Technical Validation is separate — obtain authorized scope/data/accounts/spend before any execution, no real applications/sends during validation. No duplicate requirement groups or material change without PO.
 
 ## Stage approval and proposed PR slices
 

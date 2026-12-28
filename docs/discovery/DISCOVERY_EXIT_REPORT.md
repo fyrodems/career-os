@@ -1,6 +1,6 @@
 # Discovery Exit Report — Career OS
 
-Date: 2026-12-28. Status: READY FOR PO REVIEW — Q-190 OPEN; sessions 01–09 approved, session 10 Q-185–Q-189 accepted, final explicit approval outstanding. This report is the proposed Discovery exit baseline, not a statement that Technical Validation, architecture, development, release or economic evaluation have passed.
+Date: 2026-12-28. Status: ACCEPTED — DISCOVERY COMPLETE (10/10), Q-190/D-197. PO explicitly approved final session and Discovery, and requested no start of Technical Validation in this chat. Technical Validation NOT STARTED; PO will initiate it in a new chat. This is the approved Discovery exit baseline, not a statement that Technical Validation, architecture, development, release or economic evaluation have passed.
 
 ## Discovery scope and outputs
 
@@ -15,8 +15,8 @@ Career OS is a privacy-aware single-owner job-search-first career management sys
 | Security, NFR and recovery | [Security/NFR](SECURITY_RELIABILITY_NFR.md) | APPROVED targets session 07; no actual security, recovery or availability results |
 | Prioritized MVP/non-goals | [Requirements](REQUIREMENTS.md), [Scope](MVP_SCOPE.md), [MoSCoW](MVP_PRIORITY_MATRIX.md) | APPROVED session 08 Q-174; 34 CR groups, 165 original R IDs, no scope reduction |
 | Quality criteria, risk and acceptance evidence | [Quality](QUALITY_ACCEPTANCE_RISKS.md), [Acceptance](MVP_ACCEPTANCE_PLAN.md), [Risks](RISK_REGISTER.md) | APPROVED session 09 Q-184; 34 AC families NOT RUN, 18 risks OPEN/unmeasured |
-| Roadmap, architecture decision method and validation handoff | [Roadmap](ROADMAP_ARCHITECTURE_HANDOFF.md), [Handoff](TECHNICAL_VALIDATION_HANDOFF.md) | Q-185–Q-189 ACCEPTED; final stage/Discovery plan Q-190 pending; no final stack or timeline |
-| Decisions and traceability | [Decision register](DECISION_REGISTER.md), [History](DECISION_LOG.md), [Traceability](TRACEABILITY_MATRIX.md), [Questions](OPEN_QUESTIONS.md) | 18 decision areas, 196 historical D IDs including D-196 proposed closure; 165 original R IDs and statuses preserved; Q-190 only Discovery closure question outstanding |
+| Roadmap, architecture decision method and validation handoff | [Roadmap](ROADMAP_ARCHITECTURE_HANDOFF.md), [Handoff](TECHNICAL_VALIDATION_HANDOFF.md) | Q-185–Q-190 ACCEPTED; final stage/Discovery plan approved; no final stack or timeline |
+| Decisions and traceability | [Decision register](DECISION_REGISTER.md), [History](DECISION_LOG.md), [Traceability](TRACEABILITY_MATRIX.md), [Questions](OPEN_QUESTIONS.md) | 18 decision areas, 197 historical D IDs including D-197 approved closure; 165 original R IDs and statuses preserved; no unresolved Discovery closure question. Technical Validation NOT STARTED. |
 
 Source primary priority counts (unchanged approved baseline): 147 Must, 3 Must-C, 3 Should, 4 Should-C, 1 Could, 7 Won't; detailed mixed obligations preserved in historical priority snapshot. Counts not features, tickets or effort.
 
@@ -44,12 +44,12 @@ Deferred questions Q-079 and Q-108 concern commercial billing/credit policies, n
 - [x] Desk research, integration registry, repeatable validation scenarios and known risks/constraints/dependencies recorded.
 - [x] Quality criteria/measurement approach, acceptance plan and risk register approved, no unwanted time-reduction or general AI score KPI.
 - [x] Stage workflow, architecture selection preferences, public/private boundary and planned validation cost cap accepted.
-- [x] Remaining technical evidence gates assigned to separate authorized Technical Validation, architecture and release phases. No unresolved *planning* question aside from final approval.
+- [x] Remaining technical evidence gates assigned to separate authorized Technical Validation, architecture and release phases. No unresolved Discovery-blocking planning question.
 - [x] Proposed roadmap, Technical Validation handoff and decision packet template prepared; docs tracked in GitHub as single source of truth.
-- [ ] Q-190 explicit PO approval of session 10 and Discovery exit; record sign-off in STATE, decision log/register and traceability before starting any next-stage work.
+- [x] Q-190 explicit PO approval of session 10 and Discovery exit; sign-off recorded in STATE, decision log/register and traceability (D-197). Explicit next-stage hold.
 
 ## What approval means
 
 Q-190 approves the Discovery baseline and planned sequence, not selection of actual architectural technology, private account/data access, payment, executable tests, implementation, repository visibility changes or production release. Stage 1 separate test plan and explicit permissions follow. Technical Validation G1 results and specific coverage threshold must then be approved; Stage 2 architecture/delivery plan approved before first product implementation; G2 actual release approval and G3 evaluation independently apply. If essential evidence fails, stop and ask PO to choose a lawful viable alternative, revised scope or blocked path; no automatic bypass.
 
-**Decision request:** Q-190 approve final session and complete Discovery, or request changes. Until approved status remains 9/10 sessions, session 10 review pending.
+**Final disposition:** Q-190 ACCEPTED. Discovery closed 10/10 on 2026-12-28. Stop here. Technical Validation NOT STARTED, awaiting explicit initiation by PO in a new chat with separate test scope/account/data/spend permissions. No tests, data access, paid operations or product implementation performed.
