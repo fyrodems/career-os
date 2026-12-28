@@ -4,7 +4,7 @@
 
 - Requirement source: [REQUIREMENTS_HISTORY.md](REQUIREMENTS_HISTORY.md) — exact original register with original requirement, rationale and acceptance criteria.
 - Approved Q-174 priority baseline (historical snapshot of proposal): [MVP_PRIORITY_MATRIX_HISTORY.md](MVP_PRIORITY_MATRIX_HISTORY.md) — exact original 165-row proposed matrix and component notes.
-- Decision source: [DECISION_LOG.md](DECISION_LOG.md) — previous rows unchanged; appended D-184–D-191.
+- Decision source: [DECISION_LOG.md](DECISION_LOG.md) — previous rows unchanged; appended D-184–D-192.
 - Original snapshot: [commit d76f02e](https://github.com/fyrodems/career-os/tree/d76f02e07dc1166756da11e0016c77ac109614f8).
 
 ## Requirements
@@ -372,12 +372,13 @@
 | D-189 | CD-05 | ACCEPTED |
 | D-190 | CD-18 | ACCEPTED |
 | D-191 | CD-01 | PROPOSED |
+| D-192 | CD-01 | ACCEPTED |
 
 ## Coverage control
 
 - Requirements: 165/165 mapped, 34 nonempty groups, no duplicate primary assignment or missing ID.
-- Decisions: 191/191 mapped, 18 nonempty cards, no duplicate primary assignment or missing ID; includes 183 prior records plus D-184–D-191.
+- Decisions: 192/192 mapped, 18 nonempty cards, no duplicate primary assignment or missing ID; includes 183 prior records plus D-184–D-192.
 - The historic requirement and priority matrices are preserved byte-for-byte; historical decision rows unchanged. 
 - Q-174 ACCEPTED; scope and priorities approved, session 09 metrics pending. Detailed source rules, acceptance criteria, history and mixed priority caveats are not eliminated by classification. Future issues must cite relevant CR and applicable R details.
 - Later accepted session 09 refinements (no new CR groups or priority changes): D-186 -> CR-06/08/09/10/16/25, D-187 -> CR-01/11/16/31, D-188 -> CR-02/09/11/19/21/22/23/25. See current requirements and [quality, metrics, acceptance & risks](QUALITY_ACCEPTANCE_RISKS.md); history remains exact.
-- D-189 -> CR-06/08/09/10/16/25; D-190 -> CR-01/19/25/28/30–32. D-191 PROPOSED synthesis: [MVP Acceptance Plan](MVP_ACCEPTANCE_PLAN.md) maps AC-01–AC-34 to every CR; [Risk Register](RISK_REGISTER.md) maps RK risks to CR and TV. Q-184 OPEN; no tests run.
+- D-189 -> CR-06/08/09/10/16/25; D-190 -> CR-01/19/25/28/30–32. D-191 PROPOSED synthesis: [MVP Acceptance Plan](MVP_ACCEPTANCE_PLAN.md) maps AC-01–AC-34 to every CR; [Risk Register](RISK_REGISTER.md) maps RK risks to CR and TV. D-192/Q-184 approved this synthesis, no tests run; session 10 open.

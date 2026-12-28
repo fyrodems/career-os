@@ -1,6 +1,6 @@
 # MVP Acceptance Plan
 
-Status: PROPOSED FOR Q-184, 2026-12-28. Q-175–Q-183 accepted; Q-174 scope/priorities approved. This plan consolidates existing accepted constraints and proposes representative evaluation methods. All evidence is PLANNED / NOT RUN, not pass or feasibility proof. No provider access, testing, actual data transfer, implementation, spending, final stack or release is authorized. [Requirements](REQUIREMENTS.md), [traceability](TRACEABILITY_MATRIX.md), [priority matrix](MVP_PRIORITY_MATRIX.md), [quality decisions](QUALITY_ACCEPTANCE_RISKS.md), [TV plan](TECHNICAL_VALIDATION_PLAN.md), [risk register](RISK_REGISTER.md).
+Status: ACCEPTED planning baseline — Q-184/D-192, 2026-12-28. Q-175–Q-184 accepted; Q-174 scope/priorities approved. This plan consolidates existing accepted constraints and proposes representative evaluation methods. All evidence is PLANNED / NOT RUN, not pass or feasibility proof. No provider access, testing, actual data transfer, implementation, spending, final stack or release is authorized. [Requirements](REQUIREMENTS.md), [traceability](TRACEABILITY_MATRIX.md), [priority matrix](MVP_PRIORITY_MATRIX.md), [quality decisions](QUALITY_ACCEPTANCE_RISKS.md), [TV plan](TECHNICAL_VALIDATION_PLAN.md), [risk register](RISK_REGISTER.md).
 
 ## Approval gates and responsibilities
 
@@ -22,7 +22,7 @@ Evidence statuses: NOT RUN, PASS, FAIL, BLOCKED, NOT EVALUABLE, NOT APPLICABLE (
 - Medium/low: genuinely nonblocking scoped issue with no mandatory failure; document reproduction, impact, workaround if applicable, affected CR, risk, remediation owner, planned follow-up and explicit PO acceptance before release.
 - No known failed mandatory criteria, no unresolved critical security findings; no fabricated CV claims, unauthorized actions/paid dispatch, unauthorized extraction or private data in public evidence. Do not confuse approved 80% relevance with permission for critical failures.
 
-## Evidence/measurement design (proposal for Q-184 and authorized test scope)
+## Evidence/measurement design (approved planning baseline; actual test scope separately authorized)
 
 1. **Synthetic first:** fictional career facts including conflicting/unapproved/obsolete assertions, PL and EN opportunities, dedup/source conflicts, active/expired/unknown/24h boundary, mission criteria, form/document/mail/calendar fixtures, unavailable providers, budget/approval and malicious content. Repeatable expected results; private controlled real-data checks only where necessary and separately approved. Store sanitized aggregate evidence, fixture IDs, code/version, environment, dates, result, expected vs actual, limitations, cost/latency when relevant and owner; never commit personal details, CVs, real messages or keys.
 2. **Coverage:** independent lawful reference chosen for target market/mission/time window, not simply integrated-provider output. Proposed starting design at least 50 unique relevant verified-active reference jobs across 14 days if available; adjust with PO for actual access, source class distribution and scarcity. Coverage = unique relevant verified-active reference jobs also found automatically / relevant verified-active reference jobs. Record unverified/expired, overlaps, missed jobs, source contributions, excluded sources/permissions and observation dates; never claim whole market. Insufficient/biased evidence => NOT EVALUABLE; PO sets actual threshold from authorized baseline before dependent implementation, then verify at release. Manual fallback alone insufficient.
@@ -85,4 +85,4 @@ Use fictional owner persona and job listings. Authenticate with 2FA; create miss
 - Known nonblocking defects listed and PO accepted, with owner/remediation follow-up; no critical/high-impact core/security/privacy/data defects.
 - Signed release decision (date, scope, tested version, blockers and conditional connectors, accepted risks). This plan is not release approval. Post-release economics and feedback follow.
 
-Q-184 OPEN: plan/risk review and session 09 approval only.
+Q-184 ACCEPTED: plan/risk review and session 09 approval only. G1/G2/G3 execution and actual release remain separately gated.

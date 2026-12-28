@@ -38,6 +38,9 @@ Documentation only; no integrations validated or enabled. Refer to STATE.md for 
 - [Traceability Matrix](docs/discovery/TRACEABILITY_MATRIX.md) — all original IDs and statuses; [historical requirements](docs/discovery/REQUIREMENTS_HISTORY.md) and [historical priority proposal](docs/discovery/MVP_PRIORITY_MATRIX_HISTORY.md) preserved.
 
 ## Discovery session 09
-- [Quality, Metrics, Acceptance & Risks](docs/discovery/QUALITY_ACCEPTANCE_RISKS.md) — in progress; Q-175–Q-183 accepted; Q-184 final session approval pending.
-- [MVP Acceptance Plan](docs/discovery/MVP_ACCEPTANCE_PLAN.md) — proposed 34-group acceptance evidence plan and phase gates.
-- [Risk Register](docs/discovery/RISK_REGISTER.md) — proposed 18 risks with mitigation and decision triggers.
+- [Quality, Metrics, Acceptance & Risks](docs/discovery/QUALITY_ACCEPTANCE_RISKS.md) — approved (Q-184, D-192).
+- [MVP Acceptance Plan](docs/discovery/MVP_ACCEPTANCE_PLAN.md) — approved 34-group acceptance evidence plan and phase gates; all evidence NOT RUN.
+- [Risk Register](docs/discovery/RISK_REGISTER.md) — approved planning register of 18 risks with mitigation and decision triggers; all risks open/unmeasured.
+
+## Discovery session 10
+- [Roadmap & Architecture Handoff](docs/discovery/ROADMAP_ARCHITECTURE_HANDOFF.md) — in progress. Q-185–Q-189 pending; architecture selection follows Technical Validation evidence, not Discovery alone.

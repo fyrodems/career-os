@@ -1,6 +1,6 @@
 # Quality, Metrics, Acceptance & Risks — session 09
 
-Status: IN DISCOVERY — round 1 directions accepted Q-175–Q-179, round 2 Q-180–Q-183 accepted; Q-184 plan and session approval pending, 2026-12-28. Sessions 01–08 approved, including scope/priorities Q-174. No measurements, benchmark results, implementation, external access, paid tasks or final architecture approved.
+Status: ACCEPTED — Q-175–Q-184 / D-192, 2026-12-28. Session 09 closed, sessions 01–09 approved including scope/priorities Q-174. No measurements, benchmark results, implementation, external access, paid tasks or final architecture approved.
 
 ## Existing accepted baseline (do not ask again)
 - G-001/G-003/G-005: reduce manual browsing and balance time to employment with quality; target signed employment in less than six months from active search start, not a guarantee or sole system acceptance criterion. Desired review 5–10 minutes/day and recruitment management at most 30 minutes/week excluding interviews/tasks. Historical browsing-only baseline unavailable (CR-01/16/31; CD-03).
@@ -22,17 +22,17 @@ Coverage and recommendation relevance ratios apply to scoped evaluation samples,
 
 ## Round 2 — accepted measurement and acceptance protocol
 
-| Question | Decision | Accepted direction (sample design proposed for Q-184) | Groups |
+| Question | Decision | Accepted direction (sample design approved for planning, actual test scope separately authorized) | Groups |
 |---|---|---|---|
 | Q-180 | Availability freshness | Maximum 24h since last permitted successful check; recheck at material change or stale before preparation/handoff; respect limits, unknown if unable | CR-06–08/10 |
 | Q-181 | Relevance measurement | Optional explicit ratings during review plus representative periodic sample (target ≥30 evaluated where available); unrated and unknown availability excluded from precision denominator; report sample size/false negatives | CR-09/10/16 |
 | Q-182 | Release defect tolerance | Block critical and high-severity core/security/privacy/data issues and missed Must gates; nonblocking low/medium only with documented workaround, risk, owner and explicit PO acceptance | CR-25/28/30–32 |
 | Q-183 | Release sign-off evidence | Automated scoped Must checks plus representative manual E2E synthetic walkthrough with PO and necessary approved private controlled checks. Explicit PO sign-off, no real sending during validation. No new pilot period; 30 active-day cost review after release | CR-01/19/25/32 |
 
-## Session 09 synthesis — proposed for Q-184
+## Session 09 synthesis — accepted Q-184
 - [MVP Acceptance Plan](MVP_ACCEPTANCE_PLAN.md): AC-01–AC-34 map all 34 groups, evidence, phases and mandatory/conditional gates; representative synthetic fixtures, sample/workload design, explicit release sign-off and acceptance record.
 - [Risk Register](RISK_REGISTER.md): 18 qualitative risk records, impacts, likelihood hypotheses, responsible roles, mitigations, decision triggers and mapped previous F-01–F-10.
 - Three distinct phases: approved pre-implementation Technical Validation, implemented release acceptance, 30 active-day post-release economics. No actual tests, account access, paid operations or implementation approved.
-- Coverage threshold deliberately decided AFTER lawful baseline and before dependent implementation. Numeric AI model score or time reduction remains excluded. Candidate test samples/workloads and risk ratings are proposals for Q-184 and later actual validation scope, not measured facts.
+- Coverage threshold deliberately decided AFTER lawful baseline and before dependent implementation. Numeric AI model score or time reduction remains excluded. Candidate test samples/workloads and risk ratings are approved planning assumptions; actual validation scope subject to separate authorization and evidence, not measured facts.
 
-Q-184 OPEN: approve synthesis and close session 09, or request revisions. Session 10 only after explicit PO approval. 
+Q-184 ACCEPTED: PO approved synthesis, acceptance plan and risk register. Session 09 closed; session 10 open. No execution authorization. 

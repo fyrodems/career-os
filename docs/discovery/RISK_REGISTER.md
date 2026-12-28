@@ -1,6 +1,6 @@
 # Risk Register — Career OS MVP
 
-Status: PROPOSED FOR Q-184, 2026-12-28. Derived from accepted scope/constraints, Session 06 desk feasibility F-01–10 and remaining evidence gaps. No technical tests run. All risks OPEN / unmeasured; likelihood and impact are planning judgments, not empirical probabilities. Owner roles proposed; PO is sole decision authority. No provider, implementation, release or spending authorization. See [Acceptance Plan](MVP_ACCEPTANCE_PLAN.md), [TV plan](TECHNICAL_VALIDATION_PLAN.md), [Feasibility Report](FEASIBILITY_REPORT.md) and [quality decisions](QUALITY_ACCEPTANCE_RISKS.md).
+Status: ACCEPTED planning register — Q-184/D-192, 2026-12-28. Derived from accepted scope/constraints, Session 06 desk feasibility F-01–10 and remaining evidence gaps. No technical tests run. All risks OPEN / unmeasured; likelihood and impact are planning judgments, not empirical probabilities. Owner roles proposed; PO is sole decision authority. No provider, implementation, release or spending authorization. See [Acceptance Plan](MVP_ACCEPTANCE_PLAN.md), [TV plan](TECHNICAL_VALIDATION_PLAN.md), [Feasibility Report](FEASIBILITY_REPORT.md) and [quality decisions](QUALITY_ACCEPTANCE_RISKS.md).
 
 ## Scale and treatment
 
@@ -37,4 +37,4 @@ Likelihood High = credible/common concern based on current unresolved design/acc
 - Trigger immediate review on suspected attack/policy change/critical bug, unsafe external act, possible privacy disclosure, unexpected billing or failed restore. Contain affected features and all AI/external activity for serious/systemic/uncertain-scope incident until reviewed recovery.
 - Do not interpret risk acceptance or Q-184 as production release, external account connection, use of private data, actual spend or authorization to perform technical tests.
 
-Q-184 remains OPEN; risk register and plan ratings/candidate methods pending PO review.
+Q-184 ACCEPTED: PO approved register and risk-rating/candidate-method planning assumptions. Every risk remains OPEN/unmeasured until authorized evidence and separately documented residual-risk decisions.
